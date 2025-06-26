@@ -3,6 +3,7 @@
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 from odoo import models
 from odoo.tools import config
+from odoo.tools.misc import str2bool
 
 
 class StockPicking(models.Model):
@@ -47,7 +48,17 @@ class StockPicking(models.Model):
         test_condition = not config["test_enable"] or (
             config["test_enable"] and self.env.context.get("test_delivery_purchase")
         )
-        if self.purchase_id and self.carrier_price and test_condition:
+        avoid_create_line = str2bool(
+            self.env["ir.config_parameter"]
+            .sudo()
+            .get_param("delivery_purchase.no_create_delivery_line_on_po", "False")
+        )
+        if (
+            not avoid_create_line
+            and self.purchase_id
+            and self.carrier_price
+            and test_condition
+        ):
             carrier_price = self.carrier_price
             # Re-set carrier price
             if self.carrier_id.invoice_policy == "real":
