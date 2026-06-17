@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 ACSONE SA/NV
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="view_partner_form" model="ir.ui.view">
+        <field name="name">res.partner.form.delivery.zones</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="partner_delivery_zone.view_partner_form" />
+        <field name="arch" type="xml">
+            <xpath
+                expr="//field[@name='delivery_zone_id'][not(ancestor::field[@name='child_ids'])]"
+                position="attributes"
+            >
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <xpath
+                expr="//field[@name='child_ids']/form//field[@name='delivery_zone_id']"
+                position="attributes"
+            >
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <xpath
+                expr="//field[@name='child_ids']/form//field[@name='delivery_zone_id']"
+                position="after"
+            >
+                <field
+                    name="partner_delivery_zone_ids"
+                    invisible="type != 'delivery'"
+                />
+            </xpath>
+        </field>
+    </record>
+    <record id="view_partner_property_form" model="ir.ui.view">
+        <field name="name">res.partner.property.form.delivery.zones</field>
+        <field name="model">res.partner</field>
+        <field
+            name="inherit_id"
+            ref="partner_delivery_schedule.view_partner_property_form"
+        />
+        <field name="arch" type="xml">
+            <field name="delivery_schedule_ids" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </field>
+            <field name="delivery_schedule_ids" position="after">
+                <field name="partner_delivery_zone_ids" />
+            </field>
+        </field>
+    </record>
+</odoo>
