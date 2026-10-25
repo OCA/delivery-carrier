@@ -12,3 +12,11 @@ class DeliveryCarrier(models.Model):
         selection_add=[("fedex_rest", "FedEx")],
         ondelete={"fedex_rest": "set default"},
     )
+
+    def fedex_rest_rate_shipment(self, order):
+        return {
+            "success": True,
+            "price": 0.0,
+            "error_message": False,
+            "warning_message": False,
+        }
