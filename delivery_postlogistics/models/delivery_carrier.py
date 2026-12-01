@@ -126,10 +126,14 @@ class DeliveryCarrier(models.Model):
     def postlogistics_get_tracking_link(self, picking):
         if not self.postlogistics_tracking_url:
             return False
+        # Multiple parcel codes can be stored on the picking make them comma separated.
+        tracking_number = ",".join(
+            number.strip() for number in (picking.carrier_tracking_ref or "").split(";")
+        )
         try:
             lang = picking.partner_id.lang if picking.partner_id.lang else ""
             return self.postlogistics_tracking_url.format(
-                tracking_number=picking.carrier_tracking_ref,
+                tracking_number=tracking_number,
                 lang=lang,
                 lang_short=lang.split("_")[0],
             )

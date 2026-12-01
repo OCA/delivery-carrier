@@ -23,6 +23,17 @@ class TestPostlogistics(TestPostlogisticsCommon):
             "https://example.com/track?code=99600123456789012&lang=fr",
         )
 
+    def test_tracking_link_multiple_tracking_refs(self):
+        self.picking.carrier_tracking_ref = (
+            "99.12.123456.12345678; 99.12.123456.12345679"
+        )
+        self.assertEqual(
+            self.carrier.get_tracking_link(self.picking),
+            "https://www.swisspost.ch/swisspost-tracking"
+            "?formattedParcelCodes=99.12.123456.12345678,"
+            "99.12.123456.12345679",
+        )
+
     @mute_logger("odoo.addons.delivery_postlogistics.models.delivery_carrier")
     def test_tracking_link_invalid_url(self):
         # unknown placeholder
