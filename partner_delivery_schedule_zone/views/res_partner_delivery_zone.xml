@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 ACSONE SA/NV
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="res_partner_delivery_zone_view_list" model="ir.ui.view">
+        <field name="name">res.partner.delivery.zone.list</field>
+        <field name="model">res.partner.delivery.zone</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="sequence" widget="handle" />
+                <field name="delivery_zone_id" />
+                <field
+                    name="delivery_schedule_ids"
+                    widget="many2many_tags"
+                    options="{'no_create': True}"
+                />
+            </list>
+        </field>
+    </record>
+</odoo>
