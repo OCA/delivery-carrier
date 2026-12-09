@@ -7,7 +7,7 @@ import math
 
 import requests
 
-from odoo import _, fields
+from odoo import fields
 from odoo.exceptions import UserError
 from odoo.tools import html2plaintext
 
@@ -52,8 +52,10 @@ class DachserRequest:
         api_key = self.carrier_id.sudo().dachser_api_key
         if not api_key:
             raise UserError(
-                _("Missing Dachser API Key (X-API-Key) on delivery method '%s'.")
-                % self.carrier_id.name
+                self.env._(
+                    "Missing Dachser API Key (X-API-Key) on delivery method '%s'.",
+                    self.carrier_id.name,
+                )
             )
         return api_key.strip()
 
@@ -93,12 +95,12 @@ class DachserRequest:
                 return f"[HTTP {status}] {msg}"
 
         if status == 401:
-            return _(
+            return self.env._(
                 "[HTTP 401 Unauthorized] The provided X-API-Key token is invalid "
                 "or not subscribed to this Dachser web service."
             )
         if status == 429:
-            return _(
+            return self.env._(
                 "[HTTP 429 Too Many Requests] The rate or burst limit "
                 "has been exceeded for this Dachser API token."
             )
@@ -148,16 +150,19 @@ class DachserRequest:
                 timeout=self.timeout,
             )
         except requests.exceptions.Timeout as tmo:
-            err_msg = _("Timeout: the server did not reply within %ss") % self.timeout
+            err_msg = self.env._(
+                "Timeout: the server did not reply within %ss", self.timeout
+            )
             self.carrier_id.log_xml(str(tmo), f"dachser_error_{endpoint}")
             if raise_on_error:
                 raise UserError(err_msg) from tmo
             return {"_error": True, "status_code": 0, "error_message": err_msg}
         except requests.exceptions.RequestException as exc:
-            err_msg = _("Connection error with Dachser API (%(url)s): %(error)s") % {
-                "url": url,
-                "error": exc,
-            }
+            err_msg = self.env._(
+                "Connection error with Dachser API (%(url)s): %(error)s",
+                url=url,
+                error=exc,
+            )
             self.carrier_id.log_xml(str(exc), f"dachser_error_{endpoint}")
             if raise_on_error:
                 raise UserError(err_msg) from exc
@@ -198,7 +203,7 @@ class DachserRequest:
 
         error_message = self._format_error_message(response)
         if raise_on_error:
-            raise UserError(_("Dachser API Error:\n%s") % error_message)
+            raise UserError(self.env._("Dachser API Error:\n%s", error_message))
         return {
             "_error": True,
             "status_code": response.status_code,
@@ -252,7 +257,7 @@ class DachserRequest:
             cm_val = length_uom._compute_quantity(dimension_value, cm_uom, round=False)
         else:
             cm_val = float(dimension_value)
-        return max(1, int(round(cm_val)))
+        return max(1, round(cm_val))
 
     def _get_term_code(self, order=None, picking=None):
         """Resolve Dachser 3-digit delivery term code (optionally from Incoterm)."""
@@ -327,16 +332,17 @@ class DachserRequest:
     def _validate_partner(self, partner, picking=None):
         if not partner:
             raise UserError(
-                _("Picking %s does not have a delivery address assigned.")
-                % (picking.name if picking else "")
+                self.env._(
+                    "Picking %s does not have a delivery address assigned.",
+                    picking.name if picking else "",
+                )
             )
         if not partner.country_id or not partner.zip or not partner.city:
             raise UserError(
-                _(
-                    "Consignee %s must have City, Postal Code, and Country "
-                    "configured."
+                self.env._(
+                    "Consignee %s must have City, Postal Code, and Country configured.",
+                    partner.display_name,
                 )
-                % partner.display_name
             )
         return partner
 
@@ -369,8 +375,8 @@ class DachserRequest:
         street_chunks = self._split_text(full_street, max_len=30, max_items=3)
         primary_street = street_chunks[0] if street_chunks else "No street"
         supplement_parts = street_chunks[1:] if len(street_chunks) > 1 else []
-        if partner.phone or partner.mobile:
-            supplement_parts.append(f"Tel: {(partner.mobile or partner.phone).strip()}")
+        if partner.phone:
+            supplement_parts.append(f"Tel: {partner.phone.strip()}")
 
         country_code = (
             partner.country_id.code or self.env.company.country_id.code or "ES"
@@ -435,12 +441,8 @@ class DachserRequest:
                     partner.name or partner.commercial_partner_id.name or "Contact"
                 )[:30],
             }
-            if partner.mobile:
-                notice_entry["mobilePhone"] = partner.mobile.strip()[:25]
             if partner.phone:
                 notice_entry["phone"] = partner.phone.strip()[:25]
-            elif partner.mobile:
-                notice_entry["phone"] = partner.mobile.strip()[:25]
             if partner.email:
                 notice_entry["mail"] = partner.email.strip()[:60]
             options["deliveryNoticeOptions"] = [notice_entry]
@@ -462,9 +464,11 @@ class DachserRequest:
         partner = order.partner_shipping_id or order.partner_id
         total_weight_kg = 0.0
         for line in order.order_line.filtered(
-            lambda ol: not ol.is_delivery
-            and not ol.display_type
-            and ol.product_id.type in ("consu", "product")
+            lambda ol: (
+                not ol.is_delivery
+                and not ol.display_type
+                and ol.product_id.type in ("consu", "product")
+            )
         ):
             total_weight_kg += self._convert_weight_to_kg(
                 (line.product_id.weight or 0.0) * line.product_uom_qty
@@ -488,7 +492,7 @@ class DachserRequest:
             )
         )
         packages_qty = (
-            max(1, int(math.ceil(total_weight_kg / max_pkg_w))) if max_pkg_w > 0 else 1
+            max(1, math.ceil(total_weight_kg / max_pkg_w)) if max_pkg_w > 0 else 1
         )
         unit_vol_m3 = (l_cm / 100.0) * (w_cm / 100.0) * (h_cm / 100.0)
         total_vol_m3 = max(0.01, round(unit_vol_m3 * packages_qty, 2))
@@ -539,9 +543,7 @@ class DachserRequest:
         (`move_line_ids.result_package_id`) or from picking totals.
         """
         default_desc = (
-            picking.move_ids_without_package[:1].description_picking
-            if picking.move_ids_without_package
-            else False
+            picking.move_ids[:1].description_picking if picking.move_ids else False
         )
         content_str = (
             self.carrier_id.dachser_default_content or default_desc or "Goods"
@@ -746,11 +748,11 @@ class DachserRequest:
                 "success": False,
                 "price": 0.0,
                 "currency": "EUR",
-                "error_message": _(
+                "error_message": self.env._(
                     "The consignee (%s) must have a Postal Code and Country "
-                    "to calculate the Dachser rate."
-                )
-                % partner.display_name,
+                    "to calculate the Dachser rate.",
+                    partner.display_name,
+                ),
             }
         res = self._request(
             "POST",
@@ -773,7 +775,7 @@ class DachserRequest:
                 "success": False,
                 "price": 0.0,
                 "currency": currency_code,
-                "error_message": _(
+                "error_message": self.env._(
                     "Dachser Quotation API did not return an immediate price "
                     "for this shipment."
                 ),
@@ -814,7 +816,9 @@ class DachserRequest:
                     mode = "label_only"
                 else:
                     raise UserError(
-                        _("Dachser API Error:\n%s") % resp.get("error_message", "")
+                        self.env._(
+                            "Dachser API Error:\n%s", resp.get("error_message", "")
+                        )
                     )
             else:
                 order_id = str(resp.get("id") or "")

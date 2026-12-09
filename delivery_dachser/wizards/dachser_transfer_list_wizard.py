@@ -1,10 +1,10 @@
 # Copyright 2025 Tecnativa - Víctor Martínez
 # Copyright 2026 Acysos S.L.
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
-import base64
 
-from odoo import _, fields, models
+from odoo import fields, models
 from odoo.exceptions import UserError
+from odoo.tools.binary import BinaryBytes
 
 from ..models.dachser_request import DachserRequest
 
@@ -50,14 +50,16 @@ class DachserTransferListWizard(models.TransientModel):
         doc_b64 = resp.get("document") or resp.get("transferList") or resp.get("label")
         if not doc_b64:
             raise UserError(
-                _("Dachser did not return any PDF manifest for date %s.") % date_str
+                self.env._(
+                    "Dachser did not return any PDF manifest for date %s.", date_str
+                )
             )
         filename = f"Dachser_Manifest_{date_str}.pdf"
         self.write(
             {
-                "pdf_file": doc_b64.encode("ascii")
+                "pdf_file": doc_b64
                 if isinstance(doc_b64, str)
-                else base64.b64encode(doc_b64),
+                else BinaryBytes(doc_b64),
                 "pdf_filename": filename,
             }
         )

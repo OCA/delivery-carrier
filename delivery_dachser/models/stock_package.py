@@ -4,8 +4,8 @@
 from odoo import fields, models
 
 
-class StockQuantPackage(models.Model):
-    _inherit = "stock.quant.package"
+class StockPackage(models.Model):
+    _inherit = "stock.package"
 
     dachser_sscc = fields.Char(
         string="Dachser SSCC License Plate",

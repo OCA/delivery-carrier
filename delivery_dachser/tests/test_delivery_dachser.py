@@ -151,7 +151,7 @@ class TestDeliveryDachser(TestDeliveryDachserCommon):
         """Test POST /rest/v2/transportorders/{basket} with physical packages,
         SSCC assignment, delivery_state fields, PDF & ZPL labels.
         """
-        pkg = self.env["stock.quant.package"].create(
+        pkg = self.env["stock.package"].create(
             {
                 "name": "PACK-DACHSER-001",
                 "package_type_id": self.package_type_eu.id,
@@ -538,9 +538,9 @@ class TestDeliveryDachser(TestDeliveryDachserCommon):
         )
         self.assertEqual(client._convert_weight_to_kg(0.0), 0.0)
         self.assertEqual(client._convert_dimension_to_cm(0), 0)
-        self.env["ir.config_parameter"].sudo().set_param("product.weight_in_lbs", "1")
+        self.env["ir.config_parameter"].sudo().set_str("product.weight_in_lbs", "1")
         self.assertLess(client._convert_weight_to_kg(10.0), 10.0)
-        self.env["ir.config_parameter"].sudo().set_param("product.weight_in_lbs", "0")
+        self.env["ir.config_parameter"].sudo().set_str("product.weight_in_lbs", "0")
 
         for code, expected_l in (("EU", 120), ("EP", 80), ("IP", 120), ("KT", 60)):
             dimless_pkg = self.env["stock.package.type"].create(

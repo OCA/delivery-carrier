@@ -3,8 +3,9 @@
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 import base64
 
-from odoo import _, fields, models
+from odoo import fields, models
 from odoo.exceptions import UserError
+from odoo.tools.binary import BinaryBytes
 
 from .dachser_master_data import (
     DACHSER_BASKETS,
@@ -99,7 +100,6 @@ class DeliveryCarrier(models.Model):
     )
     dachser_default_packaging_id = fields.Many2one(
         comodel_name="stock.package.type",
-        string="Dachser Default Packaging",
         domain=[("package_carrier_type", "=", "dachser")],
         help="Default weight, height, width and length for Dachser packages.",
     )
@@ -197,7 +197,7 @@ class DeliveryCarrier(models.Model):
             .create(
                 {
                     "name": f"{prefix}_{safe_ref}.{ext}",
-                    "datas": base64.b64encode(raw_bytes),
+                    "raw": BinaryBytes(raw_bytes),
                     "type": "binary",
                     "res_model": picking._name,
                     "res_id": picking.id,
@@ -291,7 +291,7 @@ class DeliveryCarrier(models.Model):
         )
         if attachment:
             picking.message_post(
-                body=_("Dachser label downloaded."),
+                body=self.env._("Dachser label downloaded."),
                 attachment_ids=[attachment.id],
             )
         return attachment
@@ -306,8 +306,10 @@ class DeliveryCarrier(models.Model):
         order_id = meta.get("transport_order_id")
         if not order_id:
             raise UserError(
-                _("Picking %s does not have a pending Dachser Transport Order ID.")
-                % picking.name
+                self.env._(
+                    "Picking %s does not have a pending Dachser Transport Order ID.",
+                    picking.name,
+                )
             )
         response = DachserRequest(self).send_transport_order(order_id)
         new_state = response.get("state") or "sent"
@@ -347,7 +349,7 @@ class DeliveryCarrier(models.Model):
             )
             if attachment:
                 picking.message_post(
-                    body=_("Dachser return label generated (SSCC: %s).") % ref,
+                    body=self.env._("Dachser return label generated (SSCC: %s).", ref),
                     attachment_ids=[attachment.id],
                 )
         return True
@@ -385,9 +387,9 @@ class DeliveryCarrier(models.Model):
             pod_data = response["pod"]
             vals.update(
                 {
-                    "pod_file": pod_data.encode("ascii")
+                    "pod_file": pod_data
                     if isinstance(pod_data, str)
-                    else pod_data,
+                    else pod_data.decode("ascii"),
                     "pod_filename": response["pod_filename"],
                     "pod_error": False,
                 }
@@ -397,7 +399,7 @@ class DeliveryCarrier(models.Model):
     def dachser_cancel_shipment(self, pickings):
         self.ensure_one()
         dachser_request = DachserRequest(self)
-        cancel_error = _(
+        cancel_error = self.env._(
             "It is not possible to cancel a shipment because it has already been sent."
         )
         for picking in pickings.filtered("carrier_tracking_ref"):
@@ -425,7 +427,7 @@ class DeliveryCarrier(models.Model):
     def action_open_transfer_list_wizard(self):
         self.ensure_one()
         return {
-            "name": _("Download Dachser Daily Manifest (Transfer List)"),
+            "name": self.env._("Download Dachser Daily Manifest (Transfer List)"),
             "type": "ir.actions.act_window",
             "res_model": "dachser.transfer.list.wizard",
             "view_mode": "form",

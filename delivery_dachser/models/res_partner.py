@@ -33,7 +33,6 @@ class ResPartner(models.Model):
         string="Dachser Delivery Notice",
         default="none",
         help=(
-            "Delivery pre-notice preference for the consignee "
-            "(by phone or electronic)."
+            "Delivery pre-notice preference for the consignee (by phone or electronic)."
         ),
     )

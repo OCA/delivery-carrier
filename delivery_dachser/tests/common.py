@@ -9,6 +9,15 @@ from odoo.addons.base.tests.common import BaseCommon
 
 
 class TestDeliveryDachserCommon(BaseCommon):
+    # Odoo 20 runs BaseCommon tests as a restricted user: grant the groups a
+    # logistics administrator configuring the Dachser carrier would have.
+    # base.group_system is needed for the API key fields (groups restricted).
+    _test_user_groups = (
+        "base.group_system",
+        "stock.group_stock_manager",
+        "sales_team.group_sale_manager",
+    )
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
@@ -42,15 +51,13 @@ class TestDeliveryDachserCommon(BaseCommon):
             {
                 "name": "Southern Confectionery Distribution Corporation Ltd.",
                 "street": (
-                    "Constitution Avenue 125 South Industrial Park "
-                    "Warehouse 4 Door B"
+                    "Constitution Avenue 125 South Industrial Park Warehouse 4 Door B"
                 ),
                 "city": "Seville",
                 "zip": "41001",
                 "state_id": cls.state_sevilla.id,
                 "country_id": cls.country_es.id,
                 "phone": "+34954000111",
-                "mobile": "+34600111222",
                 "email": "logistics@southernconfectionery.example.com",
                 "dachser_partner_id": "87654321",
                 "dachser_gln": "8412345678901",
