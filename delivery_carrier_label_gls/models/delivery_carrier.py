@@ -1,9 +1,10 @@
 # Copyright 2021 ACSONE SA/NV
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
+import json
 import logging
 
-from odoo import _, api, fields, models
+from odoo import api, fields, models
 from odoo.exceptions import ValidationError
 
 _logger = logging.getLogger(__name__)
@@ -91,9 +92,11 @@ class DeliveryCarrier(models.Model):
                     field = rec._fields[field_name]
                     description_string = field._description_string(self.env)
                     raise ValidationError(
-                        _(
-                            f"The GLS field '{description_string}' is required for "
-                            f"carrier {rec.name}"
+                        self.env._(
+                            "The GLS field '%(field)s' is required for carrier "
+                            "%(carrier)s",
+                            field=description_string,
+                            carrier=rec.name,
                         )
                     )
 
@@ -104,7 +107,10 @@ class DeliveryCarrier(models.Model):
                 if f not in ("carrier_account_id", "gls_label_format")
             ):
                 raise ValidationError(
-                    _(f"Incorrect GLS parameters set on carrier {rec.name}.")
+                    self.env._(
+                        "Incorrect GLS parameters set on carrier %(carrier)s.",
+                        carrier=rec.name,
+                    )
                 )
 
     @api.constrains("delivery_type", "prod_environment", "gls_url", "gls_url_test")
@@ -112,32 +118,49 @@ class DeliveryCarrier(models.Model):
         for rec in self.filtered(lambda c: c.delivery_type == "gls"):
             if not rec.prod_environment and not rec.gls_url_test:
                 raise ValidationError(
-                    _("The GLS field 'Test Service Url' is required in test mode")
+                    self.env._(
+                        "The GLS field 'Test Service Url' is required in test mode"
+                    )
                 )
             if rec.prod_environment and not rec.gls_url:
                 raise ValidationError(
-                    _("The GLS field 'Service Url' is required in non test mode")
+                    self.env._(
+                        "The GLS field 'Service Url' is required in non test mode"
+                    )
                 )
 
-    def gls_send_shipping(self, picking):
-        tracking_number = picking.gls_send_shipping(self)
-        return [{"exact_price": False, "tracking_number": tracking_number}]
+    def gls_send_shipping(self, pickings):
+        return [
+            {"exact_price": 0.0, "tracking_number": picking.gls_send_shipping()}
+            for picking in pickings
+        ]
 
     @api.model
     def gls_tracking_url(self, tracking_number):
         return self.gls_url_tracking % tracking_number
 
     def gls_get_tracking_link(self, pickings):
+        self.ensure_one()
         links = []
-        for picking in pickings:
-            for link in picking.package_ids.parcel_tracking:
-                if link:
-                    links.append(self.gls_tracking_url(link))
-        return links
+        for package in pickings.move_line_ids.result_package_id:
+            if package.parcel_tracking:
+                links.append(
+                    [
+                        package.parcel_tracking,
+                        self.gls_tracking_url(package.parcel_tracking),
+                    ]
+                )
+        if not links:
+            return False
+        if len(links) == 1:
+            return links[0][1]
+        # the picking tracking URL supports a JSON list of [name, url] pairs
+        # for several packages (see stock.picking.open_website_url)
+        return json.dumps(links)
 
     def gls_cancel_shipment(self, pickings):
-        if pickings.package_ids.report_id:
-            msg = _("Packages cannot be canceled after the End of Day report.")
+        if pickings.move_line_ids.result_package_id.filtered("report_id"):
+            msg = self.env._("Packages cannot be canceled after the End of Day report.")
             raise ValidationError(msg)
         for picking in pickings:
             picking.gls_cancel_shipment()

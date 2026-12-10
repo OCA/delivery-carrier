@@ -11,11 +11,9 @@ class DeliveryReport(models.Model):
     report_datetime = fields.Datetime(
         string="Report Date and Time", required=True, readonly=True
     )
-    carrier_id = fields.Many2one(
-        "delivery.carrier", string="Carrier", required=True, readonly=True
-    )
+    carrier_id = fields.Many2one("delivery.carrier", required=True, readonly=True)
     package_ids = fields.One2many(
-        "stock.quant.package",
+        "stock.package",
         "report_id",
         "Packages",
         readonly=True,

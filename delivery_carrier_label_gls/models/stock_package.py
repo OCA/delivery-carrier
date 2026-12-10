@@ -1,17 +1,27 @@
 # Copyright 2021 ACSONE SA/NV
-# © 2015 David BEAL @ Akretion
+# Copyright 2015 David BEAL @ Akretion
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
 
-from odoo import _, api, fields, models
+import base64
+
+from odoo import api, fields, models
 from odoo.exceptions import UserError, ValidationError
 
 
-class StockQuantPackage(models.Model):
-    _inherit = "stock.quant.package"
+class StockPackage(models.Model):
+    _inherit = "stock.package"
 
-    carrier_id = fields.Many2one("delivery.carrier")
+    carrier_id = fields.Many2one(
+        comodel_name="delivery.carrier",
+        string="Delivery Carrier",
+        readonly=True,
+        copy=False,
+    )
     report_id = fields.Many2one(
-        "delivery.report.gls", "GLS Delivery Report", readonly=True, copy=False
+        comodel_name="delivery.report.gls",
+        string="GLS Delivery Report",
+        readonly=True,
+        copy=False,
     )
     gls_package_ref = fields.Char("GLS Identifier", readonly=True, copy=False)
     gls_picking_id = fields.Many2one(
@@ -20,20 +30,27 @@ class StockQuantPackage(models.Model):
         readonly=True,
         copy=False,
     )
+    # formerly provided by base_delivery_carrier_label on stock.quant.package
+    parcel_tracking = fields.Char(copy=False)
+    gls_label_attachment_id = fields.Many2one(
+        comodel_name="ir.attachment",
+        string="GLS Shipping Label",
+        readonly=True,
+        copy=False,
+    )
 
     def gls_cancel_shipment(self):
         self.ensure_one()
         if not self.parcel_tracking:
             raise ValidationError(
-                _("You cannot cancel a pack that wasn't sent to GLS.")
+                self.env._("You cannot cancel a pack that wasn't sent to GLS.")
             )
         client = self.carrier_id._get_gls_client()
         client.cancel_parcel(self.parcel_tracking)
         self.parcel_tracking = False
         self.gls_package_ref = False
-        label = self.env["shipping.label"].search([("package_id", "=", self.id)])
-        label.attachment_id.unlink()
-        label.unlink()
+        self.gls_label_attachment_id.unlink()
+        self.gls_label_attachment_id = False
 
     def _get_carrier_tracking_url(self):
         url = None
@@ -45,7 +62,7 @@ class StockQuantPackage(models.Model):
         self.ensure_one()
         url = self._get_carrier_tracking_url()
         if not url:
-            raise UserError(_("Cannot open tracking URL for this carrier."))
+            raise UserError(self.env._("Cannot open tracking URL for this carrier."))
         return {"type": "ir.actions.act_url", "url": url, "target": "new"}
 
     def gls_validate_package(self):
@@ -53,16 +70,23 @@ class StockQuantPackage(models.Model):
         package_name = self.name or self.id
         allowed_product_types = ["PARCEL", "EXPRESS", "FREIGHT"]
         if self.package_type_id.shipper_package_code not in allowed_product_types:
-            msg = _(
-                f"The GLS package code for package {package_name} should be "
-                f"in {allowed_product_types}."
+            msg = self.env._(
+                "The GLS package code for package %(package)s should be in %(types)s.",
+                package=package_name,
+                types=", ".join(allowed_product_types),
             )
             raise ValidationError(msg)
         if not self.gls_picking_id:
-            msg = _(f"The GLS picking is missing on package {package_name}.")
+            msg = self.env._(
+                "The GLS picking is missing on package %(package)s.",
+                package=package_name,
+            )
             raise ValidationError(msg)
         if not self.shipping_weight:
-            msg = _(f"The shipping weight is missing on package {package_name}.")
+            msg = self.env._(
+                "The shipping weight is missing on package %(package)s.",
+                package=package_name,
+            )
             raise ValidationError(msg)
 
     def _gls_prepare_shipment(self):
@@ -105,19 +129,25 @@ class StockQuantPackage(models.Model):
             service = [{"ShopDelivery": details}]
         return service
 
-    @api.model
     def _gls_label_package(self, label_data):
+        """Attach the GLS label to the picking as a plain ir.attachment.
+
+        The name starts with the core delivery label prefix
+        (delivery.carrier._get_delivery_label_prefix()), so the labels
+        show up in the picking chatter and are printed by the core
+        'Shipping Labels' report (stock_delivery).
+        """
         self.ensure_one()
         extension = "pdf" if self.carrier_id.gls_label_format == "pdf" else "txt"
-        file_type = self.carrier_id.gls_label_format
-        name = (self.name or f"PACKAGE{self.id}") + "." + extension
-        vals_label = {
-            "package_id": self.id,
-            "datas": label_data[0]["Data"],
-            "res_id": self.gls_picking_id.id,
-            "res_model": self.gls_picking_id._name,
-            "file_type": file_type,
-            "type": "binary",
-            "name": name,
-        }
-        return self.env["shipping.label"].create(vals_label)
+        label_prefix = self.carrier_id._get_delivery_label_prefix()
+        name = f"{label_prefix}-{self.name or self.id}.{extension}"
+        attachment = self.env["ir.attachment"].create(
+            {
+                "name": name,
+                "raw": base64.b64decode(label_data[0]["Data"]),
+                "res_id": self.gls_picking_id.id,
+                "res_model": self.gls_picking_id._name,
+            }
+        )
+        self.gls_label_attachment_id = attachment
+        return attachment

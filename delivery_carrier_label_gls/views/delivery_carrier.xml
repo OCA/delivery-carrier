@@ -10,32 +10,32 @@
                     string="GLS configuration"
                     name="configuration"
                     groups='base.group_system'
-                    attrs='{"invisible": [("delivery_type", "!=", "gls")]}'
+                    invisible="delivery_type != 'gls'"
                 >
                     <group>
                         <group>
                             <field
                                 name="gls_label_format"
-                                attrs="{'required': [('delivery_type', '=', 'gls')]}"
+                                required="delivery_type == 'gls'"
                             />
                             <field name="gls_label_template" />
                         </group>
                         <group>
                             <field
                                 name="gls_contact_id"
-                                attrs="{'required': [('delivery_type', '=', 'gls')]}"
+                                required="delivery_type == 'gls'"
                             />
                             <field
                                 name="gls_url"
-                                attrs="{'required': [('delivery_type', '=', 'gls'), ('gls_url_test', 'in', [False, ''])]}"
+                                required="delivery_type == 'gls' and not gls_url_test"
                             />
                             <field
                                 name="gls_url_test"
-                                attrs="{'required': [('delivery_type', '=', 'gls'), ('gls_url', 'in', [False, ''])]}"
+                                required="delivery_type == 'gls' and not gls_url"
                             />
                             <field
                                 name="gls_url_tracking"
-                                attrs="{'required': [('delivery_type', '=', 'gls')]}"
+                                required="delivery_type == 'gls'"
                             />
                             <field name="gls_return_partner_id" />
                         </group>

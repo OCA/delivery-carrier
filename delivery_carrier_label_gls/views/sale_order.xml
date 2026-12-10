@@ -7,10 +7,7 @@
         <field name="arch" type="xml">
             <xpath expr="//field[@name='payment_term_id']" position="after">
                 <field name="delivery_type" invisible="1" />
-                <field
-                    name="gls_parcel_shop"
-                    attrs="{'invisible': [('delivery_type', '!=', 'gls')]}"
-                />
+                <field name="gls_parcel_shop" invisible="delivery_type != 'gls'" />
             </xpath>
         </field>
     </record>

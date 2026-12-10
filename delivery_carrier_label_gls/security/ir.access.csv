@@ -1,0 +1,6 @@
+id,name,model_id,group_id/id,operation,domain
+access_delivery_report_gls_usr,access_delivery_report_gls_usr,delivery.report.gls,base.group_user,r,
+access_delivery_report_gls_mgr,access_delivery_report_gls_mgr,delivery.report.gls,delivery_carrier_label_gls.group_gls_report_manager,crud,
+access_delivery_report_wizard_gls_usr,access_delivery_report_wizard_gls_usr,delivery.report.gls.wizard,base.group_user,r,
+access_delivery_report_wizard_gls_mgr,access_delivery_report_wizard_gls_mgr,delivery.report.gls.wizard,delivery_carrier_label_gls.group_gls_report_manager,crud,
+access_delivery_client_gls,access_delivery_client_gls,delivery.client.gls,base.group_user,crud,

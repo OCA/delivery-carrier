@@ -9,7 +9,7 @@
         <field name="name">Shipping cost - GLS</field>
         <field
             name="image_1920"
-            type="base64"
+            type="bytes"
             file="delivery_carrier_label_gls/static/img/gls.jpg"
         />
     </record>

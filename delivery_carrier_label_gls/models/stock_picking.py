@@ -1,10 +1,10 @@
 # Copyright 2021 ACSONE SA/NV
-# © 2015 David BEAL @ Akretion
+# Copyright 2015 David BEAL @ Akretion
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
 
 import logging
 
-from odoo import _, fields, models
+from odoo import fields, models
 from odoo.exceptions import ValidationError
 
 _logger = logging.getLogger(__name__)
@@ -12,7 +12,7 @@ _logger = logging.getLogger(__name__)
 
 def joincat(s1, s2):
     """Simply append a ref to a string, or get the string itself if s1 is falsy."""
-    return s2 if not s1 else ",".join((s1, s2))
+    return s2 if not s1 else f"{s1},{s2}"
 
 
 class StockPicking(models.Model):
@@ -26,8 +26,8 @@ class StockPicking(models.Model):
 
     def _check_is_everything_packaged(self):
         for picking in self:
-            if not all(o.result_package_id for o in picking.move_ids.move_line_ids):
-                msg = _("For GLS every operation should be put in a pack.")
+            if not all(o.result_package_id for o in picking.move_line_ids):
+                msg = self.env._("For GLS every operation should be put in a pack.")
                 raise ValidationError(msg)
 
     def button_validate(self):
@@ -37,7 +37,7 @@ class StockPicking(models.Model):
         return super().button_validate()
 
     def gls_send_shipping(self, delivery_carrier=False):
-        for package in self.move_ids.move_line_ids.result_package_id:
+        for package in self.move_line_ids.result_package_id:
             if not package.parcel_tracking:
                 self.gls_send_shipping_package(package)
         return self.carrier_tracking_ref

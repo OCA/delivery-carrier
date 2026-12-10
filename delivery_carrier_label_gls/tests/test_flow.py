@@ -29,50 +29,49 @@ class TestGlsFlow(TestGLS):
         self.assertEqual(picking.gls_parcel_shop, self.gls_parcel_shop)
         self.assertEqual(picking.gls_package_ref, False)
 
-        # given
-        # picking.force_assign()
-
         # everything should be put in a package before!
         with self.assertRaises(UserError):
             picking.button_validate()
 
         # given
-        # pack_operation = picking.pack_operation_ids
-        # pack_operation.qty_done = pack_operation.product_qty
-        picking.move_ids.write({"quantity_done": 5})
+        picking.move_ids.picked = True
         # when
         pack_action = picking.action_put_in_pack()
         pack_action_ctx = pack_action["context"]
         pack_action_model = pack_action["res_model"]
 
-        # then: we land on "package details" action ('choose.delivery.package' wizard)
-        # and we instanciate it
-        self.assertEqual(pack_action["name"], "Package Details")
-        self.assertEqual(pack_action_model, "choose.delivery.package")
+        # then: we land on the "put in pack" wizard and we instantiate it
+        self.assertEqual(pack_action["name"], "Put in Pack")
+        self.assertEqual(pack_action_model, "stock.put.in.pack")
         pack_wiz = (
-            self.env["choose.delivery.package"]
-            .with_context(**pack_action_ctx)
-            .create({})
+            self.env["stock.put.in.pack"].with_context(**pack_action_ctx).create({})
         )
 
         # given
         parcel_xmlid = "delivery_carrier_label_gls.packaging_gls_parcel"
         packaging_parcel = self.env.ref(parcel_xmlid)
-        pack_wiz.delivery_package_type_id = packaging_parcel
+        pack_wiz.package_type_id = packaging_parcel
         self.assertNotEqual(pack_wiz.shipping_weight, 0.0)
         pack_wiz.action_put_in_pack()
 
+        # GLS labels are sent when validating the picking: make the picking
+        # type generate the shipping labels on validation.
+        picking.picking_type_id.print_label = True
         # when
         with mock_gls_client():
             picking.button_validate()
-        package = picking.package_ids[0]
+        package = picking.move_line_ids.result_package_id
         # then: following is true since we have only one package
         self.assertEqual(package.parcel_tracking, picking.carrier_tracking_ref)
         self.assertEqual(package.gls_package_ref, picking.gls_package_ref)
 
-        domain = [("res_model", "=", "stock.picking"), ("res_id", "=", picking.id)]
-        label = self.env["shipping.label"].search(domain)
-        self.assertEqual(len(label), 1, "There should be one label for this picking.")
+        domain = [
+            ("res_model", "=", "stock.picking"),
+            ("res_id", "=", picking.id),
+            ("name", "like", "LabelShipping-gls"),
+        ]
+        labels = self.env["ir.attachment"].search(domain)
+        self.assertEqual(len(labels), 1, "There should be one label for this picking.")
 
         # optional: we cancel and resend the package, that should cancel itself out
         with mock_gls_client():

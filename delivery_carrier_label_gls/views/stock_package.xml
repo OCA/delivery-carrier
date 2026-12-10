@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="stock_package_view_form" model="ir.ui.view">
+        <field name="model">stock.package</field>
+        <field name="inherit_id" ref="stock.stock_package_view_form" />
+        <field name="arch" type="xml">
+            <button name="unpack" position="after">
+                <button
+                    type="object"
+                    name="open_tracking_url"
+                    string="Carrier Tracking"
+                    invisible="not parcel_tracking"
+                    help="Track your parcel in carrier information system"
+                />
+            </button>
+        </field>
+    </record>
+</odoo>

@@ -6,12 +6,10 @@
         <field name="account">CHANGE ME</field>
         <field name="password">CHANGE ME</field>
     </record>
-    <record id="carrier_account_id_gls" forcecreate="True" model="ir.property">
-        <field name="name">carrier_account_id</field>
-        <field
-            name="fields_id"
-            search="[('model','=','delivery.carrier'),('name','=','carrier_account_id')]"
-        />
-        <field name="value" eval="'carrier.account,'+str(ref('carrier_account_gls'))" />
-    </record>
+
+    <function
+        model="ir.default"
+        name="set"
+        eval="('delivery.carrier', 'carrier_account_id', ref('carrier_account_gls'))"
+    />
 </odoo>

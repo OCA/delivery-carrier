@@ -6,7 +6,7 @@ import logging
 
 import requests
 
-from odoo import _, api, fields, models
+from odoo import api, fields, models
 from odoo.exceptions import ValidationError
 
 _logger = logging.getLogger(__name__)
@@ -21,19 +21,19 @@ class DeliveryClientGls(models.TransientModel):
     _name = "delivery.client.gls"
     _description = "GLS API client"
 
-    carrier_id = fields.Many2one("delivery.carrier", "Carrier", required=True)
+    carrier_id = fields.Many2one("delivery.carrier", required=True)
 
     @api.constrains("carrier_id")
     def _constrain_carrier(self):
         for record in self:
             if record.carrier_id.delivery_type != "gls":
-                raise ValidationError(_("This is not a GLS client."))
+                raise ValidationError(record.env._("This is not a GLS client."))
 
     def _get_contact_id(self):
         self.ensure_one()
         contact_id = self.carrier_id.gls_contact_id
         if not contact_id:
-            raise ValidationError(_("Your GLS Contact ID is not configured."))
+            raise ValidationError(self.env._("Your GLS Contact ID is not configured."))
         return contact_id
 
     def _get_gls_connections_parameters(self):
@@ -42,7 +42,10 @@ class DeliveryClientGls(models.TransientModel):
         url_key = "gls_url_test" if test_mode else "gls_url"
         if not self.carrier_id[url_key]:
             raise ValidationError(
-                _(f"The {url_key} is missing in the delivery configuration.")
+                self.env._(
+                    "The %(url_key)s is missing in the delivery configuration.",
+                    url_key=url_key,
+                )
             )
         return (
             self.carrier_id[url_key],
@@ -84,17 +87,19 @@ class DeliveryClientGls(models.TransientModel):
         return response
 
     def cancel_parcel(self, parcel_tracking):
-        end_url = "shipments/cancel/%s" % parcel_tracking
+        end_url = f"shipments/cancel/{parcel_tracking}"
         response = self._post(end_url)
         if response["result"] not in ["CANCELLED", "CANCELLATION_PENDING"]:
-            raise ValidationError(_("This package cannot be cancelled anymore."))
+            raise ValidationError(
+                self.env._("This package cannot be cancelled anymore.")
+            )
         return response
 
     def getAllowedServices(self, payload):
         return self._post("shipments/allowedservices", json=payload)
 
     def getParcelShopsByCountryCode(self, country_code):
-        return self._get("parcelshop/country/%s" % country_code)
+        return self._get(f"parcelshop/country/{country_code}")
 
     def _get(self, url_endpoint, **kwargs):
         return self._request(requests.get, url_endpoint, **kwargs)
@@ -105,13 +110,15 @@ class DeliveryClientGls(models.TransientModel):
     def _request(self, verb, url_endpoint, **kwargs):
         root_url, login, password = self._get_gls_connections_parameters()
         url = root_url + url_endpoint if url_endpoint else root_url
-        _logger.info("GLS request: %s" % kwargs)
+        _logger.info("GLS request: %s", kwargs)
         response = verb(url, auth=(login, password), headers=HEADERS, **kwargs)
         log = (response.status_code, response.headers, response.content)
-        _logger.info("GLS response:\ncode: %s\nheaders: %s\ncontent: %s" % log)
+        _logger.info("GLS response:\ncode: %s\nheaders: %s\ncontent: %s", *log)
         if not response.ok:
-            error = _("GLS: cannot perform this operation. Original error: %s")
+            error = self.env._("GLS: cannot perform this operation. Original error: %s")
             msg = response.headers.get("message") or response.text
-            message = " ".join((str(response.status_code), msg or _("Unknown error.")))
+            message = " ".join(
+                (str(response.status_code), msg or self.env._("Unknown error."))
+            )
             raise ValidationError(error % message)
         return response.json()

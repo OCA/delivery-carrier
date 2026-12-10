@@ -3,7 +3,7 @@
     <record id="delivery_carrier_gls" model="delivery.carrier">
         <field name="name">GLS</field>
         <field name="delivery_type">gls</field>
-        <field name="code">GLS</field>
+        <field name="integration_level">rate_and_ship</field>
         <field name="product_id" ref="delivery_carrier_label_gls.product_product_gls" />
         <field
             name="carrier_account_id"

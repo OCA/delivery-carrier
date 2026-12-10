@@ -4,7 +4,7 @@
 import re
 from collections import defaultdict
 
-from odoo import _, models
+from odoo import models
 from odoo.exceptions import ValidationError
 
 GLS_MAX_LENGTHS = defaultdict(lambda: 40)
@@ -47,22 +47,25 @@ class ResPartner(models.Model):
             "email": "eMail",
             "zip": "ZIPCode",
             "phone": "FixedLinePhonenumber",
-            "mobile": "MobilePhoneNumber",
             "country_id.code": "CountryCode",
             "state_id.name": "Province",
         }
-        mapping_optional = {"phone", "mobile", "street2", "state_id.name"}
-        for key in mapping:
-            if "." in key:
-                value = self.mapped(key)
-                value = value[0] if value else value
+        mapping_optional = {"phone", "street2", "state_id.name"}
+        for key, gls_key in mapping.items():
+            if key == "country_id.code":
+                value = self.country_id.code
+            elif key == "state_id.name":
+                value = self.state_id.name
             else:
                 value = self[key]
             if not value and key not in mapping_optional:
-                msg = _(f"Missing required parameter {key} on partner {self.name}")
+                msg = self.env._(
+                    "Missing required parameter %(key)s on partner %(partner)s",
+                    key=key,
+                    partner=self.name,
+                )
                 raise ValidationError(msg)
             if value:
-                gls_key = mapping[key]
                 address_payload[gls_key] = value[: GLS_MAX_LENGTHS[gls_key]]
         if address_payload["CountryCode"] == "MC":  # for GLS Monaco is France
             address_payload["CountryCode"] = "FR"  # read commit for explanation
@@ -81,6 +84,10 @@ class ResPartner(models.Model):
         normalize, validate = COUNTRY_NORMALIZE_VALIDATE[country_code]
         iso_zip = normalize(self.zip)
         if validate_raises and not validate(iso_zip):
-            msg = _(f"Not a valid ZIP code for country {country_code}: {self.zip}")
+            msg = self.env._(
+                "Not a valid ZIP code for country %(country)s: %(zip)s",
+                country=country_code,
+                zip=self.zip,
+            )
             raise ValidationError(msg)
         return iso_zip

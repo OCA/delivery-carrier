@@ -37,7 +37,12 @@ class TestGLS(TransactionCase):
         super().setUpClass()
         cls.company = cls.env.user.company_id
 
-        vals_product = {"name": "product", "type": "product", "weight": 0.5}
+        vals_product = {
+            "name": "product",
+            "type": "consu",
+            "is_storable": True,
+            "weight": 0.5,
+        }
         cls.product = cls.env["product.product"].create(vals_product)
         vals_partner = {
             "name": "partner",
@@ -103,7 +108,7 @@ def mock_gls_client(mock_client=None):
     mock_client = mock_client or MockGlsClient()
     mock_path_prefix = "odoo.addons.delivery_carrier_label_gls.models"
     mock_path_class = "delivery_carrier.DeliveryCarrier._get_gls_client"
-    mock_path = ".".join((mock_path_prefix, mock_path_class))
+    mock_path = f"{mock_path_prefix}.{mock_path_class}"
     with mock.patch(mock_path, return_value=mock_client) as mocked:
         yield mocked, mock_client
 

@@ -6,8 +6,6 @@
         <field name="user_id" ref="base.user_root" />
         <field name="interval_number" eval="1" />
         <field name="interval_type">days</field>
-        <field name="numbercall" eval="-1" />
-        <field name="doall" eval="False" />
         <field
             name="model_id"
             ref="delivery_carrier_label_gls.model_delivery_report_gls_wizard"
