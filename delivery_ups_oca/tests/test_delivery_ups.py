@@ -8,6 +8,8 @@ from unittest import mock
 
 from odoo.tests import Form, common
 
+from odoo.addons.delivery_ups_oca.models.ups_request import UpsRequest
+
 _module_ns = "odoo.addons.delivery_ups_oca"
 _provider_class = _module_ns + ".models.ups_request.UpsRequest"
 
@@ -163,3 +165,13 @@ class TestDeliveryUps(TestDeliveryUpsBase):
                 self.picking.cancel_shipment()
                 self.assertFalse(self.picking.carrier_tracking_ref)
                 self.assertEqual(self.picking.delivery_state, "canceled_shipment")
+
+    def test_ups_prepare_create_shipping_zero_packages(self):
+        """Guard against ZeroDivisionError when number_of_packages is 0."""
+        self.carrier.ups_use_packages_from_picking = False
+        ups_request = UpsRequest(self.carrier)
+        self.picking.shipping_weight = 12.0
+        self.picking.number_of_packages = 0
+        result = ups_request._prepare_create_shipping(self.picking)
+        shipment = result["ShipmentRequest"]["Shipment"]
+        self.assertEqual(shipment["Package"], [])
