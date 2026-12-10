@@ -1,6 +1,5 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo>
-
     <record id="report_delivery_report_gls" model="ir.actions.report">
         <field name="model">delivery.report.gls</field>
         <field name="name">GLS Delivery Report</field>
@@ -15,5 +14,4 @@
         <field name="binding_model_id" ref="model_delivery_report_gls" />
         <field name="binding_type">report</field>
     </record>
-
 </odoo>

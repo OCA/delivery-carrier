@@ -4,7 +4,6 @@ from odoo import api, models
 
 
 class ShippingLabel(models.Model):
-
     _inherit = "shipping.label"
 
     @api.model

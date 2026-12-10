@@ -108,7 +108,7 @@ def mock_gls_client(mock_client=None):
         yield mocked, mock_client
 
 
-class MockGlsClient(object):
+class MockGlsClient:
     def __init__(self):
         self.report_counter = 0
 

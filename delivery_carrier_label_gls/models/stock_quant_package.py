@@ -72,7 +72,7 @@ class StockQuantPackage(models.Model):
         return {
             "Product": self.package_type_id.shipper_package_code,
             "Consignee": {"Address": partner._gls_prepare_address()},
-            "ShipmentUnit": [{"Weight": "{:05.2f}".format(weight)}],
+            "ShipmentUnit": [{"Weight": f"{weight:05.2f}"}],
             "ShipmentReference": [reference],
             "Service": self._gls_prepare_package_service(),
         }

@@ -25,4 +25,4 @@ class DeliveryReport(models.Model):
     def _compute_display_name(self):
         for record in self:
             carrier_name = record.carrier_id.name or "GLS"
-            record.display_name = "{}/{}".format(carrier_name, record.report_datetime)
+            record.display_name = f"{carrier_name}/{record.report_datetime}"

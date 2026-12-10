@@ -1,12 +1,12 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <odoo noupdate="1">
-  <record id="carrier_account_gls" model="carrier.account">
-    <field name="name">GLS</field>
-    <field name="delivery_type">gls</field>
-    <field name="account">CHANGE ME</field>
-    <field name="password">CHANGE ME</field>
-  </record>
-    <record forcecreate="True" id="carrier_account_id_gls" model="ir.property">
+    <record id="carrier_account_gls" model="carrier.account">
+        <field name="name">GLS</field>
+        <field name="delivery_type">gls</field>
+        <field name="account">CHANGE ME</field>
+        <field name="password">CHANGE ME</field>
+    </record>
+    <record id="carrier_account_id_gls" forcecreate="True" model="ir.property">
         <field name="name">carrier_account_id</field>
         <field
             name="fields_id"
