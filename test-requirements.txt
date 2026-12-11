@@ -1,0 +1,1 @@
+odoo-addon-delivery_carrier_account @ git+https://github.com/OCA/delivery-carrier.git@refs/pull/1325/head#subdirectory=delivery_carrier_account
