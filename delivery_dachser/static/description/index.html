@@ -1,0 +1,578 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="generator" content="Docutils: https://docutils.sourceforge.io/" />
+<title>Delivery Dachser</title>
+<style type="text/css">
+
+/*
+:Author: David Goodger (goodger@python.org)
+:Id: $Id: html4css1.css 9511 2024-01-13 09:50:07Z milde $
+:Copyright: This stylesheet has been placed in the public domain.
+
+Default cascading style sheet for the HTML output of Docutils.
+Despite the name, some widely supported CSS2 features are used.
+
+See https://docutils.sourceforge.io/docs/howto/html-stylesheets.html for how to
+customize this style sheet.
+*/
+
+/* used to remove borders from tables and images */
+.borderless, table.borderless td, table.borderless th {
+  border: 0 }
+
+table.borderless td, table.borderless th {
+  /* Override padding for "table.docutils td" with "! important".
+     The right padding separates the table cells. */
+  padding: 0 0.5em 0 0 ! important }
+
+.first {
+  /* Override more specific margin styles with "! important". */
+  margin-top: 0 ! important }
+
+.last, .with-subtitle {
+  margin-bottom: 0 ! important }
+
+.hidden {
+  display: none }
+
+.subscript {
+  vertical-align: sub;
+  font-size: smaller }
+
+.superscript {
+  vertical-align: super;
+  font-size: smaller }
+
+a.toc-backref {
+  text-decoration: none ;
+  color: black }
+
+blockquote.epigraph {
+  margin: 2em 5em ; }
+
+dl.docutils dd {
+  margin-bottom: 0.5em }
+
+object[type="image/svg+xml"], object[type="application/x-shockwave-flash"] {
+  overflow: hidden;
+}
+
+/* Uncomment (and remove this text!) to get bold-faced definition list terms
+dl.docutils dt {
+  font-weight: bold }
+*/
+
+div.abstract {
+  margin: 2em 5em }
+
+div.abstract p.topic-title {
+  font-weight: bold ;
+  text-align: center }
+
+div.admonition, div.attention, div.caution, div.danger, div.error,
+div.hint, div.important, div.note, div.tip, div.warning {
+  margin: 2em ;
+  border: medium outset ;
+  padding: 1em }
+
+div.admonition p.admonition-title, div.hint p.admonition-title,
+div.important p.admonition-title, div.note p.admonition-title,
+div.tip p.admonition-title {
+  font-weight: bold ;
+  font-family: sans-serif }
+
+div.attention p.admonition-title, div.caution p.admonition-title,
+div.danger p.admonition-title, div.error p.admonition-title,
+div.warning p.admonition-title, .code .error {
+  color: red ;
+  font-weight: bold ;
+  font-family: sans-serif }
+
+/* Uncomment (and remove this text!) to get reduced vertical space in
+   compound paragraphs.
+div.compound .compound-first, div.compound .compound-middle {
+  margin-bottom: 0.5em }
+
+div.compound .compound-last, div.compound .compound-middle {
+  margin-top: 0.5em }
+*/
+
+div.dedication {
+  margin: 2em 5em ;
+  text-align: center ;
+  font-style: italic }
+
+div.dedication p.topic-title {
+  font-weight: bold ;
+  font-style: normal }
+
+div.figure {
+  margin-left: 2em ;
+  margin-right: 2em }
+
+div.footer, div.header {
+  clear: both;
+  font-size: smaller }
+
+div.line-block {
+  display: block ;
+  margin-top: 1em ;
+  margin-bottom: 1em }
+
+div.line-block div.line-block {
+  margin-top: 0 ;
+  margin-bottom: 0 ;
+  margin-left: 1.5em }
+
+div.sidebar {
+  margin: 0 0 0.5em 1em ;
+  border: medium outset ;
+  padding: 1em ;
+  background-color: #ffffee ;
+  width: 40% ;
+  float: right ;
+  clear: right }
+
+div.sidebar p.rubric {
+  font-family: sans-serif ;
+  font-size: medium }
+
+div.system-messages {
+  margin: 5em }
+
+div.system-messages h1 {
+  color: red }
+
+div.system-message {
+  border: medium outset ;
+  padding: 1em }
+
+div.system-message p.system-message-title {
+  color: red ;
+  font-weight: bold }
+
+div.topic {
+  margin: 2em }
+
+h1.section-subtitle, h2.section-subtitle, h3.section-subtitle,
+h4.section-subtitle, h5.section-subtitle, h6.section-subtitle {
+  margin-top: 0.4em }
+
+h1.title {
+  text-align: center }
+
+h2.subtitle {
+  text-align: center }
+
+hr.docutils {
+  width: 75% }
+
+img.align-left, .figure.align-left, object.align-left, table.align-left {
+  clear: left ;
+  float: left ;
+  margin-right: 1em }
+
+img.align-right, .figure.align-right, object.align-right, table.align-right {
+  clear: right ;
+  float: right ;
+  margin-left: 1em }
+
+img.align-center, .figure.align-center, object.align-center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+table.align-center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.align-left {
+  text-align: left }
+
+.align-center {
+  clear: both ;
+  text-align: center }
+
+.align-right {
+  text-align: right }
+
+/* reset inner alignment in figures */
+div.align-right {
+  text-align: inherit }
+
+/* div.align-center * { */
+/*   text-align: left } */
+
+.align-top    {
+  vertical-align: top }
+
+.align-middle {
+  vertical-align: middle }
+
+.align-bottom {
+  vertical-align: bottom }
+
+ol.simple, ul.simple {
+  margin-bottom: 1em }
+
+ol.arabic {
+  list-style: decimal }
+
+ol.loweralpha {
+  list-style: lower-alpha }
+
+ol.upperalpha {
+  list-style: upper-alpha }
+
+ol.lowerroman {
+  list-style: lower-roman }
+
+ol.upperroman {
+  list-style: upper-roman }
+
+p.attribution {
+  text-align: right ;
+  margin-left: 50% }
+
+p.caption {
+  font-style: italic }
+
+p.credits {
+  font-style: italic ;
+  font-size: smaller }
+
+p.label {
+  white-space: nowrap }
+
+p.rubric {
+  font-weight: bold ;
+  font-size: larger ;
+  color: maroon ;
+  text-align: center }
+
+p.sidebar-title {
+  font-family: sans-serif ;
+  font-weight: bold ;
+  font-size: larger }
+
+p.sidebar-subtitle {
+  font-family: sans-serif ;
+  font-weight: bold }
+
+p.topic-title {
+  font-weight: bold }
+
+pre.address {
+  margin-bottom: 0 ;
+  margin-top: 0 ;
+  font: inherit }
+
+pre.literal-block, pre.doctest-block, pre.math, pre.code {
+  margin-left: 2em ;
+  margin-right: 2em }
+
+pre.code .ln { color: gray; } /* line numbers */
+pre.code, code { background-color: #eeeeee }
+pre.code .comment, code .comment { color: #5C6576 }
+pre.code .keyword, code .keyword { color: #3B0D06; font-weight: bold }
+pre.code .literal.string, code .literal.string { color: #0C5404 }
+pre.code .name.builtin, code .name.builtin { color: #352B84 }
+pre.code .deleted, code .deleted { background-color: #DEB0A1}
+pre.code .inserted, code .inserted { background-color: #A3D289}
+
+span.classifier {
+  font-family: sans-serif ;
+  font-style: oblique }
+
+span.classifier-delimiter {
+  font-family: sans-serif ;
+  font-weight: bold }
+
+span.interpreted {
+  font-family: sans-serif }
+
+span.option {
+  white-space: nowrap }
+
+span.pre {
+  white-space: pre }
+
+span.problematic, pre.problematic {
+  color: red }
+
+span.section-subtitle {
+  /* font-size relative to parent (h1..h6 element) */
+  font-size: 80% }
+
+table.citation {
+  border-left: solid 1px gray;
+  margin-left: 1px }
+
+table.docinfo {
+  margin: 2em 4em }
+
+table.docutils {
+  margin-top: 0.5em ;
+  margin-bottom: 0.5em }
+
+table.footnote {
+  border-left: solid 1px black;
+  margin-left: 1px }
+
+table.docutils td, table.docutils th,
+table.docinfo td, table.docinfo th {
+  padding-left: 0.5em ;
+  padding-right: 0.5em ;
+  vertical-align: top }
+
+table.docutils th.field-name, table.docinfo th.docinfo-name {
+  font-weight: bold ;
+  text-align: left ;
+  white-space: nowrap ;
+  padding-left: 0 }
+
+/* "booktabs" style (no vertical lines) */
+table.docutils.booktabs {
+  border: 0px;
+  border-top: 2px solid;
+  border-bottom: 2px solid;
+  border-collapse: collapse;
+}
+table.docutils.booktabs * {
+  border: 0px;
+}
+table.docutils.booktabs th {
+  border-bottom: thin solid;
+  text-align: left;
+}
+
+h1 tt.docutils, h2 tt.docutils, h3 tt.docutils,
+h4 tt.docutils, h5 tt.docutils, h6 tt.docutils {
+  font-size: 100% }
+
+ul.auto-toc {
+  list-style-type: none }
+
+</style>
+</head>
+<body>
+<div class="document">
+
+
+<a class="reference external image-reference" href="https://odoo-community.org/get-involved?utm_source=readme">
+<img alt="Odoo Community Association" src="https://odoo-community.org/readme-banner-image" />
+</a>
+<div class="section" id="delivery-dachser">
+<h1>Delivery Dachser</h1>
+<!-- !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!! This file is generated by oca-gen-addon-readme !!
+!! changes will be overwritten.                   !!
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+!! source digest: sha256:10ca55c12d1636a07b07a4f6e76e22240b43d504c606c86213c3c5830a44b1ce
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! -->
+<p><a class="reference external image-reference" href="https://odoo-community.org/page/development-status"><img alt="Beta" src="https://img.shields.io/badge/maturity-Beta-yellow.png" /></a> <a class="reference external image-reference" href="http://www.gnu.org/licenses/agpl-3.0-standalone.html"><img alt="License: AGPL-3" src="https://img.shields.io/badge/license-AGPL--3-blue.png" /></a> <a class="reference external image-reference" href="https://github.com/OCA/delivery-carrier/tree/20.0/delivery_dachser"><img alt="OCA/delivery-carrier" src="https://img.shields.io/badge/github-OCA%2Fdelivery--carrier-lightgray.png?logo=github" /></a> <a class="reference external image-reference" href="https://translation.odoo-community.org/projects/delivery-carrier-20-0/delivery-carrier-20-0-delivery_dachser"><img alt="Translate me on Weblate" src="https://img.shields.io/badge/weblate-Translate%20me-F47D42.png" /></a> <a class="reference external image-reference" href="https://runboat.odoo-community.org/builds?repo=OCA/delivery-carrier&amp;target_branch=20.0"><img alt="Try me on Runboat" src="https://img.shields.io/badge/runboat-Try%20me-875A7B.png" /></a></p>
+<p>This module integrates Odoo’s <tt class="docutils literal">delivery</tt> framework (along with
+<tt class="docutils literal">delivery_package_number</tt>, <tt class="docutils literal">delivery_state</tt>, and
+<tt class="docutils literal">stock_picking_volume</tt>) with <strong>Dachser REST API v2</strong>
+(<tt class="docutils literal"><span class="pre">https://api-gateway.dachser.com/rest/v2</span></tt>), providing European
+Logistics (<tt class="docutils literal">T</tt>) and Food Logistics (<tt class="docutils literal">F</tt>) shipping automation:</p>
+<ul class="simple">
+<li><strong>Online Freight Quotations (``sale.order``)</strong>:<ul>
+<li>Live rate calculation via <tt class="docutils literal">POST /rest/v2/quotations</tt> with currency
+conversion and automatic Incoterm-to-Frankatur mapping (<tt class="docutils literal">EXW</tt>,
+<tt class="docutils literal">FCA</tt>, <tt class="docutils literal">DAP</tt>, <tt class="docutils literal">DDP</tt>, etc.).</li>
+<li>Compatible with OCA <tt class="docutils literal">delivery_price_method</tt> when fixed or
+rule-based local pricing is desired.</li>
+</ul>
+</li>
+<li><strong>Shipment &amp; Picking Submission (``stock.picking``)</strong>:<ul>
+<li>Transport order creation
+(<tt class="docutils literal">POST <span class="pre">/rest/v2/transportorders/{basket}</span></tt>) in <tt class="docutils literal">imported</tt>,
+<tt class="docutils literal">labelled</tt>, or <tt class="docutils literal">sent</tt> baskets, plus standalone label generation
+(<tt class="docutils literal">POST /rest/v2/labels</tt>) with automatic test-environment fallback.</li>
+<li>Native integration with <tt class="docutils literal">delivery_package_number</tt>
+(<tt class="docutils literal">number_of_packages</tt>), <tt class="docutils literal">delivery_state</tt> (<tt class="docutils literal">delivery_state</tt>,
+<tt class="docutils literal">tracking_state</tt>, <tt class="docutils literal">tracking_state_history</tt>, <tt class="docutils literal">tracking_json</tt>,
+<tt class="docutils literal">date_delivered</tt>, <tt class="docutils literal">pod_file</tt>), and <tt class="docutils literal">stock_picking_volume</tt>
+(<tt class="docutils literal">volume</tt>).</li>
+<li>Automatic assignment of 18-digit <strong>GS1 SSCC</strong> codes to physical Odoo
+packages (<tt class="docutils literal">stock.quant.package</tt>).</li>
+<li>Automatic 30-character street and name splitting complying with
+Dachser REST API v2 schema constraints.</li>
+</ul>
+</li>
+<li><strong>Label Generation (PDF &amp; Thermal ZPL)</strong>:<ul>
+<li>Instant attachment of <strong>PDF</strong> (<tt class="docutils literal">P</tt>) or <strong>ZPL</strong> (<tt class="docutils literal">Z</tt>) shipping
+labels on the picking, supporting GS1 <strong>EAN</strong> 1D barcodes and <strong>2D
+DataMatrix (DMC)</strong> labels.</li>
+<li>One-click label reprinting (<tt class="docutils literal">dachser_get_label</tt>), deferred TMS
+confirmation (<tt class="docutils literal">dachser_send_to_tms</tt>), and return label generation
+(<tt class="docutils literal">dachser_get_return_label</tt>).</li>
+</ul>
+</li>
+<li><strong>Live Tracking, Event History &amp; Signed POD</strong>:<ul>
+<li>Direct link to <strong>Dachser eLogistics ShipmentPointer</strong>.</li>
+<li>Live shipment status (<tt class="docutils literal">GET /rest/v2/shipmentstatus</tt>), full
+chronological event history (<tt class="docutils literal">GET /rest/v2/shipmenthistory</tt>), and
+automatic signed <strong>Proof of Delivery (POD PDF)</strong> download
+(<tt class="docutils literal">GET /rest/v2/pods</tt>) stored in <tt class="docutils literal">delivery_state</tt>’s <tt class="docutils literal">pod_file</tt>.</li>
+</ul>
+</li>
+<li><strong>Daily Loading Manifest (Transfer List)</strong>:<ul>
+<li>Wizard to download the daily <strong>Transfer List PDF</strong>
+(<tt class="docutils literal">GET <span class="pre">/rest/v2/transferlists/{orderdate}</span></tt>) for the Dachser driver.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Table of contents</strong></p>
+<div class="contents local topic" id="contents">
+<ul class="simple">
+<li><a class="reference internal" href="#installation" id="toc-entry-1">Installation</a></li>
+<li><a class="reference internal" href="#configuration" id="toc-entry-2">Configuration</a></li>
+<li><a class="reference internal" href="#usage" id="toc-entry-3">Usage</a><ul>
+<li><a class="reference internal" href="#calculating-shipping-rates-on-sales-orders" id="toc-entry-4">Calculating Shipping Rates on Sales Orders</a></li>
+<li><a class="reference internal" href="#sending-shipments-printing-labels-from-pickings" id="toc-entry-5">Sending Shipments &amp; Printing Labels from Pickings</a></li>
+<li><a class="reference internal" href="#downloading-the-daily-loading-manifest-transfer-list" id="toc-entry-6">Downloading the Daily Loading Manifest (Transfer List)</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#bug-tracker" id="toc-entry-7">Bug Tracker</a></li>
+<li><a class="reference internal" href="#credits" id="toc-entry-8">Credits</a><ul>
+<li><a class="reference internal" href="#authors" id="toc-entry-9">Authors</a></li>
+<li><a class="reference internal" href="#contributors" id="toc-entry-10">Contributors</a></li>
+<li><a class="reference internal" href="#maintainers" id="toc-entry-11">Maintainers</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<div class="section" id="installation">
+<h2><a class="toc-backref" href="#toc-entry-1">Installation</a></h2>
+<p>It depends on the modules delivery_package_number, delivery_state and
+stock_picking_volum that can be found on OCA/delivery-carrier.</p>
+</div>
+<div class="section" id="configuration">
+<h2><a class="toc-backref" href="#toc-entry-2">Configuration</a></h2>
+<p>To configure this module:</p>
+<ol class="arabic simple">
+<li>Go to <strong>Inventory &gt; Configuration &gt; Delivery &gt; Shipping Methods</strong> (or
+<strong>Sales &gt; Configuration &gt; Shipping Methods</strong>).</li>
+<li>Create a new shipping method (or open an existing one) with
+<strong>Provider</strong> = <tt class="docutils literal">Dachser</tt>.</li>
+<li>In the <strong>Dachser Configuration</strong> tab:<ul>
+<li>Enter your <strong>Dachser Api Key</strong> (<tt class="docutils literal"><span class="pre">X-API-Key</span></tt> token from the
+<a class="reference external" href="https://api-portal.dachser.com/bi.b2b.portal/api?2">Dachser API
+Portal</a>) and
+toggle <strong>Production Environment</strong> as appropriate.</li>
+<li>Set your <strong>Dachser Branch ID</strong> (e.g. <tt class="docutils literal">193</tt>), <strong>Dachser Customer
+ID</strong>, <strong>Division Code</strong> (<tt class="docutils literal">T</tt> for European Logistics, <tt class="docutils literal">F</tt> for
+Food Logistics), <strong>Product Code</strong> (<tt class="docutils literal">Y</tt> targoflex, <tt class="docutils literal">Z</tt>
+targospeed, <tt class="docutils literal">N</tt> classicline/vengoflex, etc.), and <strong>Term Code</strong>
+(<tt class="docutils literal">031</tt> Free delivered, <tt class="docutils literal">021</tt> EXW, etc.).</li>
+<li>Choose your <strong>Packaging Code</strong>, <strong>Packaging Type</strong>
+(<tt class="docutils literal">stock.package.type</tt>), <strong>Label Format</strong> (<tt class="docutils literal">PDF</tt> or <tt class="docutils literal">ZPL</tt>),
+and target eLogistics <strong>Basket</strong> (<tt class="docutils literal">sent</tt>, <tt class="docutils literal">labelled</tt>, or
+<tt class="docutils literal">imported</tt>).</li>
+</ul>
+</li>
+<li><em>(Optional)</em> Install <tt class="docutils literal">delivery_price_method</tt> if you wish to define
+fixed or rule-based local shipping prices instead of querying
+<tt class="docutils literal">POST /rest/v2/quotations</tt>.</li>
+</ol>
+</div>
+<div class="section" id="usage">
+<h2><a class="toc-backref" href="#toc-entry-3">Usage</a></h2>
+<div class="section" id="calculating-shipping-rates-on-sales-orders">
+<h3><a class="toc-backref" href="#toc-entry-4">Calculating Shipping Rates on Sales Orders</a></h3>
+<ol class="arabic simple">
+<li>Create or open a <strong>Sales Order</strong> and click <strong>Add shipping</strong>.</li>
+<li>Select <strong>Dachser</strong> and click <strong>Get rate</strong> to fetch the live quotation
+from Dachser REST API v2.</li>
+<li>Click <strong>Add</strong> to create the delivery line on the sales order.</li>
+</ol>
+</div>
+<div class="section" id="sending-shipments-printing-labels-from-pickings">
+<h3><a class="toc-backref" href="#toc-entry-5">Sending Shipments &amp; Printing Labels from Pickings</a></h3>
+<ol class="arabic simple">
+<li>Validate the outgoing <strong>Delivery Order</strong> (<tt class="docutils literal">stock.picking</tt>) or click
+<strong>Send to Shipper</strong>.</li>
+<li>Odoo sends the transport order to Dachser, assigns <strong>SSCC</strong> codes to
+the packages, updates <tt class="docutils literal">delivery_state</tt> and
+<tt class="docutils literal">tracking_state_history</tt>, records <tt class="docutils literal">carrier_tracking_ref</tt>, and
+attaches the <strong>PDF/ZPL label</strong> in the chatter.</li>
+<li>From the picking form you can also:<ul>
+<li>Click <strong>Dachser Label</strong> to reprint PDF/ZPL labels.</li>
+<li>Click <strong>Send to Dachser TMS</strong> when the order was created in
+<tt class="docutils literal">imported</tt> or <tt class="docutils literal">labelled</tt> state.</li>
+<li>Click <strong>Print Return Label</strong> to generate a Dachser return label.</li>
+<li>Use <strong>Tracking</strong> to open Dachser eLogistics ShipmentPointer, or
+rely on <tt class="docutils literal">delivery_state</tt>’s scheduled action
+(<tt class="docutils literal">tracking_state_update</tt>) to automatically synchronize
+<tt class="docutils literal">delivery_state</tt>, <tt class="docutils literal">tracking_state_history</tt>, and download the
+signed <strong>POD PDF</strong> into <tt class="docutils literal">pod_file</tt>.</li>
+</ul>
+</li>
+</ol>
+</div>
+<div class="section" id="downloading-the-daily-loading-manifest-transfer-list">
+<h3><a class="toc-backref" href="#toc-entry-6">Downloading the Daily Loading Manifest (Transfer List)</a></h3>
+<ol class="arabic simple">
+<li>Open the Dachser shipping method and click the <strong>Daily Manifest</strong>
+smart button.</li>
+<li>Select the <strong>Order Date</strong> (and optional <strong>Order Group</strong>) and click
+<strong>Query and Download PDF Manifest</strong>.</li>
+</ol>
+</div>
+</div>
+<div class="section" id="bug-tracker">
+<h2><a class="toc-backref" href="#toc-entry-7">Bug Tracker</a></h2>
+<p>Bugs are tracked on <a class="reference external" href="https://github.com/OCA/delivery-carrier/issues">GitHub Issues</a>.
+In case of trouble, please check there if your issue has already been reported.
+If you spotted it first, help us to smash it by providing a detailed and welcomed
+<a class="reference external" href="https://github.com/OCA/delivery-carrier/issues/new?body=module:%20delivery_dachser%0Aversion:%2020.0%0A%0A**Steps%20to%20reproduce**%0A-%20...%0A%0A**Current%20behavior**%0A%0A**Expected%20behavior**">feedback</a>.</p>
+<p>Do not contact contributors directly about support or help with technical issues.</p>
+</div>
+<div class="section" id="credits">
+<h2><a class="toc-backref" href="#toc-entry-8">Credits</a></h2>
+<div class="section" id="authors">
+<h3><a class="toc-backref" href="#toc-entry-9">Authors</a></h3>
+<ul class="simple">
+<li>Tecnativa</li>
+<li>Acysos S.L.</li>
+</ul>
+</div>
+<div class="section" id="contributors">
+<h3><a class="toc-backref" href="#toc-entry-10">Contributors</a></h3>
+<ul class="simple">
+<li><a class="reference external" href="https://www.tecnativa.com">Tecnativa</a>:<ul>
+<li>Víctor Martínez</li>
+</ul>
+</li>
+<li><a class="reference external" href="https://www.acysos.com">Acysos S.L.</a>:<ul>
+<li>Ignacio Ibeas <a class="reference external" href="mailto:ignacio&#64;acysos.com">ignacio&#64;acysos.com</a></li>
+</ul>
+</li>
+<li><a class="reference external" href="https://www.acysos.com">Acysos S.L.</a></li>
+</ul>
+</div>
+<div class="section" id="maintainers">
+<h3><a class="toc-backref" href="#toc-entry-11">Maintainers</a></h3>
+<p>This module is maintained by the OCA.</p>
+<a class="reference external image-reference" href="https://odoo-community.org">
+<img alt="Odoo Community Association" src="https://odoo-community.org/logo.png" />
+</a>
+<p>OCA, or the Odoo Community Association, is a nonprofit organization whose
+mission is to support the collaborative development of Odoo features and
+promote its widespread use.</p>
+<p>Current <a class="reference external" href="https://odoo-community.org/page/maintainer-role">maintainer</a>:</p>
+<p><a class="reference external image-reference" href="https://github.com/victoralmau"><img alt="victoralmau" src="https://github.com/victoralmau.png?size=40px" /></a></p>
+<p>This module is part of the <a class="reference external" href="https://github.com/OCA/delivery-carrier/tree/20.0/delivery_dachser">OCA/delivery-carrier</a> project on GitHub.</p>
+<p>You are welcome to contribute. To learn how please visit <a class="reference external" href="https://odoo-community.org/page/Contribute">https://odoo-community.org/page/Contribute</a>.</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
