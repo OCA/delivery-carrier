@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-23 17:30+0000\n"
+"PO-Revision-Date: 2026-12-14 14:50+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model.fields,field_description:delivery_roulier_laposte_fr.field_stock_picking__laposte_insurance
@@ -73,13 +73,15 @@ msgstr "Aseguramento 900 €"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model,name:delivery_roulier_laposte_fr.model_carrier_account
+#, fuzzy
 msgid "Base account datas"
-msgstr ""
+msgstr "Datos da conta base"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model.fields,field_description:delivery_roulier_laposte_fr.field_stock_package_type__package_carrier_type
+#, fuzzy
 msgid "Carrier"
-msgstr ""
+msgstr "Transportista"
 
 #. module: delivery_roulier_laposte_fr
 #: model:delivery.carrier,name:delivery_roulier_laposte_fr.delivery_carrier_DOM
@@ -123,13 +125,15 @@ msgstr "Gastos de envío - Laposte"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model.fields.selection,name:delivery_roulier_laposte_fr.selection__carrier_account__laposte_fr_file_format__dpl_10x15_203dpi
+#, fuzzy
 msgid "DPL 10x15 203dpi"
-msgstr ""
+msgstr "DPL 10x15 203dpi"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model.fields.selection,name:delivery_roulier_laposte_fr.selection__carrier_account__laposte_fr_file_format__dpl_10x15_300dpi
+#, fuzzy
 msgid "DPL 10x15 300dpi"
-msgstr ""
+msgstr "DPL 10x15 300dpi"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model.fields,field_description:delivery_roulier_laposte_fr.field_stock_picking__display_insurance
@@ -143,7 +147,7 @@ msgstr ""
 #. module: delivery_roulier_laposte_fr
 #. odoo-python
 #: code:addons/delivery_roulier_laposte_fr/models/stock_quant_package.py:0
-#, python-format
+#, fuzzy, python-format
 msgid ""
 "Incident\n"
 "-----------\n"
@@ -152,16 +156,24 @@ msgid ""
 "-----------------------------\n"
 "%(displ_data_transmitted)s"
 msgstr ""
+"Incidente\n"
+"-----------\n"
+"%(displ_exception_message)s\n"
+"Datos transmitidos:\n"
+"-----------------------------\n"
+"%(displ_data_transmitted)s"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model.fields.selection,name:delivery_roulier_laposte_fr.selection__stock_package_type__package_carrier_type__laposte_fr
+#, fuzzy
 msgid "La Poste"
-msgstr ""
+msgstr "La Poste"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model.fields,field_description:delivery_roulier_laposte_fr.field_carrier_account__laposte_fr_file_format
+#, fuzzy
 msgid "Label format"
-msgstr ""
+msgstr "Formato de etiqueta"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model.fields.selection,name:delivery_roulier_laposte_fr.selection__delivery_carrier__delivery_type__laposte_fr
@@ -175,13 +187,15 @@ msgstr "Non mecanizable"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model.fields.selection,name:delivery_roulier_laposte_fr.selection__carrier_account__laposte_fr_file_format__pdf_10x15_300dpi
+#, fuzzy
 msgid "PDF 10x15 300dpi"
-msgstr ""
+msgstr "PDF 10x15 300dpi"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model.fields.selection,name:delivery_roulier_laposte_fr.selection__carrier_account__laposte_fr_file_format__pdf_a4_300dpi
+#, fuzzy
 msgid "PDF A4 300dpi"
-msgstr ""
+msgstr "PDF A4 300dpi"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model,name:delivery_roulier_laposte_fr.model_stock_quant_package
@@ -256,8 +270,9 @@ msgstr "Métodos de Envío"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model,name:delivery_roulier_laposte_fr.model_stock_package_type
+#, fuzzy
 msgid "Stock package type"
-msgstr ""
+msgstr "Tipo de paquete de existencias"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model,name:delivery_roulier_laposte_fr.model_stock_picking
@@ -266,10 +281,12 @@ msgstr "Transferencia"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model.fields.selection,name:delivery_roulier_laposte_fr.selection__carrier_account__laposte_fr_file_format__zpl_10x15_203dpi
+#, fuzzy
 msgid "ZPL 10x15 203dpi"
-msgstr ""
+msgstr "ZPL 10x15 203dpi"
 
 #. module: delivery_roulier_laposte_fr
 #: model:ir.model.fields.selection,name:delivery_roulier_laposte_fr.selection__carrier_account__laposte_fr_file_format__zpl_10x15_300dpi
+#, fuzzy
 msgid "ZPL 10x15 300dpi"
-msgstr ""
+msgstr "ZPL 10x15 300dpi"
