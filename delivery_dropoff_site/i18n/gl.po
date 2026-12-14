@@ -6,21 +6,25 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 19:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__supplier_invoice_count
+#, fuzzy
 msgid "# Vendor Bills"
-msgstr ""
+msgstr "# Facturas de provedor"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__type
+#, fuzzy
 msgid ""
 "- Contact: Use this to organize the contact details of employees of a given company (e.g. CEO, CFO, ...).\n"
 "- Invoice Address : Preferred address for all invoices. Selected by default when you invoice an order that belongs to this company.\n"
@@ -28,352 +32,435 @@ msgid ""
 "- Private: Private addresses are only visible by authorized users and contain sensitive data (employee home addresses, ...).\n"
 "- Other: Other address for the company (e.g. subsidiary, ...)"
 msgstr ""
+"- Contacto: use isto para organizar os detalles de contacto dos empregados "
+"de calquera empresa (p. ex. CEO, CFO, ...).\n"
+"- Enderezo de factura: o enderezo preferido para todas as facturas. "
+"Selecciónase automaticamente cando se factura un pedido que pertence a esta "
+"empresa.\n"
+"- Enderezo de envío: o enderezo preferido para todas as entregas. "
+"Selecciónase automaticamente cando se entrega un pedido que pertence a esta "
+"empresa.\n"
+"- Privada: os enderezos privados só son visibles para usuarios autorizados e "
+"conteñen información sensible (enderezos dos empregados, ...).\n"
+"- Outra: outros enderezos da empresa (p. ex. sucursais, ...)."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__property_account_payable_id
+#, fuzzy
 msgid "Account Payable"
-msgstr ""
+msgstr "Conta a pagar"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__property_account_receivable_id
+#, fuzzy
 msgid "Account Receivable"
-msgstr ""
+msgstr "Conta a cobrar"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__message_needaction
+#, fuzzy
 msgid "Action Needed"
-msgstr ""
+msgstr "Acción necesaria"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__active_lang_count
+#, fuzzy
 msgid "Active Lang Count"
-msgstr ""
+msgstr "Número de idiomas activos"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__activity_ids
+#, fuzzy
 msgid "Activities"
-msgstr ""
+msgstr "Actividades"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__activity_exception_decoration
+#, fuzzy
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Indicador de excepción de actividade"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__activity_state
+#, fuzzy
 msgid "Activity State"
-msgstr ""
+msgstr "Estado da actividade"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__activity_type_icon
+#, fuzzy
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icona do tipo de actividade"
 
 #. module: delivery_dropoff_site
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
+#, fuzzy
 msgid "Address"
-msgstr ""
+msgstr "Enderezo"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__type
+#, fuzzy
 msgid "Address Type"
-msgstr ""
+msgstr "Tipo de enderezo"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__lang
+#, fuzzy
 msgid ""
 "All the emails and documents sent to this contact will be translated in this"
 " language."
 msgstr ""
+"Todos os correos electrónicos e documentos enviados a este contacto "
+"traduciranse neste idioma."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__message_attachment_count
+#, fuzzy
 msgid "Attachment Count"
-msgstr ""
+msgstr "Número de ficheiros adxuntos"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__receipt_reminder_email
+#, fuzzy
 msgid ""
 "Automatically send a confirmation email to the vendor X days before the "
 "expected receipt date, asking him to confirm the exact date."
 msgstr ""
+"Envíe automaticamente un correo electrónico de confirmación ao provedor X "
+"días antes da data de recepción prevista, pedíndolle que confirme a data "
+"exacta."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__avatar_1920
+#, fuzzy
 msgid "Avatar"
-msgstr ""
+msgstr "Avatar"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__avatar_1024
+#, fuzzy
 msgid "Avatar 1024"
-msgstr ""
+msgstr "Avatar 1024"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__avatar_128
+#, fuzzy
 msgid "Avatar 128"
-msgstr ""
+msgstr "Avatar 128"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__avatar_256
+#, fuzzy
 msgid "Avatar 256"
-msgstr ""
+msgstr "Avatar 256"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__avatar_512
+#, fuzzy
 msgid "Avatar 512"
-msgstr ""
+msgstr "Avatar 512"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__bank_account_count
+#, fuzzy
 msgid "Bank"
-msgstr ""
+msgstr "Banco"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__bank_ids
+#, fuzzy
 msgid "Banks"
-msgstr ""
+msgstr "Bancos"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__barcode
+#, fuzzy
 msgid "Barcode"
-msgstr ""
+msgstr "Código de barras"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__is_blacklisted
+#, fuzzy
 msgid "Blacklist"
-msgstr ""
+msgstr "Lista negra"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__message_bounce
+#, fuzzy
 msgid "Bounce"
-msgstr ""
+msgstr "Rebotado"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__calendar_id
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
+#, fuzzy
 msgid "Calendar"
-msgstr ""
+msgstr "Calendario"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__dropoff_site_carrier_id
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_res_partner__dropoff_site_carrier_id
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_res_users__dropoff_site_carrier_id
+#, fuzzy
 msgid "Carrier of the Drop-off Site"
-msgstr ""
+msgstr "Transportista do punto de recollida"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__channel_ids
+#, fuzzy
 msgid "Channels"
-msgstr ""
+msgstr "Canles"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__is_company
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__parent_is_company
+#, fuzzy
 msgid "Check if the contact is a company, otherwise it is a person"
 msgstr ""
+"Marque esta casilla se o contacto é unha empresa. Se non, é unha persoa."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__employee
+#, fuzzy
 msgid "Check this box if this contact is an Employee."
-msgstr ""
+msgstr "Seleccione a casilla se o contacto é un empregado."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__city
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
+#, fuzzy
 msgid "City"
-msgstr ""
+msgstr "Cidade"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__code
+#, fuzzy
 msgid "Code"
-msgstr ""
+msgstr "Código"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__color
+#, fuzzy
 msgid "Color Index"
-msgstr ""
+msgstr "Índice de cores"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__commercial_partner_id
+#, fuzzy
 msgid "Commercial Entity"
-msgstr ""
+msgstr "Entidade comercial"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__ref_company_ids
+#, fuzzy
 msgid "Companies that refers to partner"
-msgstr ""
+msgstr "Empresas que se refiren ao contacto"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__company_id
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_search
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__company_registry
+#, fuzzy
 msgid "Company ID"
-msgstr ""
+msgstr "ID da compañía"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__company_name
+#, fuzzy
 msgid "Company Name"
-msgstr ""
+msgstr "Nome da empresa"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__commercial_company_name
+#, fuzzy
 msgid "Company Name Entity"
-msgstr ""
+msgstr "Entidade do nome da empresa"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__company_type
+#, fuzzy
 msgid "Company Type"
-msgstr ""
+msgstr "Tipo de compañía"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__contact_address
+#, fuzzy
 msgid "Complete Address"
-msgstr ""
+msgstr "Enderezo completo"
 
 #. module: delivery_dropoff_site
 #: model:ir.model,name:delivery_dropoff_site.model_res_partner
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__child_ids
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__message_bounce
+#, fuzzy
 msgid "Counter of the number of bounced emails for this contact"
-msgstr ""
+msgstr "Contador do número de correos electrónicos devoltos deste contacto"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__country_id
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_search
+#, fuzzy
 msgid "Country"
-msgstr ""
+msgstr "País"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__country_code
+#, fuzzy
 msgid "Country Code"
-msgstr ""
+msgstr "Código de país"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__credit_limit
+#, fuzzy
 msgid "Credit Limit"
-msgstr ""
+msgstr "Crédito concedido"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__credit_limit
+#, fuzzy
 msgid "Credit limit specific to this partner."
-msgstr ""
+msgstr "Crédito concedido específico para este contacto."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__currency_id
+#, fuzzy
 msgid "Currency"
-msgstr ""
+msgstr "Moeda"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__property_stock_customer
+#, fuzzy
 msgid "Customer Location"
-msgstr ""
+msgstr "Localización de cliente"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__property_payment_term_id
+#, fuzzy
 msgid "Customer Payment Terms"
-msgstr ""
+msgstr "Condicións de pagamento de cliente"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__customer_rank
+#, fuzzy
 msgid "Customer Rank"
-msgstr ""
+msgstr "Rango do cliente"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__date
+#, fuzzy
 msgid "Date"
-msgstr ""
+msgstr "Data"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__reminder_date_before_receipt
+#, fuzzy
 msgid "Days Before Receipt"
-msgstr ""
+msgstr "Días antes da recepción"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__property_delivery_carrier_id
+#, fuzzy
 msgid "Default delivery method used in sales orders."
-msgstr ""
+msgstr "Método de entrega predeterminado utilizado nos pedidos de venda."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__trust
+#, fuzzy
 msgid "Degree of trust you have in this debtor"
-msgstr ""
+msgstr "Grao de confianza que ten neste debedor"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__carrier_id
+#, fuzzy
 msgid "Delivery Carrier"
-msgstr ""
+msgstr "Transportista"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__property_delivery_carrier_id
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_search
+#, fuzzy
 msgid "Delivery Method"
-msgstr ""
+msgstr "Método de envío"
 
 #. module: delivery_dropoff_site
 #: model:delivery.carrier,name:delivery_dropoff_site.delivery_carrier
+#, fuzzy
 msgid "Delivery With Drop-off Sites"
-msgstr ""
+msgstr "Entrega con puntos de recollida"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__delivery_zone_id
+#, fuzzy
 msgid "Delivery Zone"
-msgstr ""
+msgstr "Zona de entrega"
 
 #. module: delivery_dropoff_site
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
+#, fuzzy
 msgid "Disable Calendar"
-msgstr ""
+msgstr "Desactivar calendario"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__is_driver
+#, fuzzy
 msgid "Driver"
-msgstr ""
+msgstr "Condutor"
 
 #. module: delivery_dropoff_site
 #: model:product.template,name:delivery_dropoff_site.product_product_delivery_drop_off_product_template
+#, fuzzy
 msgid "Drop off method"
-msgstr ""
+msgstr "Método de recollida"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__dropoff_site_id
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_res_partner__dropoff_site_id
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_res_users__dropoff_site_id
+#, fuzzy
 msgid "Drop-off Site"
-msgstr ""
+msgstr "Punto de recollida"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_sale_order__dropoff_site_required
+#, fuzzy
 msgid "Drop-off Site Required"
-msgstr ""
+msgstr "Punto de recollida obrigatorio"
 
 #. module: delivery_dropoff_site
 #: model:ir.actions.act_window,name:delivery_dropoff_site.action_dropoff_site
@@ -381,951 +468,1193 @@ msgstr ""
 #: model:ir.ui.menu,name:delivery_dropoff_site.menu_dropoff_site_sale
 #: model:ir.ui.menu,name:delivery_dropoff_site.menu_dropoff_site_stock
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_delivery_carrier_form
+#, fuzzy
 msgid "Drop-off Sites"
-msgstr ""
+msgstr "Puntos de recollida"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__dropoff_site_ids
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_res_partner__dropoff_site_ids
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_res_users__dropoff_site_ids
+#, fuzzy
 msgid "Dropoff Site"
-msgstr ""
+msgstr "Punto de recollida"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.constraint,message:delivery_dropoff_site.constraint_res_partner_dropoff_site_id_uniq
+#, fuzzy
 msgid "Dropoff Site with the same id already exists : must be unique"
-msgstr ""
+msgstr "Xa existe un punto de recollida co mesmo id: debe ser único"
 
 #. module: delivery_dropoff_site
 #: model:ir.model,name:delivery_dropoff_site.model_dropoff_site
+#, fuzzy
 msgid "Dropoff site"
-msgstr ""
+msgstr "Punto de recollida"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__duplicated_bank_account_partners_count
+#, fuzzy
 msgid "Duplicated Bank Account Partners Count"
-msgstr ""
+msgstr "Número de contactos con conta bancaria duplicada"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__partner_share
+#, fuzzy
 msgid ""
 "Either customer (not a user), either shared user. Indicated the current "
 "partner is a customer without access or with a limited access created for "
 "sharing data."
 msgstr ""
+"Xa sexa cliente (non usuario) ou usuario compartido. Indique se o contacto "
+"actual é un cliente sen acceso ou con acceso limitado creado para compartir "
+"datos."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__email
+#, fuzzy
 msgid "Email"
-msgstr ""
+msgstr "Correo electrónico"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__employee
+#, fuzzy
 msgid "Employee"
-msgstr ""
+msgstr "Empregado"
 
 #. module: delivery_dropoff_site
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
+#, fuzzy
 msgid "Enable Calendar"
-msgstr ""
+msgstr "Activar calendario"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_sale_order__final_shipping_partner_id
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_stock_move__final_shipping_partner_id
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_stock_picking__final_shipping_partner_id
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_stock_picking_search
+#, fuzzy
 msgid "Final Recipient"
-msgstr ""
+msgstr "Destinatario final"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__property_account_position_id
+#, fuzzy
 msgid "Fiscal Position"
-msgstr ""
+msgstr "Posición fiscal"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__message_follower_ids
+#, fuzzy
 msgid "Followers"
-msgstr ""
+msgstr "Seguidores"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__message_partner_ids
+#, fuzzy
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguidores (Contactos)"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__activity_type_icon
+#, fuzzy
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icona de Font Awesome p. ex. fa-tasks"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__email_formatted
+#, fuzzy
 msgid "Format email address \"Name <email@domain>\""
-msgstr ""
+msgstr "Enderezo de correo electrónico co formato \"Nome <email@domain>\""
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__email_formatted
+#, fuzzy
 msgid "Formatted Email"
-msgstr ""
+msgstr "Correo electrónico formatado"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__global_location_number
+#, fuzzy
 msgid "GLN"
-msgstr ""
+msgstr "GLN"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__partner_latitude
+#, fuzzy
 msgid "Geo Latitude"
-msgstr ""
+msgstr "Latitude xeográfica"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__partner_longitude
+#, fuzzy
 msgid "Geo Longitude"
-msgstr ""
+msgstr "Lonxitude xeográfica"
 
 #. module: delivery_dropoff_site
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
+#, fuzzy
 msgid "Geolocate"
-msgstr ""
+msgstr "Xeolocalizar"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__date_localization
+#, fuzzy
 msgid "Geolocation Date"
-msgstr ""
+msgstr "Data de xeolocalización"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__global_location_number
+#, fuzzy
 msgid "Global Location Number"
-msgstr ""
+msgstr "Número global de localización"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__has_message
+#, fuzzy
 msgid "Has Message"
-msgstr ""
+msgstr "Ten unha mensaxe"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__has_unreconciled_entries
+#, fuzzy
 msgid "Has Unreconciled Entries"
-msgstr ""
+msgstr "Ten asentos non conciliados"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__im_status
+#, fuzzy
 msgid "IM Status"
-msgstr ""
+msgstr "Estado de mensaxería instantánea"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__activity_exception_icon
+#, fuzzy
 msgid "Icon"
-msgstr ""
+msgstr "Icona"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__activity_exception_icon
+#, fuzzy
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icona para indicar unha actividade de excepción."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__message_needaction
+#, fuzzy
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Se está marcada, hai novas mensaxes que requiren a súa atención."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__message_has_error
+#, fuzzy
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__team_id
+#, fuzzy
 msgid ""
 "If set, this Sales Team will be used for sales and assignments related to "
 "this partner"
 msgstr ""
+"Se se establece, este equipo de vendas utilizarase para as vendas e "
+"asignacións relacionadas con este contacto."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__is_blacklisted
+#, fuzzy
 msgid ""
 "If the email address is on the blacklist, the contact won't receive mass "
 "mailing anymore, from any list"
 msgstr ""
+"Se o enderezo de correo electrónico está na lista negra, o contacto xa non "
+"recibirá envíos masivos desde ningunha lista"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__image_1920
+#, fuzzy
 msgid "Image"
-msgstr ""
+msgstr "Imaxe"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__image_1024
+#, fuzzy
 msgid "Image 1024"
-msgstr ""
+msgstr "Imaxe 1024"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__image_128
+#, fuzzy
 msgid "Image 128"
-msgstr ""
+msgstr "Imaxe 128"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__image_256
+#, fuzzy
 msgid "Image 256"
-msgstr ""
+msgstr "Imaxe 256"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__image_512
+#, fuzzy
 msgid "Image 512"
-msgstr ""
+msgstr "Imaxe 512"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__industry_id
+#, fuzzy
 msgid "Industry"
-msgstr ""
+msgstr "Sector"
 
 #. module: delivery_dropoff_site
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
+#, fuzzy
 msgid "Internal Notes"
-msgstr ""
+msgstr "Notas internas"
 
 #. module: delivery_dropoff_site
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
+#, fuzzy
 msgid "Internal note..."
-msgstr ""
+msgstr "Nota interna..."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__invoice_warn
+#, fuzzy
 msgid "Invoice"
-msgstr ""
+msgstr "Factura"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__invoice_ids
+#, fuzzy
 msgid "Invoices"
-msgstr ""
+msgstr "Facturas"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__is_coa_installed
+#, fuzzy
 msgid "Is Coa Installed"
-msgstr ""
+msgstr "Está instalado o plan de contas?"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__is_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_res_partner__is_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_res_users__is_dropoff_site
+#, fuzzy
 msgid "Is Drop-off Site"
-msgstr ""
+msgstr "É punto de recollida"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__message_is_follower
+#, fuzzy
 msgid "Is Follower"
-msgstr ""
+msgstr "É seguidor"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__is_france_country
+#, fuzzy
 msgid "Is France Country"
-msgstr ""
+msgstr "É o país Francia"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__is_public
+#, fuzzy
 msgid "Is Public"
-msgstr ""
+msgstr "É público"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__is_company
+#, fuzzy
 msgid "Is a Company"
-msgstr ""
+msgstr "É unha compañía"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_sale_order__final_shipping_partner_id
 #: model:ir.model.fields,help:delivery_dropoff_site.field_stock_move__final_shipping_partner_id
 #: model:ir.model.fields,help:delivery_dropoff_site.field_stock_picking__final_shipping_partner_id
+#, fuzzy
 msgid "It is the partner that will pick up the parcel in the dropoff site."
-msgstr ""
+msgstr "É o contacto que recollerá o paquete no punto de recollida."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__function
+#, fuzzy
 msgid "Job Position"
-msgstr ""
+msgstr "Posto de traballo"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__journal_item_count
+#, fuzzy
 msgid "Journal Items"
-msgstr ""
+msgstr "Apuntes contables"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__lang
+#, fuzzy
 msgid "Language"
-msgstr ""
+msgstr "Idioma"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site____last_update
+#, fuzzy
 msgid "Last Modified on"
-msgstr ""
+msgstr "Última modificación o"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__last_time_entries_checked
+#, fuzzy
 msgid ""
 "Last time the invoices & payments matching was performed for this partner. "
 "It is set either if there's not at least an unreconciled debit and an "
 "unreconciled credit or if you click the \"Done\" button."
 msgstr ""
+"A última vez que se conciliaron facturas e pagamentos deste contacto. "
+"Configúrase incluso se non hai ningún débito ou crédito por conciliar ou se "
+"preme o botón “Feito”."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__last_time_entries_checked
+#, fuzzy
 msgid "Latest Invoices & Payments Matching Date"
-msgstr ""
+msgstr "Data da última conciliación de facturas e pagamentos"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__message_main_attachment_id
+#, fuzzy
 msgid "Main Attachment"
-msgstr ""
+msgstr "Anexos principais"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__message_has_error
+#, fuzzy
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erro de envío de mensaxe"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__invoice_warn_msg
+#, fuzzy
 msgid "Message for Invoice"
-msgstr ""
+msgstr "Mensaxe para factura"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__purchase_warn_msg
+#, fuzzy
 msgid "Message for Purchase Order"
-msgstr ""
+msgstr "Mensaxe para o pedido de compra"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__sale_warn_msg
+#, fuzzy
 msgid "Message for Sales Order"
-msgstr ""
+msgstr "Mensaxe para o pedido de venda"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__picking_warn_msg
+#, fuzzy
 msgid "Message for Stock Picking"
-msgstr ""
+msgstr "Mensaxe para albará de picking"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__message_ids
+#, fuzzy
 msgid "Messages"
-msgstr ""
+msgstr "Mensaxes"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__mobile
+#, fuzzy
 msgid "Mobile"
-msgstr ""
+msgstr "Móbil"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__my_activity_date_deadline
+#, fuzzy
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Data límite da miña actividade"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__nic
+#, fuzzy
 msgid "NIC"
-msgstr ""
+msgstr "NIC"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__name
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__activity_date_deadline
+#, fuzzy
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Data límite da seguinte actividade"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__activity_summary
+#, fuzzy
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Resumo da seguinte actividade"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__activity_type_id
+#, fuzzy
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Tipo da seguinte actividade"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__email_normalized
+#, fuzzy
 msgid "Normalized Email"
-msgstr ""
+msgstr "Correo electrónico normalizado"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__comment
+#, fuzzy
 msgid "Notes"
-msgstr ""
+msgstr "Notas"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__message_needaction_counter
+#, fuzzy
 msgid "Number of Actions"
-msgstr ""
+msgstr "Número de accións"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__reminder_date_before_receipt
+#, fuzzy
 msgid "Number of days to send reminder email before the promised receipt date"
 msgstr ""
+"Número de días para enviar un correo electrónico de recordatorio antes da "
+"data de recepción prometida"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__message_has_error_counter
+#, fuzzy
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de erros"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__message_needaction_counter
+#, fuzzy
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensaxes que requiren unha acción"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__message_has_error_counter
+#, fuzzy
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensaxes con erro de envío"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__on_time_rate
+#, fuzzy
 msgid "On-Time Delivery Rate"
-msgstr ""
+msgstr "Taxa de entrega a tempo"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__on_time_rate
+#, fuzzy
 msgid ""
 "Over the past x days; the number of products received on time divided by the"
 " number of ordered products.x is either the System Parameter "
 "purchase_stock.on_time_delivery_days or the default 365"
 msgstr ""
+"Durante os últimos x días; o número de produtos recibidos a tempo dividido "
+"entre o número de produtos pedidos.x é o parámetro "
+"purchase_stock.on_time_delivery_days do sistema ou 365."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__parent_is_company
+#, fuzzy
 msgid "Parent is a Company"
-msgstr ""
+msgstr "O pai é unha empresa"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__parent_name
+#, fuzzy
 msgid "Parent name"
-msgstr ""
+msgstr "Nome principal"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__partner_id
+#, fuzzy
 msgid "Partner"
-msgstr ""
+msgstr "Contacto"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__contract_ids
+#, fuzzy
 msgid "Partner Contracts"
-msgstr ""
+msgstr "Contratos de contactos"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__use_partner_credit_limit
+#, fuzzy
 msgid "Partner Limit"
-msgstr ""
+msgstr "Límite para o contacto"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_sale_order__partner_shipping_id_domain
+#, fuzzy
 msgid "Partner Shipping Id Domain"
-msgstr ""
+msgstr "Dominio do id de envío do contacto"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__same_company_registry_partner_id
+#, fuzzy
 msgid "Partner with same Company Registry"
-msgstr ""
+msgstr "Contacto co mesmo rexistro de empresa"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__same_siren_partner_id
+#, fuzzy
 msgid "Partner with same SIREN"
-msgstr ""
+msgstr "Contacto co mesmo SIREN"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__same_vat_partner_id
+#, fuzzy
 msgid "Partner with same Tax ID"
-msgstr ""
+msgstr "Contacto coa mesma identificación fiscal"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__debit_limit
+#, fuzzy
 msgid "Payable Limit"
-msgstr ""
+msgstr "Límite a pagar"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__payment_token_count
+#, fuzzy
 msgid "Payment Token Count"
-msgstr ""
+msgstr "Número de tokens de pagamento"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__payment_token_ids
+#, fuzzy
 msgid "Payment Tokens"
-msgstr ""
+msgstr "Tókenes de pagamento"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__phone
+#, fuzzy
 msgid "Phone"
-msgstr ""
+msgstr "Teléfono"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__property_product_pricelist
+#, fuzzy
 msgid "Pricelist"
-msgstr ""
+msgstr "Tarifa"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__purchase_line_ids
+#, fuzzy
 msgid "Purchase Lines"
-msgstr ""
+msgstr "Liñas de compra"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__purchase_order_count
+#, fuzzy
 msgid "Purchase Order Count"
-msgstr ""
+msgstr "Número de pedidos de compra"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__purchase_warn
+#, fuzzy
 msgid "Purchase Order Warning"
-msgstr ""
+msgstr "Advertencia do pedido de compra"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__receipt_reminder_email
+#, fuzzy
 msgid "Receipt Reminder"
-msgstr ""
+msgstr "Recordatorio de recepción"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__ref
+#, fuzzy
 msgid "Reference"
-msgstr ""
+msgstr "Referencia"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__parent_id
+#, fuzzy
 msgid "Related Company"
-msgstr ""
+msgstr "Empresa relacionada"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__activity_user_id
+#, fuzzy
 msgid "Responsible User"
-msgstr ""
+msgstr "Usuario responsable"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__siren
+#, fuzzy
 msgid "SIREN"
-msgstr ""
+msgstr "SIREN"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__siret
+#, fuzzy
 msgid "SIRET"
-msgstr ""
+msgstr "SIRET"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__sale_order_count
+#, fuzzy
 msgid "Sale Order Count"
-msgstr ""
+msgstr "Nº de pedidos de venda"
 
 #. module: delivery_dropoff_site
 #: model:ir.model,name:delivery_dropoff_site.model_sale_order
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__sale_order_ids
+#, fuzzy
 msgid "Sales Order"
-msgstr ""
+msgstr "Pedido de venda"
 
 #. module: delivery_dropoff_site
 #: model:ir.model,name:delivery_dropoff_site.model_sale_order_line
+#, fuzzy
 msgid "Sales Order Line"
-msgstr ""
+msgstr "Liña de pedido de venda"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__team_id
+#, fuzzy
 msgid "Sales Team"
-msgstr ""
+msgstr "Equipo de vendas"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__sale_warn
+#, fuzzy
 msgid "Sales Warnings"
-msgstr ""
+msgstr "Advertencias de vendas"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__user_id
+#, fuzzy
 msgid "Salesperson"
-msgstr ""
+msgstr "Comercial"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__invoice_warn
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__picking_warn
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__purchase_warn
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__sale_warn
+#, fuzzy
 msgid ""
 "Selecting the \"Warning\" option will notify user with the message, "
 "Selecting \"Blocking Message\" will throw an exception with the message and "
 "block the flow. The Message has to be written in the next field."
 msgstr ""
+"Se selecciona a opción \"Advertencia\" notificarase aos usuarios coa "
+"mensaxe; se selecciona \"Mensaxe de bloqueo\" lanzarase unha excepción coa "
+"mensaxe e bloquearase o fluxo. A mensaxe debe escribirse no seguinte campo."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__self
+#, fuzzy
 msgid "Self"
-msgstr ""
+msgstr "Si mesmo"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__use_partner_credit_limit
+#, fuzzy
 msgid "Set a value greater than 0.0 to activate a credit limit check"
 msgstr ""
+"Estableza un valor superior a 0,0 para activar unha comprobación do crédito "
+"concedido"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__partner_share
+#, fuzzy
 msgid "Share Partner"
-msgstr ""
+msgstr "Compartir contacto"
 
 #. module: delivery_dropoff_site
 #: model:ir.model,name:delivery_dropoff_site.model_delivery_carrier
+#, fuzzy
 msgid "Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__show_credit_limit
+#, fuzzy
 msgid "Show Credit Limit"
-msgstr ""
+msgstr "Mostrar crédito concedido"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__signup_expiration
+#, fuzzy
 msgid "Signup Expiration"
-msgstr ""
+msgstr "Expiración do rexistro"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__signup_token
+#, fuzzy
 msgid "Signup Token"
-msgstr ""
+msgstr "Token de rexistro"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__signup_type
+#, fuzzy
 msgid "Signup Token Type"
-msgstr ""
+msgstr "Tipo de token de rexistro"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__signup_valid
+#, fuzzy
 msgid "Signup Token is Valid"
-msgstr ""
+msgstr "O token de rexistro é válido"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__signup_url
+#, fuzzy
 msgid "Signup URL"
-msgstr ""
+msgstr "URL de rexistro"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__state_id
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__activity_state
+#, fuzzy
 msgid ""
 "Status based on activities\n"
 "Overdue: Due date is already passed\n"
 "Today: Activity date is today\n"
 "Planned: Future activities."
 msgstr ""
+"Estado baseado en actividades\n"
+"Vencida: a data límite xa pasou\n"
+"Hoxe: a data límite é hoxe\n"
+"Planificada: actividades futuras."
 
 #. module: delivery_dropoff_site
 #: model:ir.model,name:delivery_dropoff_site.model_stock_move
+#, fuzzy
 msgid "Stock Move"
-msgstr ""
+msgstr "Movemento de existencias"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__picking_warn
+#, fuzzy
 msgid "Stock Picking"
-msgstr ""
+msgstr "Albará"
 
 #. module: delivery_dropoff_site
 #: model:ir.model,name:delivery_dropoff_site.model_stock_rule
+#, fuzzy
 msgid "Stock Rule"
-msgstr ""
+msgstr "Regra de inventario"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__street
+#, fuzzy
 msgid "Street"
-msgstr ""
+msgstr "Rúa"
 
 #. module: delivery_dropoff_site
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
+#, fuzzy
 msgid "Street 2..."
-msgstr ""
+msgstr "Rúa 2..."
 
 #. module: delivery_dropoff_site
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
+#, fuzzy
 msgid "Street..."
-msgstr ""
+msgstr "Rúa..."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__street2
+#, fuzzy
 msgid "Street2"
-msgstr ""
+msgstr "Rúa2"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__property_purchase_currency_id
+#, fuzzy
 msgid "Supplier Currency"
-msgstr ""
+msgstr "Moeda do provedor"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__supplier_rank
+#, fuzzy
 msgid "Supplier Rank"
-msgstr ""
+msgstr "Rango de provedor"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__category_id
+#, fuzzy
 msgid "Tags"
-msgstr ""
+msgstr "Etiquetas"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__vat
+#, fuzzy
 msgid "Tax ID"
-msgstr ""
+msgstr "NIF"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__vies_failed_message
+#, fuzzy
 msgid "Technical field display a message to the user if the VIES check fails."
 msgstr ""
+"Campo técnico que amosa unha mensaxe ao usuario se non se cumpre a "
+"verificación VIES."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__country_code
+#, fuzzy
 msgid ""
 "The ISO country code in two chars. \n"
 "You can use this field for quick search."
 msgstr ""
+"O código ISO do país en dous caracteres.\n"
+"Pode utilizar este campo para unha busca rápida."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__nic
+#, fuzzy
 msgid ""
 "The NIC number is the official rank number of this office in the company in "
 "France. It composes the last 5 digits of the SIRET number."
 msgstr ""
+"O número NIC é o número de rexistro oficial desta oficina na empresa en "
+"Francia. Compón os últimos 5 díxitos do número SIRET."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__siren
+#, fuzzy
 msgid ""
 "The SIREN number is the official identity number of the company in France. "
 "It composes the first 9 digits of the SIRET number."
 msgstr ""
+"O número SIREN é o número de identificación oficial da empresa en Francia. "
+"Compón os primeiros 9 díxitos do número SIRET."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__siret
+#, fuzzy
 msgid ""
 "The SIRET number is the official identity number of this company's office in"
 " France. It is composed of the 9 digits of the SIREN number and the 5 digits"
 " of the NIC number, ie. 14 digits."
 msgstr ""
+"O número SIRET é o número de identificación oficial da oficina desta empresa "
+"en Francia. Está composto polos 9 díxitos do número SIREN e os 5 díxitos do "
+"número NIC, é dicir, 14 díxitos."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__vat
+#, fuzzy
 msgid ""
 "The Tax Identification Number. Values here will be validated based on the "
 "country format. You can use '/' to indicate that the partner is not subject "
 "to tax."
 msgstr ""
+"O número de identificación fiscal. Os valores establecidos aquí validaranse "
+"segundo o formato do país. Pode utilizar \"/\" para indicar que o contacto "
+"non está suxeito a impostos."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__property_account_position_id
+#, fuzzy
 msgid ""
 "The fiscal position determines the taxes/accounts used for this contact."
 msgstr ""
+"A posición fiscal determina os impostos/contas utilizados para este contacto."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__user_id
+#, fuzzy
 msgid "The internal user in charge of this contact."
-msgstr ""
+msgstr "O usuario interno a cargo deste contacto."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__has_unreconciled_entries
+#, fuzzy
 msgid ""
 "The partner has at least one unreconciled debit and credit since last time "
 "the invoices & payments matching was performed."
 msgstr ""
+"O contacto ten polo menos un débito ou crédito sen conciliar desde a última "
+"vez que se realizou a conciliación de facturas e pagamentos."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__company_registry
+#, fuzzy
 msgid ""
 "The registry number of the company. Use it if it is different from the Tax "
 "ID. It must be unique across all partners of a same country"
 msgstr ""
+"O número de rexistro da empresa. Úseo se é diferente do NIF. Debe ser único "
+"para todos os contactos do mesmo país"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__property_stock_customer
+#, fuzzy
 msgid ""
 "The stock location used as destination when sending goods to this contact."
 msgstr ""
+"A localización de existencias utilizada como destino ao enviar mercadorías a "
+"este contacto."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__property_stock_supplier
+#, fuzzy
 msgid ""
 "The stock location used as source when receiving goods from this contact."
 msgstr ""
+"A localización de existencias utilizada como orixe ao recibir produtos deste "
+"contacto."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__property_account_payable_id
+#, fuzzy
 msgid ""
 "This account will be used instead of the default one as the payable account "
 "for the current partner"
 msgstr ""
+"Utilizarase esta conta no canto da predeterminada como a conta a pagar do "
+"contacto actual"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__property_account_receivable_id
+#, fuzzy
 msgid ""
 "This account will be used instead of the default one as the receivable "
 "account for the current partner"
 msgstr ""
+"Utilizarase esta conta no canto da predeterminada como a conta a cobrar do "
+"contacto actual"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__property_purchase_currency_id
+#, fuzzy
 msgid ""
 "This currency will be used, instead of the default one, for purchases from "
 "the current partner"
 msgstr ""
+"Utilizarase esta moeda en lugar da predeterminada para as compras do "
+"contacto actual"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__email_normalized
+#, fuzzy
 msgid ""
 "This field is used to search on email address as the primary email field can"
 " contain more than strictly an email address."
 msgstr ""
+"Este campo utilízase para buscar no enderezo de correo electrónico, xa que o "
+"campo de correo electrónico principal pode conter máis dun enderezo de "
+"correo electrónico."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__property_supplier_payment_term_id
+#, fuzzy
 msgid ""
 "This payment term will be used instead of the default one for purchase "
 "orders and vendor bills"
 msgstr ""
+"Utilizarase esta condición de pagamento en lugar da predeterminada para os "
+"pedidos de compra e as facturas de provedor."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__property_payment_term_id
+#, fuzzy
 msgid ""
 "This payment term will be used instead of the default one for sales orders "
 "and customer invoices"
 msgstr ""
+"Utilizarase esta condición de pagamento en lugar da predeterminada para os "
+"pedidos de venda e as facturas de clientes"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__property_product_pricelist
+#, fuzzy
 msgid ""
 "This pricelist will be used, instead of the default one, for sales to the "
 "current partner"
 msgstr ""
+"Utilizarase esta tarifa con este contacto en lugar da tarifa predeterminada"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__tz
+#, fuzzy
 msgid "Timezone"
-msgstr ""
+msgstr "Zona horaria"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__tz_offset
+#, fuzzy
 msgid "Timezone offset"
-msgstr ""
+msgstr "Desfase da zona horaria"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__title
+#, fuzzy
 msgid "Title"
-msgstr ""
+msgstr "Título"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__total_invoiced
+#, fuzzy
 msgid "Total Invoiced"
-msgstr ""
+msgstr "Total facturado"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__debit
+#, fuzzy
 msgid "Total Payable"
-msgstr ""
+msgstr "Total por pagar"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__credit
+#, fuzzy
 msgid "Total Receivable"
-msgstr ""
+msgstr "Total a cobrar"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__credit
+#, fuzzy
 msgid "Total amount this customer owes you."
-msgstr ""
+msgstr "Importe total que o cliente lle debe."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__debit
+#, fuzzy
 msgid "Total amount you have to pay to this vendor."
-msgstr ""
+msgstr "Importe total a pagar a este provedor."
 
 #. module: delivery_dropoff_site
 #: model:ir.model,name:delivery_dropoff_site.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__translated_display_name
+#, fuzzy
 msgid "Translated Display Name"
-msgstr ""
+msgstr "Nome para mostrar traducido"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__activity_exception_decoration
+#, fuzzy
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Tipo de actividade de excepción no rexistro."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__barcode
+#, fuzzy
 msgid "Use a barcode to identify this contact."
-msgstr ""
+msgstr "Use o código de barras para identificar este contacto."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__user_ids
+#, fuzzy
 msgid "Users"
-msgstr ""
+msgstr "Usuarios"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__property_stock_supplier
+#, fuzzy
 msgid "Vendor Location"
-msgstr ""
+msgstr "Localización de provedor"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__property_supplier_payment_term_id
+#, fuzzy
 msgid "Vendor Payment Terms"
-msgstr ""
+msgstr "Condicións de pagamento do provedor"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__website
+#, fuzzy
 msgid "Website Link"
-msgstr ""
+msgstr "Ligazón ao sitio web"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__website_message_ids
+#, fuzzy
 msgid "Website Messages"
-msgstr ""
+msgstr "Mensaxes do sitio web"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__website_message_ids
+#, fuzzy
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación do sitio web"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,help:delivery_dropoff_site.field_dropoff_site__tz
+#, fuzzy
 msgid ""
 "When printing documents and exporting/importing data, time values are computed according to this timezone.\n"
 "If the timezone is not set, UTC (Coordinated Universal Time) is used.\n"
 "Anywhere else, time values are computed according to the time offset of your web client."
 msgstr ""
+"Ao imprimir documentos e exportar e importar datos, os valores de datas e "
+"horas calcúlanse con base nesta zona horaria.\n"
+"Se non se fixou unha zona horaria, úsase UTC (Tempo Universal Coordinado).\n"
+"En calquera outro sitio, os valores calcúlanse de acordo co desfase do seu "
+"navegador."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_delivery_carrier__with_dropoff_site
+#, fuzzy
 msgid "With Drop-off Sites"
-msgstr ""
+msgstr "Con puntos de recollida"
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__attendance_ids
+#, fuzzy
 msgid "Working Time"
-msgstr ""
+msgstr "Tempo de traballo"
 
 #. module: delivery_dropoff_site
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
+#, fuzzy
 msgid "ZIP"
-msgstr ""
+msgstr "C.P."
 
 #. module: delivery_dropoff_site
 #: model:ir.model.fields,field_description:delivery_dropoff_site.field_dropoff_site__zip
+#, fuzzy
 msgid "Zip"
-msgstr ""
+msgstr "C.P."
 
 #. module: delivery_dropoff_site
 #: model_terms:ir.ui.view,arch_db:delivery_dropoff_site.view_partner_dropoff_site_form
+#, fuzzy
 msgid "e.g. www.odoo.com"
-msgstr ""
+msgstr "p. ex. www.odoo.com"
