@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-05-23 17:30+0000\n"
+"PO-Revision-Date: 2026-12-14 14:50+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "Language: gl\n"
@@ -14,12 +14,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_multi_destination
 #: model:ir.model.fields.selection,name:delivery_multi_destination.selection__delivery_carrier__delivery_type__base_on_destination
+#, fuzzy
 msgid "Based on Destination"
-msgstr ""
+msgstr "Segundo o destino"
 
 #. module: delivery_multi_destination
 #: model:delivery.carrier,name:delivery_multi_destination.delivery_carrier_multi_child_1
@@ -28,8 +29,9 @@ msgstr "Bélxica"
 
 #. module: delivery_multi_destination
 #: model:ir.model,name:delivery_multi_destination.model_choose_delivery_carrier
+#, fuzzy
 msgid "Delivery Carrier Selection Wizard"
-msgstr ""
+msgstr "Asistente de selección de transportista"
 
 #. module: delivery_multi_destination
 #: model:ir.model.fields,field_description:delivery_multi_destination.field_delivery_carrier__destination_type
@@ -49,16 +51,16 @@ msgstr "Destinos"
 #. module: delivery_multi_destination
 #. odoo-python
 #: code:addons/delivery_multi_destination/wizards/choose_delivery_carrier.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Error"
-msgstr ""
+msgstr "Erro"
 
 #. module: delivery_multi_destination
 #. odoo-python
 #: code:addons/delivery_multi_destination/models/delivery_carrier.py:0
-#, python-format
+#, fuzzy, python-format
 msgid "Error: this delivery method is not available for this address."
-msgstr ""
+msgstr "Erro: este método de entrega non está dispoñible para este enderezo."
 
 #. module: delivery_multi_destination
 #: model:delivery.carrier,name:delivery_multi_destination.delivery_carrier_multi_child_2
@@ -103,8 +105,9 @@ msgstr "Transportista matriz"
 
 #. module: delivery_multi_destination
 #: model:ir.model.fields,field_description:delivery_multi_destination.field_delivery_carrier__delivery_type
+#, fuzzy
 msgid "Provider"
-msgstr ""
+msgstr "Provedor"
 
 #. module: delivery_multi_destination
 #: model:ir.model,name:delivery_multi_destination.model_delivery_carrier
