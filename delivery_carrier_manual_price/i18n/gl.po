@@ -6,31 +6,37 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-14 19:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_carrier_manual_price
 #: model:ir.model,name:delivery_carrier_manual_price.model_choose_delivery_carrier
+#, fuzzy
 msgid "Delivery Carrier Selection Wizard"
-msgstr ""
+msgstr "Asistente de selección de transportista"
 
 #. module: delivery_carrier_manual_price
 #: model:ir.model.fields,field_description:delivery_carrier_manual_price.field_choose_delivery_carrier__is_manual_price
 #: model:ir.model.fields,field_description:delivery_carrier_manual_price.field_delivery_carrier__is_manual_price
+#, fuzzy
 msgid "Manual Price"
-msgstr ""
+msgstr "Prezo manual"
 
 #. module: delivery_carrier_manual_price
 #: model:ir.model,name:delivery_carrier_manual_price.model_sale_order
+#, fuzzy
 msgid "Sales Order"
-msgstr ""
+msgstr "Pedido de venda"
 
 #. module: delivery_carrier_manual_price
 #: model:ir.model,name:delivery_carrier_manual_price.model_delivery_carrier
+#, fuzzy
 msgid "Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío"
