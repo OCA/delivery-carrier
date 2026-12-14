@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: Odoo Server 10.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2018-03-13 03:45+0000\n"
-"PO-Revision-Date: 2026-05-23 04:22+0000\n"
+"PO-Revision-Date: 2026-12-14 14:50+0000\n"
 "Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: Galician (https://www.transifex.com/oca/teams/23907/gl/)\n"
 "Language: gl\n"
@@ -17,14 +17,17 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_auto_refresh
 #: model_terms:ir.ui.view,arch_db:delivery_auto_refresh.res_config_settings_view_form
+#, fuzzy
 msgid ""
 "After delivering a sales order, update the shipping cost line based on what "
 "has been delivered"
 msgstr ""
+"Despois de entregar un pedido de venda, actualiza a liña de envío segundo o "
+"entregado"
 
 #. module: delivery_auto_refresh
 #: model:ir.model.fields,field_description:delivery_auto_refresh.field_sale_order__available_carrier_ids
@@ -33,8 +36,9 @@ msgstr "Transportista dispoñible"
 
 #. module: delivery_auto_refresh
 #: model:ir.model,name:delivery_auto_refresh.model_res_company
+#, fuzzy
 msgid "Companies"
-msgstr ""
+msgstr "Empresas"
 
 #. module: delivery_auto_refresh
 #: model:ir.model,name:delivery_auto_refresh.model_res_config_settings
@@ -43,25 +47,29 @@ msgstr "Axustes de Configuración"
 
 #. module: delivery_auto_refresh
 #: model_terms:ir.ui.view,arch_db:delivery_auto_refresh.res_config_settings_view_form
+#, fuzzy
 msgid "On the sales quotation, add the shipping method on creation."
-msgstr ""
+msgstr "No orzamento de venda, engadir o método de envío ao crealo."
 
 #. module: delivery_auto_refresh
 #: model_terms:ir.ui.view,arch_db:delivery_auto_refresh.res_config_settings_view_form
+#, fuzzy
 msgid "On the sales quotation, refresh the shipping cost line when saving"
-msgstr ""
+msgstr "No orzamento de venda, actualizar a liña de custo de envío ao gardar"
 
 #. module: delivery_auto_refresh
 #: model:ir.model.fields,field_description:delivery_auto_refresh.field_res_company__sale_refresh_delivery_after_picking
 #: model:ir.model.fields,field_description:delivery_auto_refresh.field_res_config_settings__sale_refresh_delivery_after_picking
+#, fuzzy
 msgid "Refresh delivery after picking automatically"
-msgstr ""
+msgstr "Actualiza automaticamente o método de envío ao finalizar o albará"
 
 #. module: delivery_auto_refresh
 #: model:ir.model.fields,field_description:delivery_auto_refresh.field_res_company__sale_auto_add_delivery_line
 #: model:ir.model.fields,field_description:delivery_auto_refresh.field_res_config_settings__sale_auto_add_delivery_line
+#, fuzzy
 msgid "Refresh shipping cost line automatically"
-msgstr ""
+msgstr "Actualizar automaticamente a liña de envío"
 
 #. module: delivery_auto_refresh
 #: model:ir.model,name:delivery_auto_refresh.model_sale_order
@@ -76,8 +84,9 @@ msgstr "Liña de Orde de Venda"
 #. module: delivery_auto_refresh
 #: model:ir.model.fields,field_description:delivery_auto_refresh.field_res_company__sale_auto_assign_carrier_on_create
 #: model:ir.model.fields,field_description:delivery_auto_refresh.field_res_config_settings__sale_auto_assign_carrier_on_create
+#, fuzzy
 msgid "Set default shipping method automatically"
-msgstr ""
+msgstr "Establecer automaticamente o método de envío predeterminado"
 
 #. module: delivery_auto_refresh
 #: model:ir.model,name:delivery_auto_refresh.model_stock_picking
@@ -92,6 +101,7 @@ msgstr "Anular liñas de entrega automaticamente"
 
 #. module: delivery_auto_refresh
 #: model_terms:ir.ui.view,arch_db:delivery_auto_refresh.res_config_settings_view_form
+#, fuzzy
 msgid ""
 "Void the shipping cost line when the delivery is returned before invoicing"
-msgstr ""
+msgstr "Anular a liña de envío cando o albará se devolve antes da facturación"
