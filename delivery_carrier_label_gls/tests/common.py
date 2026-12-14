@@ -117,6 +117,9 @@ class MockGlsClient:
     def __init__(self):
         self.report_counter = 0
 
+    def test_connection(self):
+        return True
+
     def cancel_parcel(self, parcel_tracking):
         return {"TrackID": parcel_tracking, "result": "CANCELLATION_PENDING"}
 

@@ -23,12 +23,56 @@ class DeliveryCarrier(models.Model):
     gls_contact_id = fields.Char(
         string="International",
         size=10,
-        help="Contact id for GLS International transportation (T8914)",
+        help="GLS Contact ID given with your GLS contract (10 characters, "
+        "e.g. 056A165x14 for Belgium). It identifies your pickup address, "
+        "not your portal login.",
     )
-    gls_url = fields.Char(string="Service Url")
-    gls_url_test = fields.Char(string="Test Service Url")
+    gls_url = fields.Char(
+        string="Service Url",
+        help="Base URL of the GLS REST service. For a locally installed "
+        "GLS ShipIT, point to its backend (e.g. "
+        "https://host:8443/backend/rs/). For the developer portal "
+        "(authentication mode 'Developer portal app'), use your country's "
+        "API product on the GLS gateway, e.g. "
+        "https://api.gls-group.net/glsbel-yourglsbe-api-v1 for Belgium.",
+    )
+    gls_url_test = fields.Char(
+        string="Test Service Url",
+        help="Base URL of the GLS REST service in test mode, e.g. "
+        "https://api-sandbox.gls-group.net/glsbel-yourglsbe-api-v1 for "
+        "the Belgium API product in the GLS sandbox.",
+    )
+    gls_auth_mode = fields.Selection(
+        string="Authentication mode",
+        selection=[
+            ("basic", "User / password"),
+            ("oauth2", "Developer portal app (Authentication API v2)"),
+        ],
+        default="basic",
+        help=(
+            "Basic authentication is used for a locally hosted GLS ShipIT "
+            "backend. The centrally hosted GLS ShipIT Farm requires an OAuth "
+            "token from the GLS Authentication API v2, sent as a Bearer token "
+            "on every request. In that mode the carrier account's credentials "
+            "are the developer portal app client id and secret."
+        ),
+    )
+    gls_auth_url = fields.Char(
+        string="Authentication Service Url",
+        help="Base URL of the GLS Authentication API v2 (production), e.g. "
+        "https://api.gls-group.net/oauth2/v2",
+    )
+    gls_auth_url_test = fields.Char(
+        string="Test Authentication Service Url",
+        help="Base URL of the GLS Authentication API v2 (sandbox), e.g. "
+        "https://api-sandbox.gls-group.net/oauth2/v2",
+    )
+    gls_access_token = fields.Char(copy=False, groups="base.group_system")
+    gls_token_expiration = fields.Datetime(copy=False, groups="base.group_system")
     gls_url_tracking = fields.Char(
-        help="Root URL for parcel tracking. Needs a %s for the tracking reference."
+        string="URL Tracking",
+        default="https://gls-group.eu/EU/en/parcel-tracking?match=%s",
+        help="Root URL for parcel tracking. Needs a %s for the tracking reference.",
     )
     gls_label_format = fields.Selection(
         string="Label format",
@@ -104,7 +148,8 @@ class DeliveryCarrier(models.Model):
             if any(
                 rec[f]
                 for f in gls_field_names
-                if f not in ("carrier_account_id", "gls_label_format")
+                if f
+                not in ("carrier_account_id", "gls_label_format", "gls_url_tracking")
             ):
                 raise ValidationError(
                     self.env._(
@@ -113,7 +158,15 @@ class DeliveryCarrier(models.Model):
                     )
                 )
 
-    @api.constrains("delivery_type", "prod_environment", "gls_url", "gls_url_test")
+    @api.constrains(
+        "delivery_type",
+        "prod_environment",
+        "gls_url",
+        "gls_url_test",
+        "gls_auth_mode",
+        "gls_auth_url",
+        "gls_auth_url_test",
+    )
     def _check_gls_url(self):
         for rec in self.filtered(lambda c: c.delivery_type == "gls"):
             if not rec.prod_environment and not rec.gls_url_test:
@@ -128,6 +181,20 @@ class DeliveryCarrier(models.Model):
                         "The GLS field 'Service Url' is required in non test mode"
                     )
                 )
+            if rec.gls_auth_mode == "oauth2":
+                auth_url_key = (
+                    "gls_auth_url" if rec.prod_environment else "gls_auth_url_test"
+                )
+                if not rec[auth_url_key]:
+                    field = rec._fields[auth_url_key]
+                    raise ValidationError(
+                        self.env._(
+                            "The GLS field '%(field)s' is required in "
+                            "'%(mode)s' authentication mode",
+                            field=field._description_string(self.env),
+                            mode=rec.gls_auth_mode,
+                        )
+                    )
 
     def gls_send_shipping(self, pickings):
         return [
@@ -170,3 +237,27 @@ class DeliveryCarrier(models.Model):
         # the client checks all parameters, so nothing needed here.
         self.ensure_one()
         return self.env["delivery.client.gls"].create({"carrier_id": self.id})
+
+    def action_gls_test_connection(self):
+        self.ensure_one()
+        self._get_gls_client().test_connection()
+        return {
+            "type": "ir.actions.client",
+            "tag": "display_notification",
+            "params": {
+                "type": "success",
+                "title": self.env._("GLS connection test"),
+                "message": self.env._(
+                    "Connection to the GLS %(env)s environment successful.",
+                    env="sandbox" if not self.prod_environment else "production",
+                ),
+                "sticky": False,
+            },
+        }
+
+    def write(self, vals):
+        if "prod_environment" in vals:
+            # the cached token belongs to the previous environment
+            vals.setdefault("gls_access_token", False)
+            vals.setdefault("gls_token_expiration", False)
+        return super().write(vals)

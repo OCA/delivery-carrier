@@ -403,6 +403,37 @@ of settings use <strong>“GLS”</strong> as delivery type. The contact ID corr
 to the sender which needs to be a contact in the GLS database. This
 determines the default return address, as well as the billing. You can
 also configure the tracking url that is used for each carrier.</p>
+<p>Two authentication modes are supported for the GLS ShipIT REST API:</p>
+<ul class="simple">
+<li><strong>User / password</strong>: GLS ShipIT installed on your premises (or direct
+basic-auth credentials): the carrier account’s account and password
+are the ShipIT REST user credentials, and the Service Url points to
+the backend (e.g. <a class="reference external" href="https://host:8443/backend/rs/">https://host:8443/backend/rs/</a>).</li>
+<li><strong>Developer portal app (Authentication API v2)</strong>: the centrally hosted
+GLS API on the European gateway. Create an app on the GLS developer
+portal (<a class="reference external" href="https://dev-portal.gls-group.net">https://dev-portal.gls-group.net</a>) and enable the
+<em>Authentication API v2</em> and <em>ShipIT-Farm API v1</em> products for it. Set
+the Authentication Service Url (<a class="reference external" href="https://api.gls-group.net/oauth2/v2">https://api.gls-group.net/oauth2/v2</a> in
+production, <a class="reference external" href="https://api-sandbox.gls-group.net/oauth2/v2">https://api-sandbox.gls-group.net/oauth2/v2</a> in test mode).
+The carrier account’s account and password are then the app client id
+and secret: an OAuth token is requested from the GLS Authentication
+API v2 and sent as a Bearer token on every request (tokens are cached
+for their validity, up to four hours).</li>
+</ul>
+<p>In the developer portal mode, the Service Url is the base URL of your
+country’s API product on the gateway, e.g.
+<a class="reference external" href="https://api.gls-group.net/glsbel-yourglsbe-api-v1">https://api.gls-group.net/glsbel-yourglsbe-api-v1</a> for GLS Belgium
+(<a class="reference external" href="https://api-sandbox.gls-group.net/glsbel-yourglsbe-api-v1">https://api-sandbox.gls-group.net/glsbel-yourglsbe-api-v1</a> in test
+mode). GLS must also activate the API product for your app: send your
+app ID and your GLS Contact ID (the 10 character number given with your
+GLS contract, e.g. 056A165x14) to your GLS contact (for Belgium:
+<a class="reference external" href="mailto:e-tools&#64;gls-belgium.com">e-tools&#64;gls-belgium.com</a>). Until GLS has done this, the <em>Test Connection</em>
+button reports that the backend refuses the requests.</p>
+<p>The <em>Test Connection</em> button on the GLS configuration page checks the
+whole chain: the OAuth token (developer portal mode), the API gateway,
+and an authenticated read-only parcelshop search on the backend.</p>
+<p>Note: MyGLS countries (HU, CZ, SK, SI, HR, RO, RS) use a different API
+family and are not supported by this module.</p>
 <p>For client integration tests you need to fill your credentials in the
 tests/common.py.</p>
 </div>

@@ -22,7 +22,7 @@ class TestCarrierConstraints(TestGLS):
     def test_missing_field(self):
         for field in gls_required_fields:
             values = self._get_gls_carrier_vals()
-            values.pop(field)
+            values[field] = False
             with self.assertRaises(ValidationError):
                 self.env["delivery.carrier"].create(values)
         # check that GLS label format can't be empty (there is a default on create)

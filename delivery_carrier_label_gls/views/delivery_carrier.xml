@@ -12,6 +12,12 @@
                     groups='base.group_system'
                     invisible="delivery_type != 'gls'"
                 >
+                    <button
+                        name="action_gls_test_connection"
+                        type="object"
+                        string="Test Connection"
+                        class="btn-secondary"
+                    />
                     <group>
                         <group>
                             <field
@@ -32,6 +38,20 @@
                             <field
                                 name="gls_url_test"
                                 required="delivery_type == 'gls' and not gls_url"
+                            />
+                            <field
+                                name="gls_auth_mode"
+                                required="delivery_type == 'gls'"
+                            />
+                            <field
+                                name="gls_auth_url"
+                                invisible="gls_auth_mode != 'oauth2'"
+                                required="delivery_type == 'gls' and gls_auth_mode == 'oauth2' and not gls_auth_url_test"
+                            />
+                            <field
+                                name="gls_auth_url_test"
+                                invisible="gls_auth_mode != 'oauth2'"
+                                required="delivery_type == 'gls' and gls_auth_mode == 'oauth2' and not gls_auth_url"
                             />
                             <field
                                 name="gls_url_tracking"
