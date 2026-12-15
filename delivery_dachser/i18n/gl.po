@@ -6,1395 +6,1684 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__011
+#, fuzzy
 msgid "(011) Ex works"
-msgstr ""
+msgstr "(011) Franco fábrica"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__021
+#, fuzzy
 msgid "(021) Ex works / Freight collect (EXW)"
-msgstr ""
+msgstr "(021) Franco fábrica / Portes debidos (EXW)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__023
+#, fuzzy
 msgid "(023) Free carrier (FCA)"
-msgstr ""
+msgstr "(023) Free carrier (FCA)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__026
+#, fuzzy
 msgid "(026) Freight paid to border"
-msgstr ""
+msgstr "(026) Freight paid to border"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__031
+#, fuzzy
 msgid "(031) Free delivered"
-msgstr ""
+msgstr "(031) Franco domicilio"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__035
+#, fuzzy
 msgid "(035) Ex works including delivery against invoice "
-msgstr ""
+msgstr "(035) Franco fábrica incluíndo a entrega contra factura "
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__036
+#, fuzzy
 msgid "(036) Carriage and insurance paid (CPT / CIP)"
-msgstr ""
+msgstr "(036) Porte e seguro pagados (CPT / CIP)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__041
+#, fuzzy
 msgid "(041) Free border; uncleared excluding duty & tax"
-msgstr ""
+msgstr "(041) Franco fronteira; sen despacho, excluíndo dereitos e impostos"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__051
+#, fuzzy
 msgid "(051) Free border / DDU"
-msgstr ""
+msgstr "(051) Free border / DDU"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__081
+#, fuzzy
 msgid "(081) Free delivered; uncleared excluding duty & tax"
-msgstr ""
+msgstr "(081) Franco domicilio; sen despachar, excluíndo aranceis e impostos"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__082
+#, fuzzy
 msgid "(082) Free delivered; cleared excluding duty & tax"
-msgstr ""
+msgstr "(082) Franco domicilio; despachado, excluíndo aranceis e impostos"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__083
+#, fuzzy
 msgid "(083) Free delivered; cleared including duty, excluding tax"
 msgstr ""
+"(083) Franco domicilio; despachado, incluíndo aranceis, excluíndo impostos"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__084
+#, fuzzy
 msgid "(084) Free delivered; cleared including duty & tax"
-msgstr ""
+msgstr "(084) Franco domicilio; despachado, incluíndo aranceis e impostos"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__085
+#, fuzzy
 msgid "(085) Free delivered; insured, uncleared, excluding duty & tax"
 msgstr ""
+"(085) Franco domicilio; asegurado, sen despachar, excluíndo aranceis e "
+"impostos"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__091
+#, fuzzy
 msgid "(091) DDP (Delivered Duty Paid)"
-msgstr ""
+msgstr "(091) DDP (Delivered Duty Paid)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_term__995
+#, fuzzy
 msgid ""
 "(995) Service goods, insured; only by arrangement with the consolidator"
 msgstr ""
+"(995) Mercadoría de servizo, asegurada; só mediante acordo co consolidador"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_t__a
+#, fuzzy
 msgid "(A) targo on-site *"
-msgstr ""
+msgstr "(A) targo on-site *"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__ar
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__ar
+#, fuzzy
 msgid "(AR) Frame"
-msgstr ""
+msgstr "(AR) Bastidor"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__b
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__b
+#, fuzzy
 msgid "(B) Bundle"
-msgstr ""
+msgstr "(B) Feixe"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_t__b
+#, fuzzy
 msgid "(B) targo on-site plus *"
-msgstr ""
+msgstr "(B) targo on-site plus *"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__b1
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__b1
+#, fuzzy
 msgid "(B1) E-performance case 1"
-msgstr ""
+msgstr "(B1) Caso 1 de E-performance"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__b2
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__b2
+#, fuzzy
 msgid "(B2) E-performance case 2"
-msgstr ""
+msgstr "(B2) Caso 2 de E-performance"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__b3
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__b3
+#, fuzzy
 msgid "(B3) E-performance case 3"
-msgstr ""
+msgstr "(B3) Caso 3 de E-performance"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__bb
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__bb
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__bb
+#, fuzzy
 msgid "(BB) Big Bag"
-msgstr ""
+msgstr "(BB) Big Bag"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__bd
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__bd
+#, fuzzy
 msgid "(BD) Bundle"
-msgstr ""
+msgstr "(BD) Feixe"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__bl
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__bl
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__bl
+#, fuzzy
 msgid "(BL) Bale"
-msgstr ""
+msgstr "(BL) Fardo"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__br
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__br
+#, fuzzy
 msgid "(BR) Barrel"
-msgstr ""
+msgstr "(BR) Barril"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__bx
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__bx
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__bx
+#, fuzzy
 msgid "(BX) Box"
-msgstr ""
+msgstr "(BX) Caixa"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__c0
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__c0
+#, fuzzy
 msgid "(C0) Chep-Industrial Pallet 1,2x1m"
-msgstr ""
+msgstr "(C0) Palé industrial Chep 1,2x1m"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__c1
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__c1
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__c1
+#, fuzzy
 msgid "(C1) Chep-Standard-Pallet"
-msgstr ""
+msgstr "(C1) Palé estándar Chep"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__c2
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__c2
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__c2
+#, fuzzy
 msgid "(C2) Chep-Half-Pallet"
-msgstr ""
+msgstr "(C2) Medio palé Chep"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__c4
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__c4
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__c4
+#, fuzzy
 msgid "(C4) Chep-Quarter-Pallet"
-msgstr ""
+msgstr "(C4) Cuarto de palé Chep"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__cc
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__cc
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__cc
+#, fuzzy
 msgid "(CC) Collapsable Stillage"
-msgstr ""
+msgstr "(CC) Caxa palé pregable"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__co
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__co
+#, fuzzy
 msgid "(CO) Container"
-msgstr ""
+msgstr "(CO) Contedor"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__cr
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__cr
+#, fuzzy
 msgid "(CR) Crate"
-msgstr ""
+msgstr "(CR) Caixón"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__ct
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__ct
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__ct
+#, fuzzy
 msgid "(CT) Container"
-msgstr ""
+msgstr "(CT) Contedor"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__di
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__di
+#, fuzzy
 msgid "(D) Display"
-msgstr ""
+msgstr "(D) Expositor"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__dd
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__dd
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__dd
+#, fuzzy
 msgid "(DD) Düsseldorfer pallet"
-msgstr ""
+msgstr "(DD) Palé de Düsseldorf"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__dg
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__dg
+#, fuzzy
 msgid "(DG) pressure receptacle"
-msgstr ""
+msgstr "(DG) Recipiente a presión"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__di
+#, fuzzy
 msgid "(DI) Display"
-msgstr ""
+msgstr "(DI) Expositor"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__e
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__e
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__e
+#, fuzzy
 msgid "(E) Bucket"
-msgstr ""
+msgstr "(E) Cuba"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_t__e
+#, fuzzy
 msgid "(E) targospeed 12"
-msgstr ""
+msgstr "(E) targospeed 12"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_f__e
+#, fuzzy
 msgid "(E) vengospeed"
-msgstr ""
+msgstr "(E) vengospeed"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__e1
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__e1
+#, fuzzy
 msgid "(E1) Euro-Meat-Tray 1"
-msgstr ""
+msgstr "(E1) Bandexa de carne Euro 1"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__e2
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__e2
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__e2
+#, fuzzy
 msgid "(E2) Euro-Meat-Tray 2"
-msgstr ""
+msgstr "(E2) Bandexa de carne Euro 2"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__e4
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__e4
+#, fuzzy
 msgid "(E4) Euro-Meat-Tray 4"
-msgstr ""
+msgstr "(E4) Bandexa de carne Euro 4"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__ep
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__ep
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__ep
+#, fuzzy
 msgid "(EP) Dusseldorf Half Pallet (80 x 60 cm)"
-msgstr ""
+msgstr "(EP) Medio palé de Düsseldorf (80 x 60 cm)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__eu
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__eu
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__eu
+#, fuzzy
 msgid "(EU) Euro Pallet"
-msgstr ""
+msgstr "(EU) Europalé"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__ew
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__ew
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__ew
+#, fuzzy
 msgid "(EW) Disposable Pallet"
-msgstr ""
+msgstr "(EW) Palé dun só uso"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__f
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__f
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__f
+#, fuzzy
 msgid "(F) Drum"
-msgstr ""
+msgstr "(F) Bidón"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_division__f
+#, fuzzy
 msgid "(F) Food Logistics"
-msgstr ""
+msgstr "(F) Loxística alimentaria"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__fa
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__fa
+#, fuzzy
 msgid "(FA) Barrel / Drum"
-msgstr ""
+msgstr "(FA) Barril / Bidón"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__fb
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__fb
+#, fuzzy
 msgid "(FB) Light gauge metal packaging"
-msgstr ""
+msgstr "(FB) Envase metálico lixeiro"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__fl
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__fl
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__fl
+#, fuzzy
 msgid "(FL) Bottle"
-msgstr ""
+msgstr "(FL) Botella"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__g
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__g
+#, fuzzy
 msgid "(G) Rack"
-msgstr ""
+msgstr "(G) Estante"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__gb
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__gb
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__gb
+#, fuzzy
 msgid "(GB) Skeleton box pallet"
-msgstr ""
+msgstr "(GB) Caxa palé de esqueleto"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__ge
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__ge
+#, fuzzy
 msgid "(GE) receptacle"
-msgstr ""
+msgstr "(GE) Recipiente"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_t__h
+#, fuzzy
 msgid "(H) targo on-site premium"
-msgstr ""
+msgstr "(H) targo on-site premium"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__h1
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__h1
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__h1
+#, fuzzy
 msgid "(H1) Sterile Pallet 1"
-msgstr ""
+msgstr "(H1) Palé estéril 1"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__he
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__he
+#, fuzzy
 msgid "(HE) Half EU pallet"
-msgstr ""
+msgstr "(HE) Medio palé da UE"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__hp
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__hp
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__hp
+#, fuzzy
 msgid "(HP) Half Pallet"
-msgstr ""
+msgstr "(HP) Medio palé"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_f__i
+#, fuzzy
 msgid "(I) weekend service"
-msgstr ""
+msgstr "(I) servizo de fin de semana"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__i1
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__i1
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__i1
+#, fuzzy
 msgid "(I1) IPP Euro pallet"
-msgstr ""
+msgstr "(I1) Europalé IPP"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__i2
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__i2
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__i2
+#, fuzzy
 msgid "(I2) I2 IPP half pallet"
-msgstr ""
+msgstr "(I2) Medio palé IPP"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__i4
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__i4
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__i4
+#, fuzzy
 msgid "(I4) I4 IPP quarter pallet"
-msgstr ""
+msgstr "(I4) Cuarto de palé IPP"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__ib
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__ib
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__ib
+#, fuzzy
 msgid "(IB) Intermediate bulk container"
-msgstr ""
+msgstr "(IB) Contedor intermedio para granel"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__ip
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__ip
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__ip
+#, fuzzy
 msgid "(IP) Industrial Pallet"
-msgstr ""
+msgstr "(IP) Palé industrial"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_f__k
+#, fuzzy
 msgid "(K) vengoflex"
-msgstr ""
+msgstr "(K) vengoflex"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__kd
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__kd
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__kd
+#, fuzzy
 msgid "(KD) Plastic DD pal (customer own)"
-msgstr ""
+msgstr "(KD) Palé DD de plástico (do cliente)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__ke
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__ke
+#, fuzzy
 msgid "(KE) Customer Euro- Meat Tray 2"
-msgstr ""
+msgstr "(KE) Bandeja de carne Euro do cliente 2"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__kh
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__kh
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__kh
+#, fuzzy
 msgid "(KH) Customer Sterile Pallet"
-msgstr ""
+msgstr "(KH) Palé estéril do cliente"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__ki
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__ki
+#, fuzzy
 msgid "(KI) Wooden Crate (Case)"
-msgstr ""
+msgstr "(KI) Caixa de madeira (caixa)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__kk
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__kk
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__kk
+#, fuzzy
 msgid "(KK) Plastic jerrican"
-msgstr ""
+msgstr "(KK) Bidón de plástico"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__kn
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__kn
+#, fuzzy
 msgid "(KN) Jerrican"
-msgstr ""
+msgstr "(KN) Bidón"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__kt
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__kt
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__kt
+#, fuzzy
 msgid "(KT) Carton"
-msgstr ""
+msgstr "(KT) Cartón"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_f__l
+#, fuzzy
 msgid "(L) weekend service 11"
-msgstr ""
+msgstr "(L) servizo de fin de semana 11"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__lp
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__lp
+#, fuzzy
 msgid "(LP) large packaging"
-msgstr ""
+msgstr "(LP) embalaxe grande"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__m1
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__m1
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__m1
+#, fuzzy
 msgid "(M1) Euro container 150mm"
-msgstr ""
+msgstr "(M1) Contedor Euro 150 mm"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__m2
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__m2
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__m2
+#, fuzzy
 msgid "(M2) Euro container 220mm"
-msgstr ""
+msgstr "(M2) Contedor Euro 220 mm"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__m3
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__m3
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__m3
+#, fuzzy
 msgid "(M3) Euro container 300mm"
-msgstr ""
+msgstr "(M3) Contedor Euro 300 mm"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_t__n
+#, fuzzy
 msgid "(N) classicline"
-msgstr ""
+msgstr "(N) classicline"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_f__n
+#, fuzzy
 msgid "(N) vengoflex"
-msgstr ""
+msgstr "(N) vengoflex"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__p4
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__p4
+#, fuzzy
 msgid "(P4) Paki 1.4"
-msgstr ""
+msgstr "(P4) Paki 1.4"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__pa
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__pa
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__pa
+#, fuzzy
 msgid "(PA) Parcel/Packet"
-msgstr ""
+msgstr "(PA) Paquete/Encomenda"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__ph
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__ph
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__ph
+#, fuzzy
 msgid "(PH) Privately-owned Container"
-msgstr ""
+msgstr "(PH) Contedor de propiedade privada"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__pt
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__pt
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__pt
+#, fuzzy
 msgid "(PT) Batch"
-msgstr ""
+msgstr "(PT) Lote"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__px
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__px
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__px
+#, fuzzy
 msgid "(PX) Disposable / One-Way Pallet"
-msgstr ""
+msgstr "(PX) Palé dun só uso / desbotable"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_f__q
+#, fuzzy
 msgid "(Q) vengofix"
-msgstr ""
+msgstr "(Q) vengofix"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_t__r
+#, fuzzy
 msgid "(R) targofix 10"
-msgstr ""
+msgstr "(R) targofix 10"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__rc
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__rc
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__rc
+#, fuzzy
 msgid "(RC) Roll&GOH"
-msgstr ""
+msgstr "(RC) Roll&GOH"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__rl
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__rl
+#, fuzzy
 msgid "(RL) Roll"
-msgstr ""
+msgstr "(RL) Rolo"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__ro
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__ro
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__ro
+#, fuzzy
 msgid "(RO) Castor"
-msgstr ""
+msgstr "(RO) Roda"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__s
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__s
+#, fuzzy
 msgid "(S) Bag"
-msgstr ""
+msgstr "(S) Bolsa"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_t__s
+#, fuzzy
 msgid "(S) targospeed 10"
-msgstr ""
+msgstr "(S) targospeed 10"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_f__s
+#, fuzzy
 msgid "(S) vengospeed 11"
-msgstr ""
+msgstr "(S) vengospeed 11"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__sa
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__sa
+#, fuzzy
 msgid "(SA) Bag / Sack"
-msgstr ""
+msgstr "(SA) Bolsa / Saco"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__sd
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__sd
+#, fuzzy
 msgid "(SD) Protection lid"
-msgstr ""
+msgstr "(SD) Tapa de protección"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__st
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__st
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__st
+#, fuzzy
 msgid "(ST) Piece"
-msgstr ""
+msgstr "(ST) Peza"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_division__t
+#, fuzzy
 msgid "(T) European Logistics"
-msgstr ""
+msgstr "(T) Loxística europea"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__tr
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__tr
+#, fuzzy
 msgid "(TR) Spool"
-msgstr ""
+msgstr "(TR) Bobina"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_t__u
+#, fuzzy
 msgid "(U) targo on-site fix **"
-msgstr ""
+msgstr "(U) targo on-site fix **"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_t__v
+#, fuzzy
 msgid "(V) targofix"
-msgstr ""
+msgstr "(V) targofix"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__ve
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__ve
+#, fuzzy
 msgid "(VE) Quarter EU-pallet"
-msgstr ""
+msgstr "(VE) Cuarto de palé UE"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_f__vg
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__vg
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__vg
+#, fuzzy
 msgid "(VG) Security cage"
-msgstr ""
+msgstr "(VG) Gaiola de seguridade"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_t__w
+#, fuzzy
 msgid "(W) targofix 12"
-msgstr ""
+msgstr "(W) targofix 12"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_t__x
+#, fuzzy
 msgid "(X) targospeed plus"
-msgstr ""
+msgstr "(X) targospeed plus"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_f__x
+#, fuzzy
 msgid "(X) vengospeed plus"
-msgstr ""
+msgstr "(X) vengospeed plus"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_t__y
+#, fuzzy
 msgid "(Y) targoflex"
-msgstr ""
+msgstr "(Y) targoflex"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_product_t__z
+#, fuzzy
 msgid "(Z) targospeed"
-msgstr ""
+msgstr "(Z) targospeed"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_packaging_t__zk
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__dachser_packaging_code__zk
+#, fuzzy
 msgid "(ZK) Customs envelope"
-msgstr ""
+msgstr "(ZK) Sobre de aduanas"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_dropoff_site__dachser_gln
 #: model:ir.model.fields,help:delivery_dachser.field_res_partner__dachser_gln
 #: model:ir.model.fields,help:delivery_dachser.field_res_users__dachser_gln
+#, fuzzy
 msgid "13-digit Global Location Number for EDI/API identification in Dachser."
 msgstr ""
+"Número de localización global de 13 díxitos para a identificación EDI/API en "
+"Dachser."
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_stock_quant_package__dachser_sscc
+#, fuzzy
 msgid ""
 "18-digit SSCC (NVE) license plate code assigned by Dachser to this "
 "package/pallet."
 msgstr ""
+"Código de matrícula SSCC (NVE) de 18 díxitos asignado por Dachser a este "
+"bulto/palet."
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_delivery_carrier__dachser_forwarder_id
+#, fuzzy
 msgid "3-digit Dachser branch code handling collections (e.g. 193)."
 msgstr ""
+"Código de sucursal de Dachser de 3 díxitos que xestiona as recollidas (p. "
+"ex. 193)."
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_dropoff_site__dachser_partner_id
 #: model:ir.model.fields,help:delivery_dachser.field_res_partner__dachser_partner_id
 #: model:ir.model.fields,help:delivery_dachser.field_res_users__dachser_partner_id
+#, fuzzy
 msgid "8-digit customer/consignee identifier assigned by Dachser (optional)."
 msgstr ""
+"Identificador de cliente/destinatario de 8 díxitos asignado por Dachser "
+"(opcional)."
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_delivery_carrier__dachser_consignor_id
+#, fuzzy
 msgid "8-digit customer/shipper account number assigned by Dachser."
-msgstr ""
+msgstr "Número de conta de cliente/remitente de 8 díxitos asignado por Dachser."
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_delivery_carrier_form
+#, fuzzy
 msgid ""
 "<span class=\"o_stat_text\">Daily</span>\n"
 "                        <span class=\"o_stat_text\">Manifest</span>"
 msgstr ""
+"<span class=\"o_stat_text\">Diario</span>\n"
+"                        <span class=\"o_stat_text\">Manifesto</span>"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_delivery_notice_type__ai
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__res_partner__dachser_delivery_notice_type__ai
+#, fuzzy
 msgid "AI - Electronic Delivery Notice"
-msgstr ""
+msgstr "AI - Preaviso electrónico de entrega"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_delivery_notice_type__as
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__res_partner__dachser_delivery_notice_type__as
+#, fuzzy
 msgid "AS - Shipper Notice by Phone / SMS / Email"
-msgstr ""
+msgstr "AS - Preaviso por teléfono / SMS / correo electrónico"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_delivery_notice_type__av
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__res_partner__dachser_delivery_notice_type__av
+#, fuzzy
 msgid "AV - Scheduled Delivery Appointment"
-msgstr ""
+msgstr "AV - Cita previa de entrega concertada"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_collection_option__cb
+#, fuzzy
 msgid "CB - Collection Booking"
-msgstr ""
+msgstr "CB - Reserva de recollida"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_collection_option__cn
+#, fuzzy
 msgid "CN - Collection Notification"
-msgstr ""
+msgstr "CN - Aviso de recollida"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_stock_package_type__package_carrier_type
+#, fuzzy
 msgid "Carrier"
-msgstr ""
+msgstr "Transportista"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_dropoff_site__dachser_tail_lift
 #: model:ir.model.fields,help:delivery_dachser.field_res_partner__dachser_tail_lift
 #: model:ir.model.fields,help:delivery_dachser.field_res_users__dachser_tail_lift
+#, fuzzy
 msgid ""
 "Check if the consignee requires a truck with a tail-lift on Dachser "
 "deliveries."
 msgstr ""
+"Marque se o destinatario require un camión con portón elevador nas entregas "
+"de Dachser."
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_dachser_transfer_list_wizard_form
+#, fuzzy
 msgid "Close"
-msgstr ""
+msgstr "Pechar"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_delivery_carrier__dachser_collection_time_to
+#, fuzzy
 msgid "Collection window end time in HH:MM format (e.g. 17:00)."
-msgstr ""
+msgstr "Hora final da xanela de recollida en formato HH:MM (p. ex. 17:00)."
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_delivery_carrier__dachser_collection_time_from
+#, fuzzy
 msgid "Collection window start time in HH:MM format (e.g. 09:00)."
-msgstr ""
+msgstr "Hora de inicio da xanela de recollida en formato HH:MM (p. ex. 09:00)."
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_delivery_carrier_form
+#, fuzzy
 msgid "Connection"
-msgstr ""
+msgstr "Conexión"
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/dachser_request.py:0
+#, fuzzy
 msgid "Connection error with Dachser API (%(url)s): %(error)s"
-msgstr ""
+msgstr "Erro de conexión coa API de Dachser (%(url)s): %(error)s"
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/dachser_request.py:0
+#, fuzzy
 msgid "Consignee %s must have City, Postal Code, and Country configured."
 msgstr ""
+"O destinatario %s debe ter configurados a cidade, o código postal e o país."
 
 #. module: delivery_dachser
 #: model:ir.model,name:delivery_dachser.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dachser_transfer_list_wizard__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dachser_transfer_list_wizard__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_logistics_type__d
+#, fuzzy
 msgid "D - Distribution / Outbound"
-msgstr ""
+msgstr "D - Distribución / Saída"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_label_types__dmc
+#, fuzzy
 msgid "DMC (2D DataMatrix Code)"
-msgstr ""
+msgstr "DMC (código 2D DataMatrix)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__delivery_type__dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__stock_package_type__package_carrier_type__dachser
+#, fuzzy
 msgid "Dachser"
-msgstr ""
+msgstr "Dachser"
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/dachser_request.py:0
+#, fuzzy
 msgid ""
 "Dachser API Error:\n"
 "%s"
 msgstr ""
+"Erro da API de Dachser:\n"
+"%s"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_api_key
+#, fuzzy
 msgid "Dachser Api Key"
-msgstr ""
+msgstr "Clave de API de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_basket
+#, fuzzy
 msgid "Dachser Basket"
-msgstr ""
+msgstr "Cesta de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_forwarder_id
+#, fuzzy
 msgid "Dachser Branch ID"
-msgstr ""
+msgstr "ID de sucursal de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_collection_option
+#, fuzzy
 msgid "Dachser Collection Option"
-msgstr ""
+msgstr "Opción de recollida de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_collection_time_from
+#, fuzzy
 msgid "Dachser Collection Time From"
-msgstr ""
+msgstr "Hora de inicio de recollida de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_collection_time_to
+#, fuzzy
 msgid "Dachser Collection Time To"
-msgstr ""
+msgstr "Hora de fin de recollida de Dachser"
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_delivery_carrier_form
+#, fuzzy
 msgid "Dachser Configuration"
-msgstr ""
+msgstr "Configuración de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_consignor_id
+#, fuzzy
 msgid "Dachser Customer ID"
-msgstr ""
+msgstr "ID de cliente de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model,name:delivery_dachser.model_dachser_transfer_list_wizard
+#, fuzzy
 msgid "Dachser Daily Loading Manifest (Transfer List) Download Wizard"
 msgstr ""
+"Asistente de descarga do manifesto diario de carga (lista de traslados) de "
+"Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_default_content
+#, fuzzy
 msgid "Dachser Default Content"
-msgstr ""
+msgstr "Contido predeterminado de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_default_packaging_id
+#, fuzzy
 msgid "Dachser Default Packaging"
-msgstr ""
+msgstr "Embalaxe predeterminada de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dachser_transfer_list_wizard__carrier_id
+#, fuzzy
 msgid "Dachser Delivery Method"
-msgstr ""
+msgstr "Método de envío de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dropoff_site__dachser_delivery_notice_type
 #: model:ir.model.fields,field_description:delivery_dachser.field_res_partner__dachser_delivery_notice_type
 #: model:ir.model.fields,field_description:delivery_dachser.field_res_users__dachser_delivery_notice_type
+#, fuzzy
 msgid "Dachser Delivery Notice"
-msgstr ""
+msgstr "Preaviso de entrega de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_delivery_notice_type
+#, fuzzy
 msgid "Dachser Delivery Notice Type"
-msgstr ""
+msgstr "Tipo de preaviso de entrega de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_delivery_tail_lift
+#, fuzzy
 msgid "Dachser Delivery Tail Lift"
-msgstr ""
+msgstr "Portón elevador de entrega de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_division
+#, fuzzy
 msgid "Dachser Division"
-msgstr ""
+msgstr "División de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_font_file_name
+#, fuzzy
 msgid "Dachser Font File Name"
-msgstr ""
+msgstr "Nome do ficheiro de fonte de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_frost_protected
+#, fuzzy
 msgid "Dachser Frost Protected"
-msgstr ""
+msgstr "Dachser protexido contra xeadas"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_client_id
+#, fuzzy
 msgid "Dachser IBM Client ID"
-msgstr ""
+msgstr "ID de cliente IBM de Dachser"
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_picking_form_inherit_dachser
+#, fuzzy
 msgid "Dachser Label"
-msgstr ""
+msgstr "Etiqueta Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_label_format
+#, fuzzy
 msgid "Dachser Label Format"
-msgstr ""
+msgstr "Formato de etiqueta Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_label_types
+#, fuzzy
 msgid "Dachser Label Types"
-msgstr ""
+msgstr "Tipos de etiqueta Dachser"
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_partner_form_inherit_dachser
+#, fuzzy
 msgid "Dachser Logistics"
-msgstr ""
+msgstr "Loxística Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_logistics_type
+#, fuzzy
 msgid "Dachser Logistics Type"
-msgstr ""
+msgstr "Tipo de loxística Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_operation_mode
+#, fuzzy
 msgid "Dachser Operation Mode"
-msgstr ""
+msgstr "Modo de operación Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_order_group
+#, fuzzy
 msgid "Dachser Order Group"
-msgstr ""
+msgstr "Grupo de pedidos Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_packaging_f
+#, fuzzy
 msgid "Dachser Packaging (F)"
-msgstr ""
+msgstr "Embalaxe (F) Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_packaging_t
+#, fuzzy
 msgid "Dachser Packaging (T)"
-msgstr ""
+msgstr "Embalaxe (T) Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_stock_package_type__dachser_packaging_code
+#, fuzzy
 msgid "Dachser Packaging Type"
-msgstr ""
+msgstr "Tipo de embalaxe Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dropoff_site__dachser_partner_id
 #: model:ir.model.fields,field_description:delivery_dachser.field_res_partner__dachser_partner_id
 #: model:ir.model.fields,field_description:delivery_dachser.field_res_users__dachser_partner_id
+#, fuzzy
 msgid "Dachser Partner ID"
-msgstr ""
+msgstr "ID de socio Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_product_f
+#, fuzzy
 msgid "Dachser Product (F)"
-msgstr ""
+msgstr "Produto (F) Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_product_t
+#, fuzzy
 msgid "Dachser Product (T)"
-msgstr ""
+msgstr "Produto (T) Dachser"
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/dachser_request.py:0
+#, fuzzy
 msgid ""
 "Dachser Quotation API did not return an immediate price for this shipment."
 msgstr ""
+"A API de orzamentos de Dachser non devolveu un prezo inmediato para esta "
+"expedición."
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_stock_quant_package__dachser_sscc
+#, fuzzy
 msgid "Dachser SSCC License Plate"
-msgstr ""
+msgstr "Matrícula SSCC de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_save_quotation
+#, fuzzy
 msgid "Dachser Save Quotation"
-msgstr ""
+msgstr "Gardar orzamento de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_self_collector
+#, fuzzy
 msgid "Dachser Self Collector"
-msgstr ""
+msgstr "Recollida propia de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_consignor_gln
+#, fuzzy
 msgid "Dachser Shipper GLN"
-msgstr ""
+msgstr "GLN do expedidor de Dachser"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_term
+#, fuzzy
 msgid "Dachser Term"
-msgstr ""
+msgstr "Termo Dachser"
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/wizards/dachser_transfer_list_wizard.py:0
+#, fuzzy
 msgid "Dachser did not return any PDF manifest for date %s."
-msgstr ""
+msgstr "Dachser non devolveu ningún manifesto PDF para a data %s."
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/delivery_carrier.py:0
+#, fuzzy
 msgid "Dachser label downloaded."
-msgstr ""
+msgstr "Etiqueta de Dachser descargada."
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/delivery_carrier.py:0
+#, fuzzy
 msgid "Dachser return label generated (SSCC: %s)."
-msgstr ""
+msgstr "Etiqueta de devolución de Dachser xerada (SSCC: %s)."
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_delivery_carrier__dachser_default_content
+#, fuzzy
 msgid "Default goods description sent on transportOrderLines (max 20 chars)."
 msgstr ""
+"Descrición predeterminada da mercadoría enviada en transportOrderLines (máx. "
+"20 caracteres)."
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_delivery_carrier__dachser_default_packaging_id
+#, fuzzy
 msgid "Default weight, height, width and length for Dachser packages."
 msgstr ""
+"Peso, altura, largo e lonxitude predeterminados para as embalaxes de Dachser."
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_dropoff_site__dachser_delivery_notice_type
 #: model:ir.model.fields,help:delivery_dachser.field_res_partner__dachser_delivery_notice_type
 #: model:ir.model.fields,help:delivery_dachser.field_res_users__dachser_delivery_notice_type
+#, fuzzy
 msgid ""
 "Delivery pre-notice preference for the consignee (by phone or electronic)."
 msgstr ""
+"Preferencia de preaviso de entrega do destinatario (por teléfono ou "
+"electrónico)."
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dachser_transfer_list_wizard__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_delivery_carrier_form
+#, fuzzy
 msgid "Division Code"
-msgstr ""
+msgstr "Código de división"
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/delivery_carrier.py:0
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_dachser_transfer_list_wizard_form
+#, fuzzy
 msgid "Download Dachser Daily Manifest (Transfer List)"
-msgstr ""
+msgstr "Descargar o manifesto diario de Dachser (lista de traslados)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_label_types__ean
+#, fuzzy
 msgid "EAN (Standard GS1-128 Barcode)"
-msgstr ""
+msgstr "EAN (código de barras estándar GS1-128)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_label_types__ean,dmc
+#, fuzzy
 msgid "EAN + DMC (Merged)"
-msgstr ""
+msgstr "EAN + DMC (combinado)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_delivery_notice_type__em
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__res_partner__dachser_delivery_notice_type__em
+#, fuzzy
 msgid "EM - Email Delivery Notice"
-msgstr ""
+msgstr "EM - Preaviso por correo electrónico"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dachser_transfer_list_wizard__pdf_filename
+#, fuzzy
 msgid "Filename"
-msgstr ""
+msgstr "Nome do ficheiro"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_dachser_transfer_list_wizard__order_group
+#, fuzzy
 msgid "Filter the loading manifest by a specific order group in eLogistics."
 msgstr ""
+"Filtrar o manifesto de carga por un grupo de pedidos específico en "
+"eLogistics."
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_operation_mode__transportorder
+#, fuzzy
 msgid "Full Transport Order (/rest/v2/transportorders)"
-msgstr ""
+msgstr "Orde de transporte completa (/rest/v2/transportorders)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dropoff_site__dachser_gln
 #: model:ir.model.fields,field_description:delivery_dachser.field_res_partner__dachser_gln
 #: model:ir.model.fields,field_description:delivery_dachser.field_res_users__dachser_gln
+#, fuzzy
 msgid "GLN Code (Dachser)"
-msgstr ""
+msgstr "Código GLN (Dachser)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dachser_transfer_list_wizard__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_delivery_carrier__dachser_use_order_incoterm
+#, fuzzy
 msgid ""
 "If enabled and the order/picking has an Incoterm (EXW, FCA, DAP, DDP...), "
 "automatically map it to the corresponding Dachser 3-digit term code."
 msgstr ""
+"Se está activado e o pedido/albará ten un Incoterm (EXW, FCA, DAP, DDP...), "
+"mápase automaticamente ao código de termo de 3 díxitos de Dachser "
+"correspondente."
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_basket__imported
+#, fuzzy
 msgid "Imported (Draft in eLogistics without label)"
-msgstr ""
+msgstr "Importado (borrador en eLogistics sen etiqueta)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_stock_package_type__dachser_stackable
+#, fuzzy
 msgid "Indicates whether goods can be stacked on top of this package type."
-msgstr ""
+msgstr "Indica se se poden apilar mercadorías enriba deste tipo de embalaxe."
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/delivery_carrier.py:0
+#, fuzzy
 msgid ""
 "It is not possible to cancel a shipment because it has already been sent."
-msgstr ""
+msgstr "Non é posible cancelar unha expedición porque xa foi enviada."
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_delivery_carrier_form
+#, fuzzy
 msgid "Label Format"
-msgstr ""
+msgstr "Formato de etiqueta"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_basket__labelled
+#, fuzzy
 msgid "Labelled (Generate SSCC labels; confirm shipment later)"
-msgstr ""
+msgstr "Etiquetado (xerar etiquetas SSCC; confirmar o envío despois)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dachser_transfer_list_wizard__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dachser_transfer_list_wizard__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dachser_transfer_list_wizard__pdf_file
+#, fuzzy
 msgid "Manifest PDF"
-msgstr ""
+msgstr "Manifesto PDF"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__dachser_use_order_incoterm
+#, fuzzy
 msgid "Map Dachser Term from Incoterm"
-msgstr ""
+msgstr "Asociar o termo Dachser a partir do Incoterm"
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/dachser_request.py:0
+#, fuzzy
 msgid "Missing Dachser API Key (X-API-Key) on delivery method '%s'."
-msgstr ""
+msgstr "Falta a chave da API de Dachser (X-API-Key) no método de entrega '%s'."
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_delivery_notice_type__none
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__res_partner__dachser_delivery_notice_type__none
+#, fuzzy
 msgid "No Delivery Notice"
-msgstr ""
+msgstr "Sen aviso de entrega"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_stock_package_type__dachser_packaging_code
+#, fuzzy
 msgid ""
 "Official package/pallet type code in the Dachser API (e.g. EU = Euro Pallet,"
 " EP = Dusseldorf Half Pallet, KT = Carton, PA = Pallet)."
 msgstr ""
+"Código oficial de tipo de embalaxe/palé na API de Dachser (p. ex. EU = "
+"Europalé, EP = Medio palé de Düsseldorf, KT = Caixa de cartón, PA = Palé)."
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_delivery_carrier__dachser_consignor_gln
+#, fuzzy
 msgid "Optional 13-digit Global Location Number of the shipper."
-msgstr ""
+msgstr "Número de localización global de 13 díxitos do expedidor, opcional."
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_delivery_carrier__dachser_client_id
+#, fuzzy
 msgid "Optional X-IBM-Client-Id header if required by your Dachser account."
-msgstr ""
+msgstr "Cabeceira X-IBM-Client-Id opcional se a súa conta de Dachser o require."
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_delivery_carrier__dachser_order_group
+#, fuzzy
 msgid "Optional order group name in eLogistics for Transfer Lists."
 msgstr ""
+"Nome do grupo de pedidos en eLogistics para as listas de traslado, opcional."
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dachser_transfer_list_wizard__order_date
+#, fuzzy
 msgid "Order Date (Transfer List)"
-msgstr ""
+msgstr "Data dos pedidos (lista de traslado)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dachser_transfer_list_wizard__order_group
+#, fuzzy
 msgid "Order Group (Optional)"
-msgstr ""
+msgstr "Grupo de pedidos (opcional)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_logistics_type__p
+#, fuzzy
 msgid "P - Procurement / Inbound"
-msgstr ""
+msgstr "P - Aprovisionamento / Entrada"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_delivery_carrier__dachser_label_format
+#, fuzzy
 msgid "P = Ready-to-print PDF; Z = ZPL for Zebra thermal printers."
 msgstr ""
+"P = PDF preparado para imprimir; Z = ZPL para impresoras térmicas Zebra."
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_label_format__p
+#, fuzzy
 msgid "PDF (P)"
-msgstr ""
+msgstr "PDF (P)"
 
 #. module: delivery_dachser
 #: model:ir.model,name:delivery_dachser.model_stock_quant_package
+#, fuzzy
 msgid "Packages"
-msgstr ""
+msgstr "Paquetes"
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_delivery_carrier_form
+#, fuzzy
 msgid "Packaging Code"
-msgstr ""
+msgstr "Código de embalaxe"
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_delivery_carrier_form
+#, fuzzy
 msgid "Packaging Type"
-msgstr ""
+msgstr "Tipo de embalaxe"
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/dachser_request.py:0
+#, fuzzy
 msgid "Picking %s does not have a delivery address assigned."
-msgstr ""
+msgstr "O albará %s non ten enderezo de entrega asignado."
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/delivery_carrier.py:0
+#, fuzzy
 msgid "Picking %s does not have a pending Dachser Transport Order ID."
-msgstr ""
+msgstr "O albará %s non ten un ID de orde de transporte de Dachser pendente."
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_delivery_carrier_form
+#, fuzzy
 msgid "Product Code"
-msgstr ""
+msgstr "Código de produto"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_delivery_carrier__delivery_type
+#, fuzzy
 msgid "Provider"
-msgstr ""
+msgstr "Provedor"
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_dachser_transfer_list_wizard_form
+#, fuzzy
 msgid "Query and Download PDF Manifest"
-msgstr ""
+msgstr "Consultar e descargar o manifesto PDF"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_dropoff_site__dachser_tail_lift
 #: model:ir.model.fields,field_description:delivery_dachser.field_res_partner__dachser_tail_lift
 #: model:ir.model.fields,field_description:delivery_dachser.field_res_users__dachser_tail_lift
+#, fuzzy
 msgid "Requires Tail-Lift (Dachser)"
-msgstr ""
+msgstr "Require plataforma elevadora (Dachser)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_delivery_notice_type__sm
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__res_partner__dachser_delivery_notice_type__sm
+#, fuzzy
 msgid "SM - SMS Delivery Notice"
-msgstr ""
+msgstr "SM - Aviso por SMS"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_operation_mode__label_only
+#, fuzzy
 msgid "SSCC Labels + LDR Routing Only (/rest/v2/labels)"
-msgstr ""
+msgstr "Só etiquetas SSCC + ruta LDR (/rest/v2/labels)"
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_picking_form_inherit_dachser
+#, fuzzy
 msgid "Send to Dachser TMS"
-msgstr ""
+msgstr "Enviar a Dachser TMS"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_basket__sent
+#, fuzzy
 msgid "Sent (Generate SSCC labels and transmit to TMS immediately)"
-msgstr ""
+msgstr "Enviado (xerar etiquetas SSCC e transmitir ao TMS de inmediato)"
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_delivery_carrier_form
+#, fuzzy
 msgid "Shipping"
-msgstr ""
+msgstr "Envío"
 
 #. module: delivery_dachser
 #: model:ir.model,name:delivery_dachser.model_delivery_carrier
+#, fuzzy
 msgid "Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,field_description:delivery_dachser.field_stock_package_type__dachser_stackable
+#, fuzzy
 msgid "Stackable (Dachser)"
-msgstr ""
+msgstr "Apilable (Dachser)"
 
 #. module: delivery_dachser
 #: model:ir.model,name:delivery_dachser.model_stock_package_type
+#, fuzzy
 msgid "Stock package type"
-msgstr ""
+msgstr "Tipo de paquete de existencias"
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_delivery_notice_type__te
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__res_partner__dachser_delivery_notice_type__te
+#, fuzzy
 msgid "TE - Telephone Delivery Notice"
-msgstr ""
+msgstr "TE - Aviso telefónico de entrega"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_delivery_carrier__dachser_basket
+#, fuzzy
 msgid "Target eLogistics basket when creating transport orders."
-msgstr ""
+msgstr "Cesta de eLogistics de destino ao crear ordes de transporte."
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_delivery_carrier_form
+#, fuzzy
 msgid "Term Code"
-msgstr ""
+msgstr "Código de termo"
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/dachser_request.py:0
+#, fuzzy
 msgid ""
 "The consignee (%s) must have a Postal Code and Country to calculate the "
 "Dachser rate."
 msgstr ""
+"O destinatario (%s) debe ter código postal e país para calcular a tarifa de "
+"Dachser."
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/dachser_request.py:0
+#, fuzzy
 msgid "Timeout: the server did not reply within %ss"
-msgstr ""
+msgstr "Tempo de espera esgotado: o servidor non respondeu en %ss"
 
 #. module: delivery_dachser
 #: model:ir.model,name:delivery_dachser.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_delivery_carrier_form
+#, fuzzy
 msgid "Transport Options"
-msgstr ""
+msgstr "Opcións de transporte"
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_delivery_carrier_form
+#, fuzzy
 msgid "Workflow & Labels"
-msgstr ""
+msgstr "Fluxo de traballo e etiquetas"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_delivery_carrier__dachser_api_key
+#, fuzzy
 msgid "X-API-Key token from Dachser API Portal (test or production)."
-msgstr ""
+msgstr "Token X-API-Key do portal da API de Dachser (proba ou produción)."
 
 #. module: delivery_dachser
 #: model:ir.model.fields.selection,name:delivery_dachser.selection__delivery_carrier__dachser_label_format__z
+#, fuzzy
 msgid "ZPL - Zebra Printer Language (Z)"
-msgstr ""
+msgstr "ZPL - Impresora térmica Zebra (Z)"
 
 #. module: delivery_dachser
 #: model:ir.model.fields,help:delivery_dachser.field_delivery_carrier__dachser_font_file_name
+#, fuzzy
 msgid "Zebra printer font file name required when using ZPL format."
 msgstr ""
+"Nome do ficheiro de tipo de letra da impresora Zebra necesario ao usar o "
+"formato ZPL."
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/dachser_request.py:0
+#, fuzzy
 msgid ""
 "[HTTP 401 Unauthorized] The provided X-API-Key token is invalid or not "
 "subscribed to this Dachser web service."
 msgstr ""
+"[HTTP 401 Non autorizado] O token X-API-Key fornecido non é válido ou non "
+"está subscrito a este servizo web de Dachser."
 
 #. module: delivery_dachser
 #. odoo-python
 #: code:addons/delivery_dachser/models/dachser_request.py:0
+#, fuzzy
 msgid ""
 "[HTTP 429 Too Many Requests] The rate or burst limit has been exceeded for "
 "this Dachser API token."
 msgstr ""
+"[HTTP 429 Demasiadas solicitudes] Superouse o límite de frecuencia ou de "
+"ráfaga deste token da API de Dachser."
 
 #. module: delivery_dachser
 #: model_terms:ir.ui.view,arch_db:delivery_dachser.view_dachser_transfer_list_wizard_form
