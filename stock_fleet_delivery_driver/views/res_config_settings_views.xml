@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Sobware
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.fleet.details</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="stock.res_config_settings_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//block[@name='shipping_setting_container']" position="inside">
+                <setting
+                    id="print_delivery_fleet_details"
+                    string="Print Vehicle and Driver on Delivery Slip"
+                    help="Print the vehicle license plate and delivery driver when available."
+                    company_dependent="1"
+                >
+                    <field name="print_delivery_fleet_details" />
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>
