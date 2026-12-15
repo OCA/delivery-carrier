@@ -6,467 +6,566 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__02
+#, fuzzy
 msgid "2nd Day Air"
-msgstr ""
+msgstr "2nd Day Air"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__59
+#, fuzzy
 msgid "2nd Day Air A.M."
-msgstr ""
+msgstr "2nd Day Air A.M."
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__12
+#, fuzzy
 msgid "3 Day Select"
-msgstr ""
+msgstr "3 Day Select"
 
 #. module: delivery_ups_oca
 #. odoo-python
 #: code:addons/delivery_ups_oca/models/ups_request.py:0
+#, fuzzy
 msgid "Both Client ID and Client Secret must be set in UPS delivery carriers."
 msgstr ""
+"É necesario establecer tanto o Client ID como o Client Secret nos "
+"transportistas de entrega de UPS."
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_package_dimension_code__cm
+#, fuzzy
 msgid "CM"
-msgstr ""
+msgstr "CM"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_stock_package_type__package_carrier_type
+#, fuzzy
 msgid "Carrier"
-msgstr ""
+msgstr "Transportista"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_cod_funds_code__1
+#, fuzzy
 msgid "Cash"
-msgstr ""
+msgstr "Efectivo"
 
 #. module: delivery_ups_oca
 #: model_terms:ir.ui.view,arch_db:delivery_ups_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "Cash On Delivery"
-msgstr ""
+msgstr "Portes debidos"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_cod_funds_code__9
+#, fuzzy
 msgid "Check/Cashier Check/Money Order"
-msgstr ""
+msgstr "Cheque/Cheque de caixa/Orde de pagamento"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_address_validation__validate
+#, fuzzy
 msgid "City / state / postal code"
-msgstr ""
+msgstr "Cidade / provincia / código postal"
 
 #. module: delivery_ups_oca
 #: model:ir.model,name:delivery_ups_oca.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: delivery_ups_oca
 #: model_terms:ir.ui.view,arch_db:delivery_ups_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "Credentials"
-msgstr ""
+msgstr "Credenciais"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_default_packaging_id
+#, fuzzy
 msgid "Default Carrier Packaging Type"
-msgstr ""
+msgstr "Tipo de embalaxe predeterminado do transportista"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_file_format__epl
+#, fuzzy
 msgid "EPL"
-msgstr ""
+msgstr "EPL"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__m6
+#, fuzzy
 msgid "Economy Mail Innovations"
-msgstr ""
+msgstr "Economy Mail Innovations"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__08
+#, fuzzy
 msgid "Expedited"
-msgstr ""
+msgstr "Expedited"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__m4
+#, fuzzy
 msgid "Expedited Mail Innovations"
-msgstr ""
+msgstr "Expedited Mail Innovations"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__07
+#, fuzzy
 msgid "Express"
-msgstr ""
+msgstr "Exprés"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__54
+#, fuzzy
 msgid "Express Plus"
-msgstr ""
+msgstr "Express Plus"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_file_format
+#, fuzzy
 msgid "File format"
-msgstr ""
+msgstr "Formato de ficheiro"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__m2
+#, fuzzy
 msgid "First Class Mail"
-msgstr ""
+msgstr "First Class Mail"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_file_format__gif
+#, fuzzy
 msgid "GIF"
-msgstr ""
+msgstr "GIF"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__03
+#, fuzzy
 msgid "Ground"
-msgstr ""
+msgstr "Ground"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_package_dimension_code__in
+#, fuzzy
 msgid "IN"
-msgstr ""
+msgstr "ENTRADA"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,help:delivery_ups_oca.field_delivery_carrier__ups_negotiated_rates
+#, fuzzy
 msgid "If checked, UPS will use the account's negotiated rates for shipping."
-msgstr ""
+msgstr "Se está marcado, UPS usará as tarifas negociadas da conta para o envío."
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,help:delivery_ups_oca.field_delivery_carrier__ups_tracking_state_update_sync
+#, fuzzy
 msgid ""
 "If checked, odoo try to state update from picking according to UPS "
 "webservice (you will necessary to activate tracking API)"
 msgstr ""
+"Se está marcado, Odoo tentará actualizar o estado do albará segundo o "
+"servizo web de UPS (será necesario activar a API de seguimento)."
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,help:delivery_ups_oca.field_delivery_carrier__ups_package_dimension_code
+#, fuzzy
 msgid ""
 "Is necessary to set dimension code from packages in shipping creation "
 "process"
 msgstr ""
+"É necesario establecer o código de dimensións dos paquetes no proceso de "
+"creación do envío."
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,help:delivery_ups_oca.field_delivery_carrier__ups_package_weight_code
+#, fuzzy
 msgid ""
 "Is necessary to set weight code from packages in shipping creation process"
 msgstr ""
+"É necesario establecer o código de peso dos paquetes no proceso de creación "
+"do envío."
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_package_weight_code__kgs
+#, fuzzy
 msgid "KGS"
-msgstr ""
+msgstr "KGS"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_package_weight_code__lbs
+#, fuzzy
 msgid "LBS"
-msgstr ""
+msgstr "LBS"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__t1
+#, fuzzy
 msgid "LTL"
-msgstr ""
+msgstr "LTL"
 
 #. module: delivery_ups_oca
 #: model_terms:ir.ui.view,arch_db:delivery_ups_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "Label"
-msgstr ""
+msgstr "Etiqueta"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__m7
+#, fuzzy
 msgid "Mail Innovations (MI) Returns"
-msgstr ""
+msgstr "Mail Innovations (MI) Returns"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__t0
+#, fuzzy
 msgid "Master"
-msgstr ""
+msgstr "Mestre"
 
 #. module: delivery_ups_oca
 #: model_terms:ir.ui.view,arch_db:delivery_ups_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "Misc"
-msgstr ""
+msgstr "Varios"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_negotiated_rates
+#, fuzzy
 msgid "Negotiated Rates"
-msgstr ""
+msgstr "Tarifas negociadas"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__01
+#, fuzzy
 msgid "Next Day Air"
-msgstr ""
+msgstr "Next Day Air"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__13
+#, fuzzy
 msgid "Next Day Air Saver"
-msgstr ""
+msgstr "Next Day Air Saver"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_package_weight_code__ozs
+#, fuzzy
 msgid "OZS"
-msgstr ""
+msgstr "OZS"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_file_format__pdf
+#, fuzzy
 msgid "PDF"
-msgstr ""
+msgstr "PDF"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_package_dimension_code
+#, fuzzy
 msgid "Package Dimension code"
-msgstr ""
+msgstr "Código de dimensión do paquete"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_package_weight_code
+#, fuzzy
 msgid "Package Weight code"
-msgstr ""
+msgstr "Código de peso do paquete"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_address_validation__nonvalidate
+#, fuzzy
 msgid "Postal code / state"
-msgstr ""
+msgstr "Código postal / provincia"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__m3
+#, fuzzy
 msgid "Priority Mail"
-msgstr ""
+msgstr "Priority Mail"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__m5
+#, fuzzy
 msgid "Priority Mail Innovations"
-msgstr ""
+msgstr "Priority Mail Innovations"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__delivery_type
+#, fuzzy
 msgid "Provider"
-msgstr ""
+msgstr "Provedor"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__c8
+#, fuzzy
 msgid "Roadie XD (Anytime delivery)"
-msgstr ""
+msgstr "Roadie XD (entrega a calquera hora)"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__c6
+#, fuzzy
 msgid "Roadie XD AM (Morning delivery)"
-msgstr ""
+msgstr "Roadie XD AM (entrega pola mañá)"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__c7
+#, fuzzy
 msgid "Roadie XD PM (Afternoon delivery)"
-msgstr ""
+msgstr "Roadie XD PM (entrega pola tarde)"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_file_format__spl
+#, fuzzy
 msgid "SPL"
-msgstr ""
+msgstr "SPL"
 
 #. module: delivery_ups_oca
 #. odoo-python
 #: code:addons/delivery_ups_oca/models/ups_request.py:0
+#, fuzzy
 msgid "Sending to UPS: {}"
-msgstr ""
+msgstr "Enviando a UPS: {}"
 
 #. module: delivery_ups_oca
 #: model_terms:ir.ui.view,arch_db:delivery_ups_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "Service"
-msgstr ""
+msgstr "Servizo"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_service_code
+#, fuzzy
 msgid "Service code"
-msgstr ""
+msgstr "Código de servizo"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_shipper_number
+#, fuzzy
 msgid "Shipper number"
-msgstr ""
+msgstr "Número de expedidor"
 
 #. module: delivery_ups_oca
 #: model:ir.model,name:delivery_ups_oca.model_delivery_carrier
+#, fuzzy
 msgid "Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío"
 
 #. module: delivery_ups_oca
 #: model:ir.model,name:delivery_ups_oca.model_stock_package_type
+#, fuzzy
 msgid "Stock package type"
-msgstr ""
+msgstr "Tipo de paquete de existencias"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_tracking_state_update_sync
+#, fuzzy
 msgid "Tracking state update sync"
-msgstr ""
+msgstr "Sincronización da actualización do estado de seguimento"
 
 #. module: delivery_ups_oca
 #: model:ir.model,name:delivery_ups_oca.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__delivery_type__ups
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__stock_package_type__package_carrier_type__ups
 #: model_terms:ir.ui.view,arch_db:delivery_ups_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "UPS"
-msgstr ""
+msgstr "UPS"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__70
+#, fuzzy
 msgid "UPS Access PointTM Economy"
-msgstr ""
+msgstr "UPS Access PointTM Economy"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_address_validation
+#, fuzzy
 msgid "UPS Address Validation"
-msgstr ""
+msgstr "Validación de enderezo de UPS"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_cash_on_delivery
+#, fuzzy
 msgid "UPS Cash On Delivery"
-msgstr ""
+msgstr "Contra reembolso de UPS"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_cod_funds_code
+#, fuzzy
 msgid "UPS Cod Funds Code"
-msgstr ""
+msgstr "Código de fondos de contrarreembolso de UPS"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__74
+#, fuzzy
 msgid "UPS Express®12:00"
-msgstr ""
+msgstr "UPS Express®12:00"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__75
+#, fuzzy
 msgid "UPS Heavy Goods"
-msgstr ""
+msgstr "UPS Heavy Goods"
 
 #. module: delivery_ups_oca
 #: model_terms:ir.ui.view,arch_db:delivery_ups_oca.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "UPS Label"
-msgstr ""
+msgstr "Etiqueta de UPS"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__14
+#, fuzzy
 msgid "UPS Next Day Air® Early"
-msgstr ""
+msgstr "UPS Next Day Air® Temperán"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__65
+#, fuzzy
 msgid "UPS Saver"
-msgstr ""
+msgstr "UPS Saver"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__11
+#, fuzzy
 msgid "UPS Standard"
-msgstr ""
+msgstr "UPS Standard"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__83
+#, fuzzy
 msgid "UPS Today Dedicated Courier"
-msgstr ""
+msgstr "UPS Today Dedicated Courier"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__85
+#, fuzzy
 msgid "UPS Today Express"
-msgstr ""
+msgstr "UPS Today Express"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__86
+#, fuzzy
 msgid "UPS Today Express Saver"
-msgstr ""
+msgstr "UPS Today Express Saver"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__84
+#, fuzzy
 msgid "UPS Today Intercity"
-msgstr ""
+msgstr "UPS Today Intercity"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__82
+#, fuzzy
 msgid "UPS Today Standard"
-msgstr ""
+msgstr "UPS Today Standard"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__72
+#, fuzzy
 msgid "UPS Worldwide Economy DDP"
-msgstr ""
+msgstr "UPS Worldwide Economy DDP"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__17
+#, fuzzy
 msgid "UPS Worldwide Economy DDU"
-msgstr ""
+msgstr "UPS Worldwide Economy DDU"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__96
+#, fuzzy
 msgid "UPS Worldwide Express Freight"
-msgstr ""
+msgstr "UPS Worldwide Express Freight"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_service_code__71
+#, fuzzy
 msgid "UPS Worldwide Express Freight Midday"
-msgstr ""
+msgstr "UPS Worldwide Express Freight ao mediodía"
 
 #. module: delivery_ups_oca
 #. odoo-python
 #: code:addons/delivery_ups_oca/models/ups_request.py:0
+#, fuzzy
 msgid "UPS returned no rate for this shipment."
-msgstr ""
+msgstr "UPS non devolveu ningunha tarifa para este envío."
 
 #. module: delivery_ups_oca
 #: model_terms:ir.ui.view,arch_db:delivery_ups_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "Update Token"
-msgstr ""
+msgstr "Actualizar o token"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_client_id
+#, fuzzy
 msgid "Ups Client"
-msgstr ""
+msgstr "Cliente de UPS"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_client_secret
+#, fuzzy
 msgid "Ups Client Secret"
-msgstr ""
+msgstr "Segredo do cliente de UPS"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_token
+#, fuzzy
 msgid "Ups Token"
-msgstr ""
+msgstr "Token de UPS"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_token_expiration_date
+#, fuzzy
 msgid "Ups Token Expiration Date"
-msgstr ""
+msgstr "Data de vencemento do token de UPS"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,field_description:delivery_ups_oca.field_delivery_carrier__ups_use_packages_from_picking
+#, fuzzy
 msgid "Use packages from picking"
-msgstr ""
+msgstr "Usar os paquetes do albará"
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields,help:delivery_ups_oca.field_delivery_carrier__ups_address_validation
+#, fuzzy
 msgid "Whether UPS also checks the city. The street is never validated."
-msgstr ""
+msgstr "Indica se UPS tamén comproba a cidade. A rúa nunca se valida."
 
 #. module: delivery_ups_oca
 #: model:ir.model.fields.selection,name:delivery_ups_oca.selection__delivery_carrier__ups_file_format__zpl
+#, fuzzy
 msgid "ZPL"
-msgstr ""
+msgstr "ZPL"
 
 #. module: delivery_ups_oca
 #. odoo-python
 #: code:addons/delivery_ups_oca/models/ups_request.py:0
+#, fuzzy
 msgid "{date} - Warning: {warn}"
-msgstr ""
+msgstr "{date} - Aviso: {warn}"
 
 #. module: delivery_ups_oca
 #. odoo-python
 #: code:addons/delivery_ups_oca/models/ups_request.py:0
+#, fuzzy
 msgid "{} - Error retrieving the tracking information."
-msgstr ""
+msgstr "{} - Erro ao recuperar a información de seguimento."
