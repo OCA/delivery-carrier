@@ -6,60 +6,75 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_package_type_shipping_weight
 #: model:ir.model,name:delivery_package_type_shipping_weight.model_choose_delivery_package
+#, fuzzy
 msgid "Delivery Package Selection Wizard"
-msgstr ""
+msgstr "Asistente de selección de paquete de entrega"
 
 #. module: delivery_package_type_shipping_weight
 #: model:ir.model.fields,field_description:delivery_package_type_shipping_weight.field_stock_package_type__is_base_weight_shipping_weight
+#, fuzzy
 msgid "Is shipping weight"
-msgstr ""
+msgstr "É peso de envío"
 
 #. module: delivery_package_type_shipping_weight
 #: model:ir.model,name:delivery_package_type_shipping_weight.model_stock_quant_package
+#, fuzzy
 msgid "Packages"
-msgstr ""
+msgstr "Paquetes"
 
 #. module: delivery_package_type_shipping_weight
 #: model:ir.model,name:delivery_package_type_shipping_weight.model_sale_order
+#, fuzzy
 msgid "Sales Order"
-msgstr ""
+msgstr "Pedido de venda"
 
 #. module: delivery_package_type_shipping_weight
 #: model:ir.model,name:delivery_package_type_shipping_weight.model_delivery_carrier
+#, fuzzy
 msgid "Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío"
 
 #. module: delivery_package_type_shipping_weight
 #: model:ir.model,name:delivery_package_type_shipping_weight.model_stock_package_type
+#, fuzzy
 msgid "Stock package type"
-msgstr ""
+msgstr "Tipo de paquete de existencias"
 
 #. module: delivery_package_type_shipping_weight
 #: model:ir.model,name:delivery_package_type_shipping_weight.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
 
 #. module: delivery_package_type_shipping_weight
 #. odoo-python
 #: code:addons/delivery_package_type_shipping_weight/models/stock_package_type.py:0
+#, fuzzy
 msgid ""
 "Weight must be a positive or null value if Is shipping\n"
 "                        weight is enabled."
 msgstr ""
+"O peso debe ser un valor positivo ou nulo se o peso de envío\n"
+"                        está activado."
 
 #. module: delivery_package_type_shipping_weight
 #: model:ir.model.fields,help:delivery_package_type_shipping_weight.field_stock_package_type__is_base_weight_shipping_weight
+#, fuzzy
 msgid ""
 "When flagged, the package type weight will be the package total weight.\n"
 "         The product weight won't be added"
 msgstr ""
+"Cando se marca, o peso do tipo de paquete será o peso total do paquete.\n"
+"         Non se engadirá o peso do produto"
