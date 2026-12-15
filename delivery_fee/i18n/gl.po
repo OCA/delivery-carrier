@@ -6,130 +6,156 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_fee
 #: model:ir.model.fields,help:delivery_fee.field_delivery_carrier__fee_return_percentage
+#, fuzzy
 msgid ""
 "% of the fee to be returned to the customer in case of full return. E.g.: 0%"
 " for no return, 100% for full return"
 msgstr ""
+"% da taxa que se devolverá ao cliente en caso de devolución completa. P. "
+"ex.: 0% non se devolve nada, 100% devolución completa."
 
 #. module: delivery_fee
 #: model_terms:ir.ui.view,arch_db:delivery_fee.report_invoice_document
+#, fuzzy
 msgid "/ delivery"
-msgstr ""
+msgstr "/ entrega"
 
 #. module: delivery_fee
 #: model:ir.model.fields,field_description:delivery_fee.field_sale_order__all_fee_pickings_returned
+#, fuzzy
 msgid "All Fee Pickings Returned"
-msgstr ""
+msgstr "Todos os albarás taxados devoltos"
 
 #. module: delivery_fee
 #: model_terms:ir.ui.view,arch_db:delivery_fee.res_config_settings_view_form_sale
+#, fuzzy
 msgid "Apply the delivery fee only once per commercial partner and day."
-msgstr ""
+msgstr "Aplicar a taxa de envío só unha vez por socio comercial e día."
 
 #. module: delivery_fee
 #: model_terms:ir.ui.view,arch_db:delivery_fee.res_config_settings_view_form_sale
+#, fuzzy
 msgid "Apply the delivery fee only once per sales order."
-msgstr ""
+msgstr "Aplicar a taxa de envío só unha vez por pedido de venda."
 
 #. module: delivery_fee
 #: model:ir.model,name:delivery_fee.model_res_company
+#, fuzzy
 msgid "Companies"
-msgstr ""
+msgstr "Empresas"
 
 #. module: delivery_fee
 #: model:ir.model,name:delivery_fee.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: delivery_fee
 #: model:ir.model,name:delivery_fee.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: delivery_fee
 #: model:ir.model.fields,field_description:delivery_fee.field_dropoff_site__delivery_fee_exemption
 #: model:ir.model.fields,field_description:delivery_fee.field_res_partner__delivery_fee_exemption
 #: model:ir.model.fields,field_description:delivery_fee.field_res_users__delivery_fee_exemption
+#, fuzzy
 msgid "Delivery Fee Exemption"
-msgstr ""
+msgstr "Exención de taxa de envío"
 
 #. module: delivery_fee
 #: model:ir.model.fields,field_description:delivery_fee.field_sale_order_line__delivery_fee_picking_id
+#, fuzzy
 msgid "Delivery Fee Picking"
-msgstr ""
+msgstr "Albará da taxa de envío"
 
 #. module: delivery_fee
 #: model:ir.model.fields,field_description:delivery_fee.field_delivery_carrier__fee_product_id
+#, fuzzy
 msgid "Fee Product"
-msgstr ""
+msgstr "Produto de taxa de envío"
 
 #. module: delivery_fee
 #: model_terms:ir.ui.view,arch_db:delivery_fee.report_delivery_document2
 #: model_terms:ir.ui.view,arch_db:delivery_fee.report_invoice_document
+#, fuzzy
 msgid "Fee info"
-msgstr ""
+msgstr "Información sobre a taxa"
 
 #. module: delivery_fee
 #: model:ir.model.fields,field_description:delivery_fee.field_delivery_carrier__fee_return_percentage
+#, fuzzy
 msgid "Fee return %"
-msgstr ""
+msgstr "Porcentaxe de retorno da taxa"
 
 #. module: delivery_fee
 #: model:ir.model.fields,field_description:delivery_fee.field_sale_order_line__is_delivery_fee
+#, fuzzy
 msgid "Is a Delivery Fee"
-msgstr ""
+msgstr "É unha taxa de envío"
 
 #. module: delivery_fee
 #: model:ir.model.fields,field_description:delivery_fee.field_res_company__one_delivery_fee_by_commercial_partner_day
 #: model:ir.model.fields,field_description:delivery_fee.field_res_config_settings__one_delivery_fee_by_commercial_partner_day
+#, fuzzy
 msgid "One Delivery Fee By Commercial Partner Day"
-msgstr ""
+msgstr "Unha taxa de envío por socio comercial e día"
 
 #. module: delivery_fee
 #: model:ir.model.fields,field_description:delivery_fee.field_res_company__one_delivery_fee_by_sale_order
 #: model:ir.model.fields,field_description:delivery_fee.field_res_config_settings__one_delivery_fee_by_sale_order
+#, fuzzy
 msgid "One Delivery Fee By Sale Order"
-msgstr ""
+msgstr "Unha taxa de envío por cada pedido"
 
 #. module: delivery_fee
 #: model:ir.model,name:delivery_fee.model_sale_order
+#, fuzzy
 msgid "Sales Order"
-msgstr ""
+msgstr "Pedido de venda"
 
 #. module: delivery_fee
 #: model:ir.model,name:delivery_fee.model_sale_order_line
+#, fuzzy
 msgid "Sales Order Line"
-msgstr ""
+msgstr "Liña de pedido de venda"
 
 #. module: delivery_fee
 #: model:ir.model,name:delivery_fee.model_delivery_carrier
+#, fuzzy
 msgid "Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío"
 
 #. module: delivery_fee
 #: model:ir.model.fields,help:delivery_fee.field_res_company__one_delivery_fee_by_commercial_partner_day
 #: model:ir.model.fields,help:delivery_fee.field_res_config_settings__one_delivery_fee_by_commercial_partner_day
+#, fuzzy
 msgid ""
 "The delivery fee will be applied just once per commercial partner and day"
-msgstr ""
+msgstr "A taxa de envío só se aplicará unha vez por socio comercial e día"
 
 #. module: delivery_fee
 #: model:ir.model.fields,help:delivery_fee.field_res_company__one_delivery_fee_by_sale_order
 #: model:ir.model.fields,help:delivery_fee.field_res_config_settings__one_delivery_fee_by_sale_order
+#, fuzzy
 msgid "The delivery fee will be applied just once to the order"
-msgstr ""
+msgstr "A taxa de envío só se aplicará unha vez ao pedido"
 
 #. module: delivery_fee
 #: model:ir.model,name:delivery_fee.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
