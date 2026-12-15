@@ -6,482 +6,581 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__10h
+#, fuzzy
 msgid "10 HORAS"
-msgstr ""
+msgstr "10 HORAS"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__13h
+#, fuzzy
 msgid "13 HORAS"
-msgstr ""
+msgstr "13 HORAS"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__13a
+#, fuzzy
 msgid "13 HORAS ISLAS"
-msgstr ""
+msgstr "13 HORAS ILLAS"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__19e
+#, fuzzy
 msgid "19 E-COMMERCE"
-msgstr ""
+msgstr "19 COMERCIO ELECTRÓNICO"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__19h
+#, fuzzy
 msgid "19 HORAS"
-msgstr ""
+msgstr "19 HORAS"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__48m
+#, fuzzy
 msgid "48 CANARIAS MARITIMO"
-msgstr ""
+msgstr "48 CANARIAS MARÍTIMO"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__48e
+#, fuzzy
 msgid "48 E-COMMERCE"
-msgstr ""
+msgstr "48 COMERCIO ELECTRÓNICO"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__48p
+#, fuzzy
 msgid "48 E-COMMERCE NUEVOS CLIENTES"
-msgstr ""
+msgstr "48 COMERCIO ELECTRÓNICO NOVOS CLIENTES"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__48h
+#, fuzzy
 msgid "48 HORAS"
-msgstr ""
+msgstr "48 HORAS"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__48n
+#, fuzzy
 msgid "48H NUEVOS CLIENTES"
-msgstr ""
+msgstr "48H NOVOS CLIENTES"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__830
+#, fuzzy
 msgid "8.30 HORAS"
-msgstr ""
+msgstr "8.30 HORAS"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_delivery_carrier__cttexpress_agency
+#, fuzzy
 msgid "Agency code"
-msgstr ""
+msgstr "Código de axencia"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_document_format__bmp
+#, fuzzy
 msgid "BMP"
-msgstr ""
+msgstr "BMP"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__19a
+#, fuzzy
 msgid "CANARIAS E-COMMERCE"
-msgstr ""
+msgstr "CANARIAS COMERCIO ELECTRÓNICO"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__delivery_type__cttexpress
+#, fuzzy
 msgid "CTT Express"
-msgstr ""
+msgstr "CTT Expreso"
 
 #. module: delivery_cttexpress
 #: model_terms:ir.ui.view,arch_db:delivery_cttexpress.view_delivery_carrier_form
+#, fuzzy
 msgid "CTT Express Configuration"
-msgstr ""
+msgstr "Configuración de CTT Express"
 
 #. module: delivery_cttexpress
 #. odoo-python
 #: code:addons/delivery_cttexpress/models/delivery_carrier.py:0
+#, fuzzy
 msgid ""
 "CTT Express Error:\n"
 "\n"
 "%s"
 msgstr ""
+"Erro de CTT Express:\n"
+"\n"
+"%s"
 
 #. module: delivery_cttexpress
 #: model_terms:ir.ui.view,arch_db:delivery_cttexpress.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "CTT Express Label"
-msgstr ""
+msgstr "Etiqueta CTT Express"
 
 #. module: delivery_cttexpress
 #: model:ir.actions.act_window,name:delivery_cttexpress.action_delivery_cttexpress_manifest_wizard
 #: model:ir.ui.menu,name:delivery_cttexpress.menu_cttexpress_manifest
+#, fuzzy
 msgid "CTT Express Manifest"
-msgstr ""
+msgstr "Manifesto CTT Express"
 
 #. module: delivery_cttexpress
 #: model_terms:ir.ui.view,arch_db:delivery_cttexpress.delivery_manifest_wizard_form
+#, fuzzy
 msgid "CTT Express Manifest Report"
-msgstr ""
+msgstr "Informe de manifesto CTT Express"
 
 #. module: delivery_cttexpress
 #: model_terms:ir.ui.view,arch_db:delivery_cttexpress.delivery_pickup_wizard_form
+#, fuzzy
 msgid "CTT Express Pickup Report"
-msgstr ""
+msgstr "Informe de recollida de CTT Express"
 
 #. module: delivery_cttexpress
 #: model:ir.actions.act_window,name:delivery_cttexpress.action_delivery_cttexpress_pickup_wizard
+#, fuzzy
 msgid "CTT Express Pickup Request"
-msgstr ""
+msgstr "Solicitude de recollida CTT Express"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_delivery_carrier__cttexpress_user
+#, fuzzy
 msgid "CTT Express User"
-msgstr ""
+msgstr "Usuario de CTT Express"
 
 #. module: delivery_cttexpress
 #. odoo-python
 #: code:addons/delivery_cttexpress/models/stock_picking.py:0
+#, fuzzy
 msgid "CTT Express label for %s"
-msgstr ""
+msgstr "Etiqueta CTT Express para %s"
 
 #. module: delivery_cttexpress
 #. odoo-python
 #: code:addons/delivery_cttexpress/models/delivery_carrier.py:0
+#, fuzzy
 msgid "CTT Shipping Documents"
-msgstr ""
+msgstr "Documentos de envío CTT"
 
 #. module: delivery_cttexpress
 #. odoo-python
 #: code:addons/delivery_cttexpress/models/delivery_carrier.py:0
+#, fuzzy
 msgid ""
 "CTT labels for this document aren't yet ready. Download them manually using "
 "the button in the header of the picking."
 msgstr ""
+"As etiquetas de CTT para este documento aínda non están listas. Descargalas "
+"manualmente utilizando o botón na cabeceira do albará."
 
 #. module: delivery_cttexpress
 #: model_terms:ir.ui.view,arch_db:delivery_cttexpress.delivery_manifest_wizard_form
 #: model_terms:ir.ui.view,arch_db:delivery_cttexpress.delivery_pickup_wizard_form
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_pickup_wizard__carrier_id
+#, fuzzy
 msgid "Carrier"
-msgstr ""
+msgstr "Transportista"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_pickup_wizard__code
+#, fuzzy
 msgid "Code"
-msgstr ""
+msgstr "Código"
 
 #. module: delivery_cttexpress
 #: model_terms:ir.ui.view,arch_db:delivery_cttexpress.view_delivery_carrier_form
+#, fuzzy
 msgid "Connection"
-msgstr ""
+msgstr "Conexión"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_delivery_carrier__cttexpress_contract
+#, fuzzy
 msgid "Contract code"
-msgstr ""
+msgstr "Código de contrato"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_manifest_wizard__create_uid
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_pickup_wizard__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_manifest_wizard__create_date
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_pickup_wizard__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_delivery_carrier__cttexpress_customer
+#, fuzzy
 msgid "Customer code"
-msgstr ""
+msgstr "Código de cliente"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_pickup_wizard__delivery_date
+#, fuzzy
 msgid "Delivery Date"
-msgstr ""
+msgstr "Data de entrega"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_manifest_wizard__display_name
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_pickup_wizard__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_delivery_carrier__cttexpress_document_offset
+#, fuzzy
 msgid "Document Offset"
-msgstr ""
+msgstr "Offset do documento"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_delivery_carrier__cttexpress_document_format
+#, fuzzy
 msgid "Document format"
-msgstr ""
+msgstr "Formato do documento"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_delivery_carrier__cttexpress_document_model_code
+#, fuzzy
 msgid "Document model"
-msgstr ""
+msgstr "Modelo de documento"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__cttexpress_manifest_wizard__document_type__xlsx
+#, fuzzy
 msgid "Excel"
-msgstr ""
+msgstr "Excel"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__13m
+#, fuzzy
 msgid "FRANCIA 13M"
-msgstr ""
+msgstr "FRANCIA 13M"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__18m
+#, fuzzy
 msgid "FRANCIA 18M"
-msgstr ""
+msgstr "FRANCIA 18M"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_manifest_wizard__carrier_ids
+#, fuzzy
 msgid "Filter accounts"
-msgstr ""
+msgstr "Filtro de contas"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_manifest_wizard__document_type
+#, fuzzy
 msgid "Format"
-msgstr ""
+msgstr "Formato"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_manifest_wizard__from_date
+#, fuzzy
 msgid "From Date"
-msgstr ""
+msgstr "Desde a data"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__80i
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__80t
+#, fuzzy
 msgid "GLOBAL EXPRESS"
-msgstr ""
+msgstr "EXPRESO GLOBAL"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__80r
+#, fuzzy
 msgid "GLOBAL RECOGIDA INTERNACIONAL"
-msgstr ""
+msgstr "GLOBAL RECOLLIDA INTERNACIONAL"
 
 #. module: delivery_cttexpress
 #: model:ir.model,name:delivery_cttexpress.model_cttexpress_pickup_wizard
+#, fuzzy
 msgid "Generate shipping pickups"
-msgstr ""
+msgstr "Xerar recollidas de envíos"
 
 #. module: delivery_cttexpress
 #: model_terms:ir.ui.view,arch_db:delivery_cttexpress.delivery_manifest_wizard_form
+#, fuzzy
 msgid "Get Manifest"
-msgstr ""
+msgstr "Obter manifesto"
 
 #. module: delivery_cttexpress
 #: model:ir.model,name:delivery_cttexpress.model_cttexpress_manifest_wizard
+#, fuzzy
 msgid "Get the CTT Express Manifest for the given date range"
-msgstr ""
+msgstr "Obter o manifesto de CTT Express para un intervalo de datas"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_manifest_wizard__id
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_pickup_wizard__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: delivery_cttexpress
 #: model_terms:ir.ui.view,arch_db:delivery_cttexpress.view_delivery_carrier_form
+#, fuzzy
 msgid "Label format"
-msgstr ""
+msgstr "Formato de etiqueta"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_manifest_wizard__write_uid
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_pickup_wizard__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_manifest_wizard__write_date
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_pickup_wizard__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,help:delivery_cttexpress.field_cttexpress_manifest_wizard__carrier_ids
+#, fuzzy
 msgid "Leave empty to gather all the CTT account manifests"
-msgstr ""
+msgstr "Deixar baleiro para obter os manifestos de todas as contas de CTT"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_manifest_wizard__attachment_ids
+#, fuzzy
 msgid "Manifests"
-msgstr ""
+msgstr "Manifestos"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_pickup_wizard__max_hour
+#, fuzzy
 msgid "Max Hour"
-msgstr ""
+msgstr "Hora máxima"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_pickup_wizard__min_hour
+#, fuzzy
 msgid "Min Hour"
-msgstr ""
+msgstr "Hora mínima"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_document_model_code__multi1
+#, fuzzy
 msgid "Multi 1"
-msgstr ""
+msgstr "Multi 1"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_document_model_code__multi3
+#, fuzzy
 msgid "Multi 3"
-msgstr ""
+msgstr "Multi 3"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_document_model_code__multi4
+#, fuzzy
 msgid "Multi 4"
-msgstr ""
+msgstr "Multi 4"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__13o
+#, fuzzy
 msgid "OPTICA"
-msgstr ""
+msgstr "ÓPTICA"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__cttexpress_manifest_wizard__document_type__pdf
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_document_format__pdf
+#, fuzzy
 msgid "PDF"
-msgstr ""
+msgstr "PDF"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_document_format__png
+#, fuzzy
 msgid "PNG"
-msgstr ""
+msgstr "PNG"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__63p
+#, fuzzy
 msgid "PUNTOS CERCANÍA"
-msgstr ""
+msgstr "PUNTOS CERCANÍA"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_delivery_carrier__cttexpress_password
+#, fuzzy
 msgid "Password"
-msgstr ""
+msgstr "Contrasinal"
 
 #. module: delivery_cttexpress
 #: model_terms:ir.ui.view,arch_db:delivery_cttexpress.delivery_pickup_wizard_form
 #: model_terms:ir.ui.view,arch_db:delivery_cttexpress.view_delivery_carrier_form
+#, fuzzy
 msgid "Pickup request"
-msgstr ""
+msgstr "Solicitude de recollida"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_delivery_carrier__delivery_type
+#, fuzzy
 msgid "Provider"
-msgstr ""
+msgstr "Provedor"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__63e
+#, fuzzy
 msgid "RECOGERAN E-COMMERCE CANARIAS"
-msgstr ""
+msgstr "RECOLLERÁN COMERCIO ELECTRÓNICO CANARIAS"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__63r
+#, fuzzy
 msgid "RECOGERAN EN AGENCIA"
-msgstr ""
+msgstr "RECOLLERÁN EN AXENCIA"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__81r
+#, fuzzy
 msgid "RECOGIDA TERRESTRE ECONOMY"
-msgstr ""
+msgstr "ECONOMÍA RECOLLIDA TERRESTRE"
 
 #. module: delivery_cttexpress
 #: model_terms:ir.ui.view,arch_db:delivery_cttexpress.view_delivery_carrier_form
+#, fuzzy
 msgid "Shipping"
-msgstr ""
+msgstr "Envío"
 
 #. module: delivery_cttexpress
 #: model:ir.model,name:delivery_cttexpress.model_delivery_carrier
+#, fuzzy
 msgid "Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_delivery_carrier__cttexpress_shipping_type
+#, fuzzy
 msgid "Shipping type"
-msgstr ""
+msgstr "Tipo de envío"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_document_model_code__single
+#, fuzzy
 msgid "Single"
-msgstr ""
+msgstr "Solteiro"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_manifest_wizard__state
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_pickup_wizard__state
+#, fuzzy
 msgid "State"
-msgstr ""
+msgstr "Estado"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__93t
+#, fuzzy
 msgid "TERRESTE E-COMMERCE"
-msgstr ""
+msgstr "COMERCIO ELECTRÓNICO TERRESTRE"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__81i
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__81t
+#, fuzzy
 msgid "TERRESTRE ECONOMY"
-msgstr ""
+msgstr "ECONOMÍA TERRESTRE"
 
 #. module: delivery_cttexpress
 #: model_terms:ir.ui.view,arch_db:delivery_cttexpress.view_delivery_carrier_form
+#, fuzzy
 msgid "Test connection"
-msgstr ""
+msgstr "Probar a conexión"
 
 #. module: delivery_cttexpress
 #. odoo-python
 #: code:addons/delivery_cttexpress/models/delivery_carrier.py:0
+#, fuzzy
 msgid ""
 "This CTT Express service (%(service_name)s) isn't allowed for this account configuration. Please choose one of the followings\n"
 "%(type_descriptions)s"
 msgstr ""
+"Este servizo de CTT Express (%(service_name)s) non está permitido para esta "
+"configuración de conta. Escolla un dos seguintes\n"
+"%(type_descriptions)s"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields,field_description:delivery_cttexpress.field_cttexpress_manifest_wizard__to_date
+#, fuzzy
 msgid "To Date"
-msgstr ""
+msgstr "Ata a data"
 
 #. module: delivery_cttexpress
 #: model:ir.model,name:delivery_cttexpress.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__04v
+#, fuzzy
 msgid "VALIJA BITOQUE 3 DÍAS"
-msgstr ""
+msgstr "VALIXA BITOQUE 3 DÍAS"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__02v
+#, fuzzy
 msgid "VALIJA BITOQUE DIARIA"
-msgstr ""
+msgstr "VALIXA BITOQUE DIARIA"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__03v
+#, fuzzy
 msgid "VALIJA UNITOQUE 3 DIAS"
-msgstr ""
+msgstr "VALIXA UNITOQUE 3 DÍAS"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__delivery_carrier__cttexpress_shipping_type__01v
+#, fuzzy
 msgid "VALIJA UNITOQUE DIARIA"
-msgstr ""
+msgstr "VALIXA UNITOQUE DIARIA"
 
 #. module: delivery_cttexpress
 #: model_terms:ir.ui.view,arch_db:delivery_cttexpress.delivery_pickup_wizard_form
+#, fuzzy
 msgid "Your pickup request code:"
-msgstr ""
+msgstr "O seu código de recollida:"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__cttexpress_manifest_wizard__state__done
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__cttexpress_pickup_wizard__state__done
+#, fuzzy
 msgid "done"
-msgstr ""
+msgstr "feito"
 
 #. module: delivery_cttexpress
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__cttexpress_manifest_wizard__state__new
 #: model:ir.model.fields.selection,name:delivery_cttexpress.selection__cttexpress_pickup_wizard__state__new
+#, fuzzy
 msgid "new"
-msgstr ""
+msgstr "novo"
