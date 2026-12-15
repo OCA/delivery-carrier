@@ -6,60 +6,72 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_estimated_package_quantity_by_weight
 #: model:ir.model.fields,field_description:delivery_estimated_package_quantity_by_weight.field_delivery_carrier__maximum_weight_per_package
+#, fuzzy
 msgid "Maximum weight per package"
-msgstr ""
+msgstr "Peso máximo por paquete"
 
 #. module: delivery_estimated_package_quantity_by_weight
 #: model_terms:ir.ui.view,arch_db:delivery_estimated_package_quantity_by_weight.stock_picking_form_view
+#, fuzzy
 msgid "Number of packages"
-msgstr ""
+msgstr "Número de paquetes"
 
 #. module: delivery_estimated_package_quantity_by_weight
 #: model:ir.model.fields,field_description:delivery_estimated_package_quantity_by_weight.field_stock_picking__number_of_packages_done
+#, fuzzy
 msgid "Number of packages in a picking out"
-msgstr ""
+msgstr "Número de paquetes nunha recollida"
 
 #. module: delivery_estimated_package_quantity_by_weight
 #: model:ir.model.fields,field_description:delivery_estimated_package_quantity_by_weight.field_stock_picking__is_number_of_packages_visible
+#, fuzzy
 msgid "Number of packages visible"
-msgstr ""
+msgstr "Número de paquetes visibles"
 
 #. module: delivery_estimated_package_quantity_by_weight
 #: model:ir.model,name:delivery_estimated_package_quantity_by_weight.model_delivery_carrier
+#, fuzzy
 msgid "Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío"
 
 #. module: delivery_estimated_package_quantity_by_weight
 #: model_terms:ir.ui.view,arch_db:delivery_estimated_package_quantity_by_weight.stock_picking_form_view
+#, fuzzy
 msgid "The number of packages outranged the adviced number of packages"
-msgstr ""
+msgstr "O número de paquetes superou o aconsellado"
 
 #. module: delivery_estimated_package_quantity_by_weight
 #: model:ir.model.fields,field_description:delivery_estimated_package_quantity_by_weight.field_stock_picking__theoretical_number_of_packages
+#, fuzzy
 msgid "Theoretical number of packages in a picking out"
-msgstr ""
+msgstr "Número teórico de paquetes nunha recollida"
 
 #. module: delivery_estimated_package_quantity_by_weight
 #: model:ir.model.fields,field_description:delivery_estimated_package_quantity_by_weight.field_stock_picking__is_number_of_packages_outranged
+#, fuzzy
 msgid "Too many packages compared to the theoretical number"
-msgstr ""
+msgstr "Demasiados paquetes en comparación co número teórico"
 
 #. module: delivery_estimated_package_quantity_by_weight
 #: model:ir.model,name:delivery_estimated_package_quantity_by_weight.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
 
 #. module: delivery_estimated_package_quantity_by_weight
 #: model:ir.model.fields,field_description:delivery_estimated_package_quantity_by_weight.field_delivery_carrier__weight_uom_name
+#, fuzzy
 msgid "Weight unit of measure label"
-msgstr ""
+msgstr "Etiqueta da unidade de medida de peso"
