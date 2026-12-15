@@ -6,13 +6,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
@@ -26,73 +28,91 @@ msgstr ""
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_brand_form
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "-> Create Return Parcel"
-msgstr ""
+msgstr "-> Crear paquete de devolución"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "-> Get Document"
-msgstr ""
+msgstr "-> Obter documento"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "-> Get Documents"
-msgstr ""
+msgstr "-> Obter documentos"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "-> Get Label"
-msgstr ""
+msgstr "-> Obter etiqueta"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "-> Get Return Portal Url"
-msgstr ""
+msgstr "-> Obter URL do portal de devolucións"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_invoice_form
+#, fuzzy
 msgid "-> Update Items"
-msgstr ""
+msgstr "-> Actualizar elementos"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__external_reference
+#, fuzzy
 msgid "A field to use as a reference for your order."
-msgstr ""
+msgstr "Un campo para usar como referencia do seu pedido."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__collo_nr
+#, fuzzy
 msgid ""
 "A number indicating the collo number within a shipment. For a non-multi-"
 "collo shipment, this value will always be 0. In a multi-collo shipment with "
 "3 collos, this number will range from 0 to 2."
 msgstr ""
+"Un número que indica o número de bulto dentro dun envío. Para un envío dun "
+"só bulto, este valor será sempre 0. Nun envío de varios bultos con 3 bultos, "
+"este número irá de 0 a 2."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__collo_count
+#, fuzzy
 msgid ""
 "A number indicating the number of collos within a shipment. For non-multi-"
 "collo shipments, this value will always be 1."
 msgstr ""
+"Un número que indica a cantidade de bultos dun envío. Para envíos dun só "
+"bulto, este valor será sempre 1."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__access_token
+#, fuzzy
 msgid "Access Token"
-msgstr ""
+msgstr "Token de acceso"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__action
+#, fuzzy
 msgid "Action"
-msgstr ""
+msgstr "Acción"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__message_needaction
+#, fuzzy
 msgid "Action Needed"
-msgstr ""
+msgstr "Acción necesaria"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_action
+#, fuzzy
 msgid "Actions"
-msgstr ""
+msgstr "Accións"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_brand__active
@@ -100,124 +120,149 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_invoice__active
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__active
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__activity_ids
+#, fuzzy
 msgid "Activities"
-msgstr ""
+msgstr "Actividades"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__activity_exception_decoration
+#, fuzzy
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Indicador de excepción de actividade"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__activity_state
+#, fuzzy
 msgid "Activity State"
-msgstr ""
+msgstr "Estado da actividade"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__activity_type_icon
+#, fuzzy
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icona do tipo de actividade"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__address
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "Address"
-msgstr ""
+msgstr "Enderezo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_return_location__address_1
+#, fuzzy
 msgid "Address 1"
-msgstr ""
+msgstr "Enderezo 1"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_return_location__address_2
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__address_2
+#, fuzzy
 msgid "Address 2"
-msgstr ""
+msgstr "Enderezo 2"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
 #: code:addons/delivery_sendcloud_oca/static/src/components/onboarding/onboarding.xml:0
+#, fuzzy
 msgid "All done!"
-msgstr ""
+msgstr "Todo preparado!"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__address_2
+#, fuzzy
 msgid "An apartment or floor number."
-msgstr ""
+msgstr "Un número de apartamento ou de andar."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__documents
+#, fuzzy
 msgid ""
 "An array of documents. A parcel can contain multiple documents, for instance"
 " labels and a customs form. This field returns an array of all the available"
 " documents for this parcel."
 msgstr ""
+"Unha matriz de documentos. Un paquete pode conter varios documentos, por "
+"exemplo etiquetas e un formulario de aduanas. Este campo devolve unha matriz "
+"de todos os documentos dispoñibles para este paquete."
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "Announce"
-msgstr ""
+msgstr "Anunciar"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "Apply Shipping Rules"
-msgstr ""
+msgstr "Aplicar regras de envío"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
 #: code:addons/delivery_sendcloud_oca/static/src/components/onboarding/onboarding.xml:0
+#, fuzzy
 msgid "Are you sure you want to hide these configuration steps?"
-msgstr ""
+msgstr "Está seguro de que desexa ocultar estes pasos de configuración?"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__attachment_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_document__attachment_id
+#, fuzzy
 msgid "Attachment"
-msgstr ""
+msgstr "Anexo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__message_attachment_count
+#, fuzzy
 msgid "Attachment Count"
-msgstr ""
+msgstr "Número de ficheiros adxuntos"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.res_config_settings_view_form_sale
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.res_config_settings_view_form_stock
+#, fuzzy
 msgid "Auto create invoice"
-msgstr ""
+msgstr "Crear factura automaticamente"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration_wizard__base_url
+#, fuzzy
 msgid "Base Url"
-msgstr ""
+msgstr "URL base"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__brand_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__brand_id
+#, fuzzy
 msgid "Brand"
-msgstr ""
+msgstr "Marca"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_return_form
+#, fuzzy
 msgid "Brand Name"
-msgstr ""
+msgstr "Nome da marca"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_wizard__brands
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_brands
+#, fuzzy
 msgid "Brands"
-msgstr ""
+msgstr "Marcas"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__shipment
+#, fuzzy
 msgid "Cached Shipment"
-msgstr ""
+msgstr "Envío en caché"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
@@ -229,89 +274,104 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_onboarding_sync_configuration_form
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_onboarding_warehouse_configuration_form
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_sync_order_form
+#, fuzzy
 msgid "Cancel"
-msgstr ""
+msgstr "Cancelar"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__carrier
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "Carrier"
-msgstr ""
+msgstr "Transportista"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration__service_point_carrier_ids
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_carriers
+#, fuzzy
 msgid "Carriers"
-msgstr ""
+msgstr "Transportistas"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_return_location__city
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__city
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__city
+#, fuzzy
 msgid "City"
-msgstr ""
+msgstr "Cidade"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
 #: code:addons/delivery_sendcloud_oca/static/src/xml/backend_service_point.xml:0
+#, fuzzy
 msgid "Clear"
-msgstr ""
+msgstr "Limpar"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
 #: code:addons/delivery_sendcloud_oca/static/src/components/onboarding/onboarding.xml:0
+#, fuzzy
 msgid "Close"
-msgstr ""
+msgstr "Pechar"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
 #: code:addons/delivery_sendcloud_oca/static/src/components/onboarding/onboarding.xml:0
+#, fuzzy
 msgid "Close Panel"
-msgstr ""
+msgstr "Pechar panel"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
 #: code:addons/delivery_sendcloud_oca/static/src/components/onboarding/onboarding.xml:0
+#, fuzzy
 msgid "Close the onboarding panel"
-msgstr ""
+msgstr "Pechar o panel de incorporación"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_delivery_option__code
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_reason__code
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_return_location__code
+#, fuzzy
 msgid "Code"
-msgstr ""
+msgstr "Código"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__colli_tracking_number
+#, fuzzy
 msgid "Colli Tracking Number"
-msgstr ""
+msgstr "Número de seguimento do bulto"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__colli_uuid
+#, fuzzy
 msgid "Colli Uuid"
-msgstr ""
+msgstr "UUID do bulto"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__collo_count
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__collo_count
+#, fuzzy
 msgid "Collo Count"
-msgstr ""
+msgstr "Cantidade de bultos"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__collo_nr
+#, fuzzy
 msgid "Collo Nr"
-msgstr ""
+msgstr "N.º de bulto"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_brand__color
+#, fuzzy
 msgid "Color"
-msgstr ""
+msgstr "Cor"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_res_company
+#, fuzzy
 msgid "Companies"
-msgstr ""
+msgstr "Empresas"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__company_id
@@ -324,117 +384,138 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__company_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__company_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country_custom__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_return_location__company_name
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__company_name
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__company_name
+#, fuzzy
 msgid "Company Name"
-msgstr ""
+msgstr "Nome da empresa"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.res_config_settings_view_form_sale
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.res_config_settings_view_form_stock
+#, fuzzy
 msgid "Compute shipping costs and ship with Sendcloud"
-msgstr ""
+msgstr "Calcule os gastos de envío e envíe con Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_config
+#, fuzzy
 msgid "Configuration"
-msgstr ""
+msgstr "Configuración"
 
 #. module: delivery_sendcloud_oca
 #: model:onboarding.onboarding.step,button_text:delivery_sendcloud_oca.onboarding_warehouse_address_step
+#, fuzzy
 msgid "Configure"
-msgstr ""
+msgstr "Configurar"
 
 #. module: delivery_sendcloud_oca
 #: model:onboarding.onboarding.step,title:delivery_sendcloud_oca.onboarding_warehouse_address_step
+#, fuzzy
 msgid "Configure Warehouse Addresses"
-msgstr ""
+msgstr "Configurar os enderezos do almacén"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_cancel_shipment_confirm_wizard_form
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_onboarding_sync_configuration_form
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_sync_order_form
+#, fuzzy
 msgid "Confirm"
-msgstr ""
+msgstr "Confirmar"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.sendcloud_cancel_shipment_confirm_wizard
+#, fuzzy
 msgid "Confirm cancel of shipment"
-msgstr ""
+msgstr "Confirmar a cancelación do envío"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_create_return_parcel_wizard_form
+#, fuzzy
 msgid "Confirm step 1/2"
-msgstr ""
+msgstr "Confirmar paso 1/2"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_create_return_parcel_wizard_form
+#, fuzzy
 msgid "Confirm step 2/2"
-msgstr ""
+msgstr "Confirmar paso 2/2"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__contact_name
+#, fuzzy
 msgid "Contact Name"
-msgstr ""
+msgstr "Nome do contacto"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_change_warehouse_address_wizard__sencloud_sender_address_country_code
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__country
+#, fuzzy
 msgid "Country"
-msgstr ""
+msgstr "País"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_change_warehouse_address_wizard__warehouse_country_code
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_onboarding_warehouse_configuration_form
+#, fuzzy
 msgid "Country Code"
-msgstr ""
+msgstr "Código de país"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__country_iso_2
+#, fuzzy
 msgid "Country Iso 2"
-msgstr ""
+msgstr "ISO 2 do país"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_return_location__country_name
+#, fuzzy
 msgid "Country Name"
-msgstr ""
+msgstr "Nome do país"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.vpicktree
+#, fuzzy
 msgid "Create Labels"
-msgstr ""
+msgstr "Crear etiquetas"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_create_return_parcel_wizard.py:0
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_create_return_parcel_wizard
+#, fuzzy
 msgid "Create Return Parcel"
-msgstr ""
+msgstr "Crear paquete de devolución"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.vpicktree
+#, fuzzy
 msgid "Create and Download Labels"
-msgstr ""
+msgstr "Crear e descargar etiquetas"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__created_at
+#, fuzzy
 msgid "Created At"
-msgstr ""
+msgstr "Creado o"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__create_uid
@@ -463,8 +544,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_order_wizard__create_uid
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_wizard__create_uid
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_warehouse_address_wizard__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__create_date
@@ -493,119 +575,141 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_order_wizard__create_date
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_wizard__create_date
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_warehouse_address_wizard__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_create_return_parcel_wizard_refund_option__code__credit
+#, fuzzy
 msgid "Credit"
-msgstr ""
+msgstr "Haber"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_shipping_method_country__price_check__custom
+#, fuzzy
 msgid "Custom"
-msgstr ""
+msgstr "Personalizado"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_custom_price_details_wizard__price_custom
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__price_custom
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country_custom__custom_price
+#, fuzzy
 msgid "Custom Price"
-msgstr ""
+msgstr "Prezo personalizado"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_shipping_method_country_form
+#, fuzzy
 msgid "Custom Price (Euro)"
-msgstr ""
+msgstr "Prezo personalizado (euro)"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/sendcloud_shipping_method_country.py:0
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_custom_price_details_wizard
+#, fuzzy
 msgid "Custom Price Details"
-msgstr ""
+msgstr "Detalles do prezo personalizado"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__customs_invoice_nr
+#, fuzzy
 msgid "Customs Invoice Nr"
-msgstr ""
+msgstr "N.º de factura de aduanas"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_order_form
+#, fuzzy
 msgid "Customs Shipment Type"
-msgstr ""
+msgstr "Tipo de envío aduaneiro"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration__database
+#, fuzzy
 msgid "Database"
-msgstr ""
+msgstr "Base de datos"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__date_last_success
+#, fuzzy
 msgid "Date Last Success"
-msgstr ""
+msgstr "Data do último éxito"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_order_form
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "Delete From Sendcloud"
-msgstr ""
+msgstr "Eliminar de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_return_form
+#, fuzzy
 msgid "Deleted"
-msgstr ""
+msgstr "Eliminado"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__delivered_at
+#, fuzzy
 msgid "Delivered At"
-msgstr ""
+msgstr "Entregado o"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_delivery
+#, fuzzy
 msgid "Delivery"
-msgstr ""
+msgstr "Entrega"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_choose_delivery_carrier
+#, fuzzy
 msgid "Delivery Carrier Selection Wizard"
-msgstr ""
+msgstr "Asistente de selección de transportista"
 
 #. module: delivery_sendcloud_oca
 #: model:product.template,description_sale:delivery_sendcloud_oca.sendcloud_product_delivery_product_template
+#, fuzzy
 msgid "Delivery Cost"
-msgstr ""
+msgstr "Custo de entrega"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__delivery_option_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__delivery_option
+#, fuzzy
 msgid "Delivery Option"
-msgstr ""
+msgstr "Opción de entrega"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__delivery_option_ids
+#, fuzzy
 msgid "Delivery Options"
-msgstr ""
+msgstr "Opcións de entrega"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__delivery_options
+#, fuzzy
 msgid "Delivery Options Cached"
-msgstr ""
+msgstr "Opcións de entrega na caché"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_item__description
+#, fuzzy
 msgid "Description"
-msgstr ""
+msgstr "Descrición"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_return_form
+#, fuzzy
 msgid "Details"
-msgstr ""
+msgstr "Detalles"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_integration__sequence
+#, fuzzy
 msgid "Determine the display order"
-msgstr ""
+msgstr "Determina a orde de visualización"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__display_name
@@ -635,239 +739,285 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_order_wizard__display_name
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_wizard__display_name
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_warehouse_address_wizard__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_cancel_shipment_confirm_wizard_form
+#, fuzzy
 msgid "Do you confirm?"
-msgstr ""
+msgstr "Confirma?"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/sendcloud_parcel.py:0
+#, fuzzy
 msgid "Document not available: no link provided."
-msgstr ""
+msgstr "Documento non dispoñible: non se forneceu ningunha ligazón."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__document_ids
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "Documents"
-msgstr ""
+msgstr "Documentos"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__documents
+#, fuzzy
 msgid "Documents Data"
-msgstr ""
+msgstr "Datos dos documentos"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_brand__domain
+#, fuzzy
 msgid "Domain"
-msgstr ""
+msgstr "Dominio"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_return__delivery_option__drop_off_point
+#, fuzzy
 msgid "Drop Off Point"
-msgstr ""
+msgstr "Punto de entrega"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_create_return_parcel_wizard.py:0
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_create_return_parcel_wizard_delivery_option__code__drop_off_point
+#, fuzzy
 msgid "Drop-off Point"
-msgstr ""
+msgstr "Punto de entrega"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__email
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__email
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__email
+#, fuzzy
 msgid "Email"
-msgstr ""
+msgstr "Correo electrónico"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__enable_price_custom
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country_custom__enable_price_custom
+#, fuzzy
 msgid "Enable Price Custom"
-msgstr ""
+msgstr "Activar prezo personalizado"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__enable_refunds
+#, fuzzy
 msgid "Enable Refunds"
-msgstr ""
+msgstr "Activar reembolsos"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.res_config_settings_view_form_sale
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.res_config_settings_view_form_stock
+#, fuzzy
 msgid "Enable Test Mode"
-msgstr ""
+msgstr "Activar modo de proba"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_custom_price_details_wizard__enable_price_custom
+#, fuzzy
 msgid "Enable custom price?"
-msgstr ""
+msgstr "Activar prezo personalizado?"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_integration_form
+#, fuzzy
 msgid "Enabled"
-msgstr ""
+msgstr "Activado"
 
 #. module: delivery_sendcloud_oca
 #: model:onboarding.onboarding.step,done_text:delivery_sendcloud_oca.onboarding_warehouse_address_step
+#, fuzzy
 msgid "Enjoy!"
-msgstr ""
+msgstr "Desfruta!"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__eori_number
+#, fuzzy
 msgid "Eori Number"
-msgstr ""
+msgstr "Número EORI"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__error_message
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__error_message
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration_wizard__error_message
+#, fuzzy
 msgid "Error Message"
-msgstr ""
+msgstr "Mensaxe de erro"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__error_on_parsing
+#, fuzzy
 msgid "Error On Parsing"
-msgstr ""
+msgstr "Erro ao analizar"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_integration_wizard.py:0
+#, fuzzy
 msgid "Error while checking the webhook connection.\n"
-msgstr ""
+msgstr "Erro ao comprobar a conexión do webhook.\n"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_create_return_parcel_wizard_refund_option__code__exchange
+#, fuzzy
 msgid "Exchange"
-msgstr ""
+msgstr "Cambio"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__exitcode
+#, fuzzy
 msgid "Exitcode"
-msgstr ""
+msgstr "Código de saída"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__external_order_id
+#, fuzzy
 msgid "External Order"
-msgstr ""
+msgstr "Pedido externo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__external_reference
+#, fuzzy
 msgid "External Reference"
-msgstr ""
+msgstr "Referencia externa"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__external_shipment_id
+#, fuzzy
 msgid "External Shipment"
-msgstr ""
+msgstr "Envío externo"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_create_return_parcel_wizard_form
+#, fuzzy
 msgid "Extra data"
-msgstr ""
+msgstr "Datos adicionais"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
 #: code:addons/delivery_sendcloud_oca/static/src/js/backend.esm.js:0
+#, fuzzy
 msgid "Failure in opening Service Point Selector"
-msgstr ""
+msgstr "Fallo ao abrir o selector de puntos de servizo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__label
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_document__attachment
+#, fuzzy
 msgid "File Content"
-msgstr ""
+msgstr "Contido do ficheiro"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__message_follower_ids
+#, fuzzy
 msgid "Followers"
-msgstr ""
+msgstr "Seguidores"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__message_partner_ids
+#, fuzzy
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguidores (Contactos)"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__activity_type_icon
+#, fuzzy
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icona de Font Awesome p. ex. fa-tasks"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__from_country_id
+#, fuzzy
 msgid "From Country"
-msgstr ""
+msgstr "País de orixe"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_return_form
+#, fuzzy
 msgid "From Email"
-msgstr ""
+msgstr "Correo electrónico de orixe"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__from_iso_2
+#, fuzzy
 msgid "From Iso 2"
-msgstr ""
+msgstr "ISO 2 de orixe"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__from_iso_3
+#, fuzzy
 msgid "From Iso 3"
-msgstr ""
+msgstr "ISO 3 de orixe"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__from_name
+#, fuzzy
 msgid "From Name"
-msgstr ""
+msgstr "Nome de orixe"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_parcel__label_print_status__generated
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__stock_picking__label_print_status__generated
+#, fuzzy
 msgid "Generated"
-msgstr ""
+msgstr "Xerado"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
 #: code:addons/delivery_sendcloud_oca/static/src/components/onboarding/onboarding.xml:0
+#, fuzzy
 msgid "Get them out of my sight!"
-msgstr ""
+msgstr "Retíreos da miña vista!"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/stock_picking.py:0
+#, fuzzy
 msgid ""
 "Harmonized System Code is mandatory when shipping outside of EU and to some states.\n"
 "You should set the HS Code for product %s"
 msgstr ""
+"O código do sistema harmonizado é obrigatorio cando se envía fóra da UE e a "
+"algúns estados.\n"
+"Debe establecer o código HS para o produto %s"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__has_message
+#, fuzzy
 msgid "Has Message"
-msgstr ""
+msgstr "Ten unha mensaxe"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
 #: code:addons/delivery_sendcloud_oca/static/src/components/onboarding/onboarding.xml:0
+#, fuzzy
 msgid "Hide Onboarding Tips"
-msgstr ""
+msgstr "Ocultar consellos de incorporación"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_brand__hide_powered_by
+#, fuzzy
 msgid "Hide Powered By"
-msgstr ""
+msgstr "Ocultar Powered By"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_return_location__house_number
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__house_number
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__house_number
+#, fuzzy
 msgid "House Number"
-msgstr ""
+msgstr "Número"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_item__hs_code
+#, fuzzy
 msgid "Hs Code"
-msgstr ""
+msgstr "Código HS"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__id
@@ -897,145 +1047,172 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_order_wizard__id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_wizard__id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_warehouse_address_wizard__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__activity_exception_icon
+#, fuzzy
 msgid "Icon"
-msgstr ""
+msgstr "Icona"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__activity_exception_icon
+#, fuzzy
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icona para indicar unha actividade de excepción."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__identifier
+#, fuzzy
 msgid "Identifier"
-msgstr ""
+msgstr "Identificador"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__message_needaction
+#, fuzzy
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Se está marcada, hai novas mensaxes que requiren a súa atención."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__message_has_error
+#, fuzzy
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Se está marcada, algunhas mensaxes teñen erro de envío."
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_create_return_parcel_wizard.py:0
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_create_return_parcel_wizard_delivery_option__code__in_store
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_return__delivery_option__in_store
+#, fuzzy
 msgid "In Store"
-msgstr ""
+msgstr "Na tenda"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__incoming_parcel_id
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_return_form
+#, fuzzy
 msgid "Incoming Parcel"
-msgstr ""
+msgstr "Paquete entrante"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__incoming_parcel_brand_name
+#, fuzzy
 msgid "Incoming Parcel Brand Name"
-msgstr ""
+msgstr "Nome da marca do paquete entrante"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__incoming_parcel_code
+#, fuzzy
 msgid "Incoming Parcel Code"
-msgstr ""
+msgstr "Código do paquete entrante"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__incoming_parcel_deleted
+#, fuzzy
 msgid "Incoming Parcel Deleted"
-msgstr ""
+msgstr "Paquete entrante eliminado"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__incoming_parcel_from_email
+#, fuzzy
 msgid "Incoming Parcel From Email"
-msgstr ""
+msgstr "Correo electrónico de orixe do paquete entrante"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__incoming_parcel_global_status_slug
+#, fuzzy
 msgid "Incoming Parcel Global Status Slug"
-msgstr ""
+msgstr "Slug do estado global do paquete entrante"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__incoming_parcel_order_number
+#, fuzzy
 msgid "Incoming Parcel Order Number"
-msgstr ""
+msgstr "Número de pedido do paquete entrante"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__incoming_parcel_parcel_status
+#, fuzzy
 msgid "Incoming Parcel Parcel Status"
-msgstr ""
+msgstr "Estado do paquete entrante"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__incoming_parcel_status_code
+#, fuzzy
 msgid "Incoming Parcel Status Code"
-msgstr ""
+msgstr "Código de estado do paquete entrante"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__incoming_parcel_status_global_status_slug
+#, fuzzy
 msgid "Incoming Parcel Status Global Status Slug"
-msgstr ""
+msgstr "Slug de estado global do estado do paquete entrante"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__incoming_parcel_status_message
+#, fuzzy
 msgid "Incoming Parcel Status Message"
-msgstr ""
+msgstr "Mensaxe de estado do paquete entrante"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__incoming_parcel_tracking_number
+#, fuzzy
 msgid "Incoming Parcel Tracking Number"
-msgstr ""
+msgstr "Número de seguimento do paquete entrante"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__incoming_parcel_tracking_url
+#, fuzzy
 msgid "Incoming Parcel Tracking Url"
-msgstr ""
+msgstr "URL de seguimento do paquete entrante"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_warehouse_address_wizard.py:0
+#, fuzzy
 msgid "Inconsistent countries:"
-msgstr ""
+msgstr "Países incoherentes:"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__info_message
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration_wizard__info_message
+#, fuzzy
 msgid "Info Message"
-msgstr ""
+msgstr "Mensaxe informativa"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__insured_value
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "Insured Value"
-msgstr ""
+msgstr "Valor asegurado"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__insured_value
+#, fuzzy
 msgid "Insured Value is in Euro currency."
-msgstr ""
+msgstr "O valor asegurado está en euros."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_stock_picking__sendcloud_insured_value
+#, fuzzy
 msgid "Insured Value must be in Euro currency."
-msgstr ""
+msgstr "O valor asegurado debe estar en euros."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_integration
+#, fuzzy
 msgid "Integration"
-msgstr ""
+msgstr "Integración"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration_wizard__integration_request_url
+#, fuzzy
 msgid "Integration Request Url"
-msgstr ""
+msgstr "URL da solicitude de integración"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_brand_form
@@ -1047,61 +1224,72 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_return_form
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_return_list
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_shipping_method_country_form
+#, fuzzy
 msgid "Internal Code"
-msgstr ""
+msgstr "Código interno"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/abstract_sendcloud_request.py:0
+#, fuzzy
 msgid "Internal server error."
-msgstr ""
+msgstr "Erro interno do servidor."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_invoice__invoice_date
+#, fuzzy
 msgid "Invoice Date"
-msgstr ""
+msgstr "Data da factura"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_invoice__invoice_type
+#, fuzzy
 msgid "Invoice Type"
-msgstr ""
+msgstr "Tipo de factura"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_wizard__invoices
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_invoices
+#, fuzzy
 msgid "Invoices"
-msgstr ""
+msgstr "Facturas"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__is_cancellable
+#, fuzzy
 msgid "Is Cancellable"
-msgstr ""
+msgstr "É cancelable"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__message_is_follower
+#, fuzzy
 msgid "Is Follower"
-msgstr ""
+msgstr "É seguidor"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_invoice__is_paid
+#, fuzzy
 msgid "Is Paid"
-msgstr ""
+msgstr "Pagado"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__is_processed
+#, fuzzy
 msgid "Is Processed"
-msgstr ""
+msgstr "Está procesado"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__is_return
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "Is Return"
-msgstr ""
+msgstr "É devolución"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sale_order__is_sendcloud_delivery_type
+#, fuzzy
 msgid "Is Sendcloud Delivery Type"
-msgstr ""
+msgstr "É un tipo de envío Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_delivery_carrier__is_sendcloud_test_mode
@@ -1113,76 +1301,90 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_mixin__is_sendcloud_test_mode
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__is_sendcloud_test_mode
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__is_sendcloud_test_mode
+#, fuzzy
 msgid "Is Sendcloud Test Mode"
-msgstr ""
+msgstr "É o modo de proba de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_dropoff_site__sendcloud_is_in_eu
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_res_partner__sendcloud_is_in_eu
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_res_users__sendcloud_is_in_eu
+#, fuzzy
 msgid "Is in EU"
-msgstr ""
+msgstr "Está na UE"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__iso_2
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country_custom__iso_2
+#, fuzzy
 msgid "Iso 2"
-msgstr ""
+msgstr "Iso 2"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__iso_3
+#, fuzzy
 msgid "Iso 3"
-msgstr ""
+msgstr "Iso 3"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_invoice__item_ids
+#, fuzzy
 msgid "Item"
-msgstr ""
+msgstr "Elemento"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_invoice_form
+#, fuzzy
 msgid "Items"
-msgstr ""
+msgstr "Artigos"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__items_cost
+#, fuzzy
 msgid "Items Cost"
-msgstr ""
+msgstr "Custo dos artigos"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__label_cost
+#, fuzzy
 msgid "Label Cost"
-msgstr ""
+msgstr "Custo da etiqueta"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__label_print_status
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__label_print_status
+#, fuzzy
 msgid "Label Print Status"
-msgstr ""
+msgstr "Estado de impresión da etiqueta"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__label_printer_url
+#, fuzzy
 msgid "Label Printer Url"
-msgstr ""
+msgstr "URL da impresora de etiquetas"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/sendcloud_parcel.py:0
+#, fuzzy
 msgid "Label not available: no label printer url provided."
 msgstr ""
+"Etiqueta non dispoñible: non se forneceu o URL da impresora de etiquetas."
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_create_return_parcel_wizard.py:0
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_create_return_parcel_wizard_delivery_option__code__drop_off_labelless
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_return__delivery_option__drop_off_labelless
+#, fuzzy
 msgid "Labelless Drop Off"
-msgstr ""
+msgstr "Entrega sen etiqueta"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__language
+#, fuzzy
 msgid "Language"
-msgstr ""
+msgstr "Idioma"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__write_uid
@@ -1211,8 +1413,9 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_order_wizard__write_uid
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_wizard__write_uid
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_warehouse_address_wizard__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__write_date
@@ -1241,94 +1444,113 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_order_wizard__write_date
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_wizard__write_date
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_warehouse_address_wizard__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
 #: code:addons/delivery_sendcloud_oca/static/src/components/onboarding/onboarding.xml:0
+#, fuzzy
 msgid "Let's do it"
-msgstr ""
+msgstr "Imos facelo!"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__line_ids
+#, fuzzy
 msgid "Lines"
-msgstr ""
+msgstr "Liñas"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_document__link
+#, fuzzy
 msgid "Link"
-msgstr ""
+msgstr "Ligazón"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_log
+#, fuzzy
 msgid "Logging"
-msgstr ""
+msgstr "Rexistro"
 
 #. module: delivery_sendcloud_oca
 #: model:onboarding.onboarding.step,done_text:delivery_sendcloud_oca.onboarding_sync_step
+#, fuzzy
 msgid "Looks great!"
-msgstr ""
+msgstr "Vese moi ben!"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "Max Weight"
-msgstr ""
+msgstr "Peso máximo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_status__message
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__message
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_return_form
+#, fuzzy
 msgid "Message"
-msgstr ""
+msgstr "Mensaxe"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__message_has_error
+#, fuzzy
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Erro de envío de mensaxe"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__message_type
+#, fuzzy
 msgid "Message Type"
-msgstr ""
+msgstr "Tipo de mensaxe"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__message_ids
+#, fuzzy
 msgid "Messages"
-msgstr ""
+msgstr "Mensaxes"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__method_code
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country_custom__method_code
+#, fuzzy
 msgid "Method Code"
-msgstr ""
+msgstr "Código do método"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "Min Weight"
-msgstr ""
+msgstr "Peso mínimo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__model
+#, fuzzy
 msgid "Model"
-msgstr ""
+msgstr "Modelo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_create_return_parcel_wizard_refund_option__code__money
+#, fuzzy
 msgid "Money"
-msgstr ""
+msgstr "Diñeiro"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__colli_tracking_number
+#, fuzzy
 msgid ""
 "Multi-collo only. This is a tracking number assigned by the carrier to "
 "identify the entire multi-collo shipment."
 msgstr ""
+"Só para multi-collo. Trátase dun número de seguimento asignado polo "
+"transportista para identificar todo o envío multi-collo."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__my_activity_date_deadline
+#, fuzzy
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Data límite da miña actividade"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_brand__name
@@ -1342,622 +1564,742 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__name
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_document__name
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__national_carrier_contact
+#, fuzzy
 msgid "National Carrier Contact"
-msgstr ""
+msgstr "Contacto do transportista nacional"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__activity_date_deadline
+#, fuzzy
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Data límite da seguinte actividade"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__activity_summary
+#, fuzzy
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Resumo da seguinte actividade"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__activity_type_id
+#, fuzzy
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Tipo da seguinte actividade"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_sync_order_wizard.py:0
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_sync_wizard.py:0
+#, fuzzy
 msgid "No Sendcloud integrations found. Setup an integration first."
 msgstr ""
+"Non se atoparon integracións de Sendcloud. Configure primeiro unha "
+"integración."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__delivery_carrier__sendcloud_service_point_input__none
+#, fuzzy
 msgid "None"
-msgstr ""
+msgstr "Ningún"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__note
+#, fuzzy
 msgid "Note"
-msgstr ""
+msgstr "Nota"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_brand__notify_bcc_email
+#, fuzzy
 msgid "Notify Bcc Email"
-msgstr ""
+msgstr "Correo electrónico de Cco. para notificacións"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_brand__notify_reply_to_email
+#, fuzzy
 msgid "Notify Reply To Email"
-msgstr ""
+msgstr "Correo electrónico de resposta para notificacións"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__message_needaction_counter
+#, fuzzy
 msgid "Number of Actions"
-msgstr ""
+msgstr "Número de accións"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__message_has_error_counter
+#, fuzzy
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de erros"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__message_needaction_counter
+#, fuzzy
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensaxes que requiren unha acción"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__message_has_error_counter
+#, fuzzy
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensaxes con erro de envío"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_onboarding_onboarding
+#, fuzzy
 msgid "Onboarding"
-msgstr ""
+msgstr "Incorporación"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_onboarding_onboarding_step
+#, fuzzy
 msgid "Onboarding Step"
-msgstr ""
+msgstr "Paso de incorporación"
 
 #. module: delivery_sendcloud_oca
 #: model:onboarding.onboarding.step,step_image_alt:delivery_sendcloud_oca.onboarding_integration_step
 #: model:onboarding.onboarding.step,step_image_alt:delivery_sendcloud_oca.onboarding_sync_step
 #: model:onboarding.onboarding.step,step_image_alt:delivery_sendcloud_oca.onboarding_warehouse_address_step
+#, fuzzy
 msgid "Onboarding Step Image"
-msgstr ""
+msgstr "Imaxe do paso de incorporación"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_delivery_carrier_form
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_order_form
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_picking_withcarrier_out_form
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_brand_form
+#, fuzzy
 msgid "Only for Testing"
-msgstr ""
+msgstr "Só para probas"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_onboarding_sync_configuration_form
+#, fuzzy
 msgid "Options"
-msgstr ""
+msgstr "Opcións"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/stock_picking.py:0
+#, fuzzy
 msgid ""
 "Order %(external_order_id)s (shipment %(external_shipment_id)s) returned an "
 "error:\n"
 msgstr ""
+"O pedido %(external_order_id)s (envío %(external_shipment_id)s) devolveu un "
+"erro:\n"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__order_number
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_return_form
+#, fuzzy
 msgid "Order Number"
-msgstr ""
+msgstr "Número de pedido"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_order
+#, fuzzy
 msgid "Orders"
-msgstr ""
+msgstr "Pedidos"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_item__origin_country
+#, fuzzy
 msgid "Origin Country"
-msgstr ""
+msgstr "País de orixe"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/stock_picking.py:0
+#, fuzzy
 msgid ""
 "Origin Country is mandatory when shipping outside of EU and to some states."
 msgstr ""
+"O país de orixe é obrigatorio cando se envía fóra da UE e a algúns estados."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__outgoing_parcel_id
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_return_form
+#, fuzzy
 msgid "Outgoing Parcel"
-msgstr ""
+msgstr "Paquete saínte"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__outgoing_parcel_brand_name
+#, fuzzy
 msgid "Outgoing Parcel Brand Name"
-msgstr ""
+msgstr "Nome da marca do paquete de saída"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__outgoing_parcel_code
+#, fuzzy
 msgid "Outgoing Parcel Code"
-msgstr ""
+msgstr "Código do paquete de saída"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__outgoing_parcel_deleted
+#, fuzzy
 msgid "Outgoing Parcel Deleted"
-msgstr ""
+msgstr "Paquete de saída eliminado"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__outgoing_parcel_from_email
+#, fuzzy
 msgid "Outgoing Parcel From Email"
-msgstr ""
+msgstr "Correo electrónico de orixe do paquete de saída"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__outgoing_parcel_global_status_slug
+#, fuzzy
 msgid "Outgoing Parcel Global Status Slug"
-msgstr ""
+msgstr "Slug do estado global do paquete de saída"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__outgoing_parcel_order_number
+#, fuzzy
 msgid "Outgoing Parcel Order Number"
-msgstr ""
+msgstr "Número de pedido do paquete de saída"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__outgoing_parcel_parcel_status
+#, fuzzy
 msgid "Outgoing Parcel Parcel Status"
-msgstr ""
+msgstr "Estado do paquete de saída"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__outgoing_parcel_tracking_number
+#, fuzzy
 msgid "Outgoing Parcel Tracking Number"
-msgstr ""
+msgstr "Número de seguimento do paquete de saída"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__outgoing_parcel_tracking_url
+#, fuzzy
 msgid "Outgoing Parcel Tracking Url"
-msgstr ""
+msgstr "URL de seguimento do paquete de saída"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__package_id
+#, fuzzy
 msgid "Package"
-msgstr ""
+msgstr "Paquete"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__parcel_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_document__parcel_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_item__parcel_id
+#, fuzzy
 msgid "Parcel"
-msgstr ""
+msgstr "Paquete"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "Parcel Details"
-msgstr ""
+msgstr "Detalles do paquete"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__parcel_item_ids
+#, fuzzy
 msgid "Parcel Item"
-msgstr ""
+msgstr "Elemento do paquete"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "Parcel Items"
-msgstr ""
+msgstr "Elementos do paquete"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "Parcel Label"
-msgstr ""
+msgstr "Etiqueta do paquete"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_parcel_status
+#, fuzzy
 msgid "Parcel Status"
-msgstr ""
+msgstr "Estado do paquete"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_wizard__parcel_statuses
+#, fuzzy
 msgid "Parcel Statuses"
-msgstr ""
+msgstr "Estados do paquete"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_wizard__parcels
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__sendcloud_parcel_count
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_parcels
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_return_parcels
+#, fuzzy
 msgid "Parcels"
-msgstr ""
+msgstr "Paquetes"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__stock_picking__label_print_status__partial
+#, fuzzy
 msgid "Partially Printed"
-msgstr ""
+msgstr "Impreso parcialmente"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "Partner Details"
-msgstr ""
+msgstr "Detalles do socio"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__partner_name
+#, fuzzy
 msgid "Partner Name"
-msgstr ""
+msgstr "Nome do contacto"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/delivery_carrier.py:0
+#, fuzzy
 msgid "Partner does not have any country."
-msgstr ""
+msgstr "O socio non ten ningún país."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__picking_id
+#, fuzzy
 msgid "Picking"
-msgstr ""
+msgstr "Albará"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__poller_url
+#, fuzzy
 msgid "Poller Url"
-msgstr ""
+msgstr "URL de consulta periódica"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__postal_box
+#, fuzzy
 msgid "Postal Box"
-msgstr ""
+msgstr "Apartado de correos"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__postal_code
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_return_location__postal_code
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__postal_code
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__postal_code
+#, fuzzy
 msgid "Postal Code"
-msgstr ""
+msgstr "Código postal"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_line__price
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__price
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country_custom__price
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "Price"
-msgstr ""
+msgstr "Prezo"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_shipping_method_country_form
+#, fuzzy
 msgid "Price (Euro)"
-msgstr ""
+msgstr "Prezo (euro)"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_custom_price_details_wizard__price_check
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__price_check
+#, fuzzy
 msgid "Price Check"
-msgstr ""
+msgstr "Comprobación de prezo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_invoice__price_excl
+#, fuzzy
 msgid "Price Excl"
-msgstr ""
+msgstr "Prezo sen impostos"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_invoice__price_incl
+#, fuzzy
 msgid "Price Incl"
-msgstr ""
+msgstr "Prezo con impostos"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_delivery_carrier__sendcloud_country_ids
+#, fuzzy
 msgid "Price per Country"
-msgstr ""
+msgstr "Prezo por país"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.vpicktree
+#, fuzzy
 msgid "Print Labels"
-msgstr ""
+msgstr "Imprimir etiquetas"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_brand__print_thumb
+#, fuzzy
 msgid "Print Thumb"
-msgstr ""
+msgstr "Imprimir miniatura"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_parcel__label_print_status__printed
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__stock_picking__label_print_status__printed
+#, fuzzy
 msgid "Printed"
-msgstr ""
+msgstr "Impreso"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_item__product_id
+#, fuzzy
 msgid "Product"
-msgstr ""
+msgstr "Produto"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_item__properties
+#, fuzzy
 msgid "Properties"
-msgstr ""
+msgstr "Propiedades"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_delivery_carrier__delivery_type
+#, fuzzy
 msgid "Provider"
-msgstr ""
+msgstr "Provedor"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration__public_key
+#, fuzzy
 msgid "Public Key"
-msgstr ""
+msgstr "Clave pública"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_line__quantity
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_item__quantity
+#, fuzzy
 msgid "Quantity"
-msgstr ""
+msgstr "Cantidade"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_create_return_parcel_wizard_form
+#, fuzzy
 msgid "Query Parameters"
-msgstr ""
+msgstr "Parámetros de consulta"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_quotations_sendcloud
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_quotations
+#, fuzzy
 msgid "Quotations"
-msgstr ""
+msgstr "Orzamentos"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_action_form
+#, fuzzy
 msgid "Re-parse message"
-msgstr ""
+msgstr "Analizar de novo a mensaxe"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__reason_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__reason
+#, fuzzy
 msgid "Reason"
-msgstr ""
+msgstr "Motivo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__reason_message
+#, fuzzy
 msgid "Reason Message"
-msgstr ""
+msgstr "Mensaxe do motivo"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_create_return_parcel_wizard.py:0
+#, fuzzy
 msgid "Reason is required"
-msgstr ""
+msgstr "O motivo é obrigatorio"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__reason_ids
+#, fuzzy
 msgid "Reasons"
-msgstr ""
+msgstr "Razóns"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__reasons
+#, fuzzy
 msgid "Reasons Cached"
-msgstr ""
+msgstr "Motivos en caché"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_action__message_type__received
+#, fuzzy
 msgid "Received"
-msgstr ""
+msgstr "Recibido"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__message
+#, fuzzy
 msgid "Received Message"
-msgstr ""
+msgstr "Mensaxe recibida"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__record_id
+#, fuzzy
 msgid "Record"
-msgstr ""
+msgstr "Rexistro"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_invoice__ref
+#, fuzzy
 msgid "Ref"
-msgstr ""
+msgstr "Ref."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__reference
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "Reference"
-msgstr ""
+msgstr "Referencia"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__refund_message
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__refund_message
+#, fuzzy
 msgid "Refund Message"
-msgstr ""
+msgstr "Mensaxe de reembolso"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__refund_option_id
+#, fuzzy
 msgid "Refund Option"
-msgstr ""
+msgstr "Opción de reembolso"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__refund_option_ids
+#, fuzzy
 msgid "Refund Options"
-msgstr ""
+msgstr "Opcións de reembolso"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__refund_options
+#, fuzzy
 msgid "Refund Options Cached"
-msgstr ""
+msgstr "Opcións de reembolso en caché"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_refund_option__code
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__refund_type
+#, fuzzy
 msgid "Refund Type"
-msgstr ""
+msgstr "Tipo de factura rectificativa"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_create_return_parcel_wizard.py:0
+#, fuzzy
 msgid "Refund message is required"
-msgstr ""
+msgstr "A mensaxe de reembolso é obrigatoria"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_create_return_parcel_wizard.py:0
+#, fuzzy
 msgid "Refund option is required"
-msgstr ""
+msgstr "A opción de reembolso é obrigatoria"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__refunded_at
+#, fuzzy
 msgid "Refunded At"
-msgstr ""
+msgstr "Reembolsado o"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/abstract_sendcloud_request.py:0
+#, fuzzy
 msgid "Request: %s"
-msgstr ""
+msgstr "Solicitude: %s"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__refund_option_require_message
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_refund_option__require_message
+#, fuzzy
 msgid "Require Message"
-msgstr ""
+msgstr "Require mensaxe"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__delivery_carrier__sendcloud_service_point_input__required
+#, fuzzy
 msgid "Required"
-msgstr ""
+msgstr "Obrigatorio"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__resid
+#, fuzzy
 msgid "Resid"
-msgstr ""
+msgstr "Resid"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__response_time
+#, fuzzy
 msgid "Response Time (sec)"
-msgstr ""
+msgstr "Tempo de resposta (seg)"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__activity_user_id
+#, fuzzy
 msgid "Responsible User"
-msgstr ""
+msgstr "Usuario responsable"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_custom_price_details_wizard_form
+#, fuzzy
 msgid "Restore"
-msgstr ""
+msgstr "Restaurar"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_create_return_parcel_wizard.py:0
+#, fuzzy
 msgid "Return Details"
-msgstr ""
+msgstr "Detalles da devolución"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__return_fee
+#, fuzzy
 msgid "Return Fee"
-msgstr ""
+msgstr "Taxa de devolución"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__return_location_id
+#, fuzzy
 msgid "Return Location"
-msgstr ""
+msgstr "Localización de devolución"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__return_location_ids
+#, fuzzy
 msgid "Return Locations"
-msgstr ""
+msgstr "Localizacións de devolución"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__return_locations
+#, fuzzy
 msgid "Return Locations Cached"
-msgstr ""
+msgstr "Localizacións de devolución na caché"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_line__return_message
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_item__return_message
+#, fuzzy
 msgid "Return Message"
-msgstr ""
+msgstr "Mensaxe de devolución"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__return_policy_url
+#, fuzzy
 msgid "Return Policy Url"
-msgstr ""
+msgstr "URL da política de devolución"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "Return Portal"
-msgstr ""
+msgstr "Portal de devolucións"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_brand__return_portal_url
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__return_portal_url
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__return_portal_url
+#, fuzzy
 msgid "Return Portal Url"
-msgstr ""
+msgstr "URL do portal de devolucións"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_line__return_reason
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_item__return_reason
+#, fuzzy
 msgid "Return Reason"
-msgstr ""
+msgstr "Motivo da devolución"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__return_response_cache
+#, fuzzy
 msgid "Return Response Cache"
-msgstr ""
+msgstr "Caché de respostas de devolución"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_wizard__returns
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_returns
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_returns
+#, fuzzy
 msgid "Returns"
-msgstr ""
+msgstr "Devolucións"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__type
+#, fuzzy
 msgid ""
 "Returns either ‘parcel’ or ‘letter’ by which you can determine the type of "
 "your shipment."
 msgstr ""
+"Devolve ‘parcel’ ou ‘letter’, co que pode determinar o tipo do seu envío."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sale
+#, fuzzy
 msgid "Sales"
-msgstr ""
+msgstr "Vendas"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sale_order
+#, fuzzy
 msgid "Sales Order"
-msgstr ""
+msgstr "Pedido de venda"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_orders_sendcloud
+#, fuzzy
 msgid "Sales Orders"
-msgstr ""
+msgstr "Pedidos de venda"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_brand__screen_thumb
+#, fuzzy
 msgid "Screen Thumb"
-msgstr ""
+msgstr "Miniatura da pantalla"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_brand__secondary_color
+#, fuzzy
 msgid "Secondary Color"
-msgstr ""
+msgstr "Cor secundaria"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration__secret_key
+#, fuzzy
 msgid "Secret Key"
-msgstr ""
+msgstr "Clave secreta"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
 #: code:addons/delivery_sendcloud_oca/static/src/xml/backend_service_point.xml:0
+#, fuzzy
 msgid "Select"
-msgstr ""
+msgstr "Seleccionar"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_change_warehouse_address_wizard__sencloud_sender_address_id
+#, fuzzy
 msgid "Sencloud Sender Address"
-msgstr ""
+msgstr "Enderezo do remitente de Sencloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__delivery_carrier__delivery_type__sendcloud
@@ -1967,67 +2309,79 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sale_order_view_search_inherit_quotation
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sale_order_view_search_inherit_sale
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_order_form
+#, fuzzy
 msgid "Sendcloud"
-msgstr ""
+msgstr "Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_action
+#, fuzzy
 msgid "Sendcloud Action"
-msgstr ""
+msgstr "Acción de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_action
+#, fuzzy
 msgid "Sendcloud Actions"
-msgstr ""
+msgstr "Accións de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__sendcloud_announce
+#, fuzzy
 msgid "Sendcloud Announce"
-msgstr ""
+msgstr "Anuncio de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__sendcloud_apply_shipping_rules
+#, fuzzy
 msgid "Sendcloud Apply Shipping Rules"
-msgstr ""
+msgstr "Aplicar regras de envío de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_res_company__sendcloud_auto_create_invoice
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_res_config_settings__sendcloud_auto_create_invoice
+#, fuzzy
 msgid "Sendcloud Auto Create Invoice"
-msgstr ""
+msgstr "Creación automática de facturas de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_brand
+#, fuzzy
 msgid "Sendcloud Brand"
-msgstr ""
+msgstr "Marca de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_brands
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_res_company__sendcloud_brand_ids
+#, fuzzy
 msgid "Sendcloud Brands"
-msgstr ""
+msgstr "Marcas de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_cancel_shipment_confirm_wizard
+#, fuzzy
 msgid "Sendcloud Cancel Shipment Confirm Wizard"
-msgstr ""
+msgstr "Asistente de confirmación de cancelación de envío de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_carrier
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_delivery_carrier__sendcloud_carrier
+#, fuzzy
 msgid "Sendcloud Carrier"
-msgstr ""
+msgstr "Transportista de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/stock_picking.py:0
+#, fuzzy
 msgid "Sendcloud Carrier not enabled for this integration."
-msgstr ""
+msgstr "O transportista de Sendcloud non está activado para esta integración."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_carriers
+#, fuzzy
 msgid "Sendcloud Carriers"
-msgstr ""
+msgstr "Transportistas de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_delivery_carrier__sendcloud_code
@@ -2042,202 +2396,245 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__sendcloud_code
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__sendcloud_code
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__sendcloud_code
+#, fuzzy
 msgid "Sendcloud Code"
-msgstr ""
+msgstr "Código de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "Sendcloud Configuration"
-msgstr ""
+msgstr "Configuración de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_create_return_parcel_wizard
+#, fuzzy
 msgid "Sendcloud Create Return Parcel Wizard"
-msgstr ""
+msgstr "Asistente de creación de paquete de devolución de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_create_return_parcel_wizard_delivery_option
+#, fuzzy
 msgid "Sendcloud Create Return Parcel Wizard Delivery Option"
 msgstr ""
+"Opción de entrega do asistente de creación de paquete de devolución de "
+"Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_create_return_parcel_wizard_line
+#, fuzzy
 msgid "Sendcloud Create Return Parcel Wizard Line"
-msgstr ""
+msgstr "Liña do asistente de creación de paquete de devolución de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_create_return_parcel_wizard_reason
+#, fuzzy
 msgid "Sendcloud Create Return Parcel Wizard Reason"
-msgstr ""
+msgstr "Motivo do asistente de creación de paquete de devolución de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_create_return_parcel_wizard_refund_option
+#, fuzzy
 msgid "Sendcloud Create Return Parcel Wizard Refund Option"
 msgstr ""
+"Opción de reembolso do asistente de creación de paquete de devolución de "
+"Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_create_return_parcel_wizard_return_location
+#, fuzzy
 msgid "Sendcloud Create Return Parcel Wizard Return Location"
 msgstr ""
+"Localización de devolución do asistente de creación de paquete de devolución "
+"de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_custom_price_details_wizard
+#, fuzzy
 msgid "Sendcloud Custom Price Details Wizard"
-msgstr ""
+msgstr "Asistente de detalles de prezo personalizados de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sale_order__sendcloud_customs_shipment_type
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__sendcloud_customs_shipment_type
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__sendcloud_customs_shipment_type
+#, fuzzy
 msgid "Sendcloud Customs Shipment Type"
-msgstr ""
+msgstr "Tipo de envío de aduanas de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_res_company__sendcloud_default_integration_id
+#, fuzzy
 msgid "Sendcloud Default Integration"
-msgstr ""
+msgstr "Integración predeterminada de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__sendcloud_insured_value
+#, fuzzy
 msgid "Sendcloud Insured Value"
-msgstr ""
+msgstr "Valor asegurado de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_delivery_carrier__sendcloud_integration_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__sendcloud_integration_id
+#, fuzzy
 msgid "Sendcloud Integration"
-msgstr ""
+msgstr "Integración de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_integration_wizard
+#, fuzzy
 msgid "Sendcloud Integration Wizard"
-msgstr ""
+msgstr "Asistente de integración de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_integration
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_integration
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_res_company__sendcloud_integration_ids
+#, fuzzy
 msgid "Sendcloud Integrations"
-msgstr ""
+msgstr "Integracións de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_invoice
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_invoice_item__sendcloud_invoice_id
+#, fuzzy
 msgid "Sendcloud Invoice"
-msgstr ""
+msgstr "Factura de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_invoice_item
+#, fuzzy
 msgid "Sendcloud Invoice Items"
-msgstr ""
+msgstr "Liñas de factura de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_invoices
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_res_company__sendcloud_invoice_ids
+#, fuzzy
 msgid "Sendcloud Invoices"
-msgstr ""
+msgstr "Facturas de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_delivery_carrier__sendcloud_is_return
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__sendcloud_is_return
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__sendcloud_is_return
+#, fuzzy
 msgid "Sendcloud Is Return"
-msgstr ""
+msgstr "Sendcloud: é unha devolución"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "Sendcloud Labels"
-msgstr ""
+msgstr "Etiquetas de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__sendcloud_last_cached
+#, fuzzy
 msgid "Sendcloud Last Cached"
-msgstr ""
+msgstr "Última caché de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_delivery_carrier__sendcloud_max_weight
+#, fuzzy
 msgid "Sendcloud Max Weight"
-msgstr ""
+msgstr "Peso máximo de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_delivery_carrier__sendcloud_min_weight
+#, fuzzy
 msgid "Sendcloud Min Weight"
-msgstr ""
+msgstr "Peso mínimo de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_mixin
+#, fuzzy
 msgid "Sendcloud Mixin Abstract"
-msgstr ""
+msgstr "Mixin abstracto de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:onboarding.onboarding,name:delivery_sendcloud_oca.onboarding_onboarding_sendcloud
+#, fuzzy
 msgid "Sendcloud Onboarding"
-msgstr ""
+msgstr "Incorporación de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sale_order__sendcloud_order_code
+#, fuzzy
 msgid "Sendcloud Order Code"
-msgstr ""
+msgstr "Código de pedido de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sale_order__sendcloud_order_weight
+#, fuzzy
 msgid "Sendcloud Order Weight"
-msgstr ""
+msgstr "Peso do pedido de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_parcel
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__sendcloud_parcel_ids
+#, fuzzy
 msgid "Sendcloud Parcel"
-msgstr ""
+msgstr "Paquete de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_parcel_document
+#, fuzzy
 msgid "Sendcloud Parcel Document"
-msgstr ""
+msgstr "Documento do paquete de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_parcel_item
+#, fuzzy
 msgid "Sendcloud Parcel Items"
-msgstr ""
+msgstr "Elementos do paquete de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_parcel_statuses
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_parcel_status
+#, fuzzy
 msgid "Sendcloud Parcel Statuses"
-msgstr ""
+msgstr "Estados dos paquetes de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/stock_picking.py:0
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_parcels
+#, fuzzy
 msgid "Sendcloud Parcels"
-msgstr ""
+msgstr "Paquetes de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_delivery_carrier__sendcloud_price
+#, fuzzy
 msgid "Sendcloud Price"
-msgstr ""
+msgstr "Prezo de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_request
+#, fuzzy
 msgid "Sendcloud Request Abstract"
-msgstr ""
+msgstr "Solicitude abstracta de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_return
+#, fuzzy
 msgid "Sendcloud Return"
-msgstr ""
+msgstr "Devolución de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_return_parcels
+#, fuzzy
 msgid "Sendcloud Return Parcels"
-msgstr ""
+msgstr "Paquetes de devolución de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_returns
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_res_company__sendcloud_return_ids
+#, fuzzy
 msgid "Sendcloud Returns"
-msgstr ""
+msgstr "Devolucións de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_sender_address
@@ -2246,780 +2643,940 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_res_partner__sencloud_sender_address_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_res_users__sencloud_sender_address_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_warehouse__sencloud_sender_address_id
+#, fuzzy
 msgid "Sendcloud Sender Address"
-msgstr ""
+msgstr "Enderezo do remitente de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_sender_address
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_res_company__sendcloud_sender_address_ids
+#, fuzzy
 msgid "Sendcloud Sender Addresses"
-msgstr ""
+msgstr "Enderezos dos remitentes de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sale_order__sendcloud_service_point_address
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__sendcloud_service_point_address
+#, fuzzy
 msgid "Sendcloud Service Point Address"
-msgstr ""
+msgstr "Enderezo do punto de servizo de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_delivery_carrier__sendcloud_service_point_input
+#, fuzzy
 msgid "Sendcloud Service Point Input"
-msgstr ""
+msgstr "Entrada do punto de servizo de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_delivery_carrier__sendcloud_service_point_required
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sale_order__sendcloud_service_point_required
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__sendcloud_service_point_required
+#, fuzzy
 msgid "Sendcloud Service Point Required"
-msgstr ""
+msgstr "Punto de servizo obrigatorio de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/stock_picking.py:0
+#, fuzzy
 msgid "Sendcloud Service Point is Required!"
-msgstr ""
+msgstr "O punto de servizo de Sendcloud é obrigatorio!"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/stock_picking.py:0
+#, fuzzy
 msgid "Sendcloud Service Point is required."
-msgstr ""
+msgstr "O punto de servizo de Sendcloud é obrigatorio."
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/stock_picking.py:0
+#, fuzzy
 msgid "Sendcloud Service Point not enabled for this integration."
 msgstr ""
+"O punto de servizo de Sendcloud non está activado para esta integración."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__sendcloud_shipment_code
+#, fuzzy
 msgid "Sendcloud Shipment Code"
-msgstr ""
+msgstr "Código de envío de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__sendcloud_shipment_uuid
+#, fuzzy
 msgid "Sendcloud Shipment Uuid"
-msgstr ""
+msgstr "UUID de envío de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_shipments
+#, fuzzy
 msgid "Sendcloud Shipments"
-msgstr ""
+msgstr "Envíos de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "Sendcloud Shipping"
-msgstr ""
+msgstr "Envío por Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__sendcloud_shipping_method_checkout_name
+#, fuzzy
 msgid "Sendcloud Shipping Method Checkout Name"
-msgstr ""
+msgstr "Nome do método de envío de Sendcloud na finalización da compra"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_shipping_method_country
+#, fuzzy
 msgid "Sendcloud Shipping Method Country"
-msgstr ""
+msgstr "País do método de envío de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_shipping_method_country_custom
+#, fuzzy
 msgid "Sendcloud Shipping Method Country Custom"
-msgstr ""
+msgstr "País personalizado do método de envío de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_shipping_methods
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.res_config_settings_view_form_sale
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.res_config_settings_view_form_stock
+#, fuzzy
 msgid "Sendcloud Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_shipping_methods_returns
+#, fuzzy
 msgid "Sendcloud Shipping Methods for Returns"
-msgstr ""
+msgstr "Métodos de envío de Sendcloud para devolucións"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sale_order__sendcloud_sp_details
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_stock_picking__sendcloud_sp_details
+#, fuzzy
 msgid "Sendcloud Sp Details"
-msgstr ""
+msgstr "Detalles do punto de servizo de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__sendcloud_status
+#, fuzzy
 msgid "Sendcloud Status"
-msgstr ""
+msgstr "Estado de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_sync_order_wizard
+#, fuzzy
 msgid "Sendcloud Sync Order Wizard"
-msgstr ""
+msgstr "Asistente de sincronización de pedidos de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_sync_wizard
+#, fuzzy
 msgid "Sendcloud Sync Wizard"
-msgstr ""
+msgstr "Asistente de sincronización de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_warehouse_address_wizard
+#, fuzzy
 msgid "Sendcloud Warehouse Address Wizard"
-msgstr ""
+msgstr "Asistente de enderezos de almacén de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/delivery_carrier.py:0
+#, fuzzy
 msgid ""
 "Sendcloud cannot generate returns.Please handle this return with the carrier"
 " directly."
 msgstr ""
+"Sendcloud non pode xerar devolucións.Xestione esta devolución directamente "
+"co transportista."
 
 #. module: delivery_sendcloud_oca
 #: model:product.template,name:delivery_sendcloud_oca.sendcloud_product_delivery_product_template
+#, fuzzy
 msgid "Sendcloud delivery charges"
-msgstr ""
+msgstr "Gastos de envío de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/stock_picking.py:0
+#, fuzzy
 msgid ""
 "Sendcloud shipping method not compatible with selected packaging.\n"
 "Please select a shipping method such that the collis' weights are between Min Weight and Max Weight."
 msgstr ""
+"O método de envío de Sendcloud non é compatible coa embalaxe seleccionada.\n"
+"Seleccione un método de envío de xeito que os pesos dos collis estean entre "
+"o peso mínimo e o peso máximo."
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/abstract_sendcloud_request.py:0
+#, fuzzy
 msgid "Sendcloud timeout: the server didn't reply within 30s"
-msgstr ""
+msgstr "Tempo de espera esgotado en Sendcloud: o servidor non respondeu en 30 s"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/delivery_carrier.py:0
+#, fuzzy
 msgid "Sendcloud: %(error_message)s"
-msgstr ""
+msgstr "Sendcloud: %(error_message)s"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_create_return_parcel_wizard.py:0
+#, fuzzy
 msgid "Sendcloud: %(message)s (error code: '%(code)s')"
-msgstr ""
+msgstr "Sendcloud: %(message)s (código de erro: '%(code)s')"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/abstract_sendcloud_request.py:0
+#, fuzzy
 msgid "Sendcloud: %(reason)s (error code %(status_code)s)"
-msgstr ""
+msgstr "Sendcloud: %(reason)s (código de erro %(status_code)s)"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/abstract_sendcloud_request.py:0
 #: code:addons/delivery_sendcloud_oca/models/sendcloud_parcel.py:0
 #: code:addons/delivery_sendcloud_oca/models/stock_picking.py:0
+#, fuzzy
 msgid "Sendcloud: %s"
-msgstr ""
+msgstr "Sendcloud: %s"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.server,name:delivery_sendcloud_oca.ir_cron_delivery_sendcloud_delete_old_actions_from_log_ir_actions_server
+#, fuzzy
 msgid "Sendcloud: delete old records from actions log"
-msgstr ""
+msgstr "Sendcloud: eliminar os rexistros antigos do rexistro de accións"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_create_return_parcel_wizard.py:0
+#, fuzzy
 msgid ""
 "Sendcloud: error %(error_code)s\n"
 "%(error_msg)s"
 msgstr ""
+"Sendcloud: erro %(error_code)s\n"
+"%(error_msg)s"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/sendcloud_integration.py:0
+#, fuzzy
 msgid "Sendcloud: select at least one service point carrier"
-msgstr ""
+msgstr "Sendcloud: seleccione polo menos un transportista de punto de servizo"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/abstract_sendcloud_request.py:0
+#, fuzzy
 msgid "Sendcloud: server not reachable, try again later"
-msgstr ""
+msgstr "Sendcloud: non se pode acceder ao servidor, inténteo de novo máis tarde"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.server,name:delivery_sendcloud_oca.ir_cron_delivery_sendcloud_invoices_ir_actions_server
+#, fuzzy
 msgid "Sendcloud: sync Invoices"
-msgstr ""
+msgstr "Sendcloud: sincronizar facturas"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.server,name:delivery_sendcloud_oca.ir_cron_delivery_sendcloud_parcel_statuses_ir_actions_server
+#, fuzzy
 msgid "Sendcloud: sync Parcel Statuses"
-msgstr ""
+msgstr "Sendcloud: sincronizar os estados dos paquetes"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.server,name:delivery_sendcloud_oca.ir_cron_delivery_sendcloud_sender_address_ir_actions_server
+#, fuzzy
 msgid "Sendcloud: sync Sender Addresses"
-msgstr ""
+msgstr "Sendcloud: sincronizar os enderezos do remitente"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.server,name:delivery_sendcloud_oca.ir_cron_delivery_sendcloud_shipping_method_ir_actions_server
+#, fuzzy
 msgid "Sendcloud: sync Shipping Methods"
-msgstr ""
+msgstr "Sendcloud: sincronizar os métodos de envío"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_sender_address
+#, fuzzy
 msgid "Sender Address"
-msgstr ""
+msgstr "Enderezo do remitente"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_wizard__sender_addresses
+#, fuzzy
 msgid "Sender Addresses"
-msgstr ""
+msgstr "Enderezos do remitente"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_return_location__senderaddress_labels
+#, fuzzy
 msgid "Senderaddress Labels"
-msgstr ""
+msgstr "Etiquetas do enderezo do remitente"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_action__message_type__sent
+#, fuzzy
 msgid "Sent"
-msgstr ""
+msgstr "Enviado"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__sent_payload
+#, fuzzy
 msgid "Sent Payload"
-msgstr ""
+msgstr "Carga útil enviada"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration__sequence
+#, fuzzy
 msgid "Sequence"
-msgstr ""
+msgstr "Secuencia"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__service_point
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_delivery_carrier_form
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_order_form
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "Service Point"
-msgstr ""
+msgstr "Punto de servizo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration__service_point_carriers
+#, fuzzy
 msgid "Service Point Carriers"
-msgstr ""
+msgstr "Transportistas de puntos de servizo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration__service_point_enabled
+#, fuzzy
 msgid "Service Point Enabled"
-msgstr ""
+msgstr "Puntos de servizo activados"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
 #: code:addons/delivery_sendcloud_oca/static/src/js/backend.esm.js:0
+#, fuzzy
 msgid "Service Point Selector"
-msgstr ""
+msgstr "Selector de puntos de servizo"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_integration_form
+#, fuzzy
 msgid "Service Points"
-msgstr ""
+msgstr "Puntos de servizo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__service_points_token
+#, fuzzy
 msgid "Service Points Token"
-msgstr ""
+msgstr "Token de puntos de servizo"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "Set Custom Price"
-msgstr ""
+msgstr "Establecer un prezo personalizado"
 
 #. module: delivery_sendcloud_oca
 #: model:onboarding.onboarding.step,description:delivery_sendcloud_oca.onboarding_warehouse_address_step
+#, fuzzy
 msgid "Set Sendcloud Warehouse Addresses."
-msgstr ""
+msgstr "Estableza os enderezos de almacén de Sendcloud."
 
 #. module: delivery_sendcloud_oca
 #: model:onboarding.onboarding.step,button_text:delivery_sendcloud_oca.onboarding_integration_step
+#, fuzzy
 msgid "Setup"
-msgstr ""
+msgstr "Configurar"
 
 #. module: delivery_sendcloud_oca
 #: model:onboarding.onboarding.step,title:delivery_sendcloud_oca.onboarding_integration_step
+#, fuzzy
 msgid "Setup Integration"
-msgstr ""
+msgstr "Configurar a integración"
 
 #. module: delivery_sendcloud_oca
 #: model:onboarding.onboarding.step,description:delivery_sendcloud_oca.onboarding_integration_step
+#, fuzzy
 msgid "Setup Sendcloud Integration."
-msgstr ""
+msgstr "Configure a integración de Sendcloud."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_onboarding_integration_wizard
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_configuration_sendcloud_integration
+#, fuzzy
 msgid "Setup the Sendcloud Integration"
-msgstr ""
+msgstr "Configurar a integración de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_onboarding_warehouse_wizard
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_configuration_sendcloud_warehouse
+#, fuzzy
 msgid "Setup the sender addresses of the warehouses"
-msgstr ""
+msgstr "Configurar os enderezos do remitente dos almacéns"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__shipment_id
+#, fuzzy
 msgid "Shipment"
-msgstr ""
+msgstr "Envío"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "Shipment Details"
-msgstr ""
+msgstr "Detalles do envío"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "Shipment Type"
-msgstr ""
+msgstr "Tipo de envío"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "Shipment UUID"
-msgstr ""
+msgstr "UUID do envío"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__shipment_uuid
+#, fuzzy
 msgid "Shipment Uuid"
-msgstr ""
+msgstr "UUID do envío"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_shipments
+#, fuzzy
 msgid "Shipments"
-msgstr ""
+msgstr "Envíos"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "Shipping"
-msgstr ""
+msgstr "Envío"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__shipping_method
+#, fuzzy
 msgid "Shipping Method"
-msgstr ""
+msgstr "Método de envío"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "Shipping Method Checkout Name"
-msgstr ""
+msgstr "Nome do método de envío na finalización da compra"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_delivery_carrier
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_wizard__shipping_methods
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_shipping_methods
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_shipping_methods_returns
+#, fuzzy
 msgid "Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_custom_price_details_wizard__shipping_method_country_id
+#, fuzzy
 msgid "Shipping to Country"
-msgstr ""
+msgstr "País de destino do envío"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__shop_distances
+#, fuzzy
 msgid "Shop Distances"
-msgstr ""
+msgstr "Distancias da tenda"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration__shop_name
+#, fuzzy
 msgid "Shop Name"
-msgstr ""
+msgstr "Nome da tenda"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration__shop_url
+#, fuzzy
 msgid "Shop Url"
-msgstr ""
+msgstr "URL da tenda"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_stock_picking__sendcloud_announce
+#, fuzzy
 msgid "Should the parcel request a label."
-msgstr ""
+msgstr "Indica se o paquete debe solicitar unha etiqueta."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_document__size
+#, fuzzy
 msgid "Size"
-msgstr ""
+msgstr "Tamaño"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_item__sku
+#, fuzzy
 msgid "Sku"
-msgstr ""
+msgstr "SKU"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_custom_price_details_wizard__product_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__product_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country_custom__product_id
+#, fuzzy
 msgid "Specific Delivery Product"
-msgstr ""
+msgstr "Produto de envío específico"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_shipping_method_country__price_check__standard
+#, fuzzy
 msgid "Standard"
-msgstr ""
+msgstr "Estándar"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_custom_price_details_wizard__price
+#, fuzzy
 msgid "Standard Price"
-msgstr ""
+msgstr "Prezo estándar"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_onboarding_integration_configuration_form
+#, fuzzy
 msgid "Start Setup"
-msgstr ""
+msgstr "Iniciar configuración"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__status
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_return_form
+#, fuzzy
 msgid "Status"
-msgstr ""
+msgstr "Estado"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_return_form
+#, fuzzy
 msgid "Status Code"
-msgstr ""
+msgstr "Código de estado"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__status_display
+#, fuzzy
 msgid "Status Display"
-msgstr ""
+msgstr "Visualización do estado"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__activity_state
+#, fuzzy
 msgid ""
 "Status based on activities\n"
 "Overdue: Due date is already passed\n"
 "Today: Activity date is today\n"
 "Planned: Future activities."
 msgstr ""
+"Estado baseado en actividades\n"
+"Vencida: a data límite xa pasou\n"
+"Hoxe: a data límite é hoxe\n"
+"Planificada: actividades futuras."
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_custom_price_details_wizard_form
+#, fuzzy
 msgid "Store"
-msgstr ""
+msgstr "Tenda"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__street
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__street
+#, fuzzy
 msgid "Street"
-msgstr ""
+msgstr "Rúa"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard__support_url
+#, fuzzy
 msgid "Support Url"
-msgstr ""
+msgstr "URL de soporte"
 
 #. module: delivery_sendcloud_oca
 #: model:onboarding.onboarding.step,button_text:delivery_sendcloud_oca.onboarding_sync_step
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_parcel_form
+#, fuzzy
 msgid "Sync"
-msgstr ""
+msgstr "Sincronizar"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sync_order_wizard__sync_from_date
+#, fuzzy
 msgid "Sync From Date"
-msgstr ""
+msgstr "Sincronizar desde a data"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_delivery_carrier_form
+#, fuzzy
 msgid "Sync From Sendcloud"
-msgstr ""
+msgstr "Sincronizar desde Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:onboarding.onboarding.step,title:delivery_sendcloud_oca.onboarding_sync_step
+#, fuzzy
 msgid "Sync Sendcloud objects"
-msgstr ""
+msgstr "Sincronizar os obxectos de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_order_form
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "Sync To Sendcloud"
-msgstr ""
+msgstr "Sincronizar con Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_sync_order_wizard
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_configuration_sendcloud_sync_order
+#, fuzzy
 msgid "Sync past orders to Sendcloud"
-msgstr ""
+msgstr "Sincronizar os pedidos anteriores con Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.actions.act_window,name:delivery_sendcloud_oca.action_sendcloud_onboarding_sync_wizard
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_configuration_sendcloud_sync
+#, fuzzy
 msgid "Sync the Sendcloud Objects"
-msgstr ""
+msgstr "Sincronizar os obxectos de Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:onboarding.onboarding.step,description:delivery_sendcloud_oca.onboarding_sync_step
+#, fuzzy
 msgid "Synchronize Sendcloud objects."
-msgstr ""
+msgstr "Sincronizar os obxectos de Sendcloud."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_delivery_carrier__sendcloud_sync_countries
+#, fuzzy
 msgid "Synchronize countries with Sendcloud"
-msgstr ""
+msgstr "Sincronizar os países con Sendcloud"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__telephone
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__telephone
+#, fuzzy
 msgid "Telephone"
-msgstr ""
+msgstr "Teléfono"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_change_warehouse_address_wizard__warehouse_country_code
+#, fuzzy
 msgid ""
 "The ISO country code in two chars. \n"
 "You can use this field for quick search."
 msgstr ""
+"O código ISO do país en dous caracteres.\n"
+"Pode utilizar este campo para unha busca rápida."
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/delivery_carrier.py:0
+#, fuzzy
 msgid "The company is mandatory when delivery carrier is Sendcloud."
-msgstr ""
+msgstr "A empresa é obrigatoria cando o transportista é Sendcloud."
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/delivery_carrier.py:0
+#, fuzzy
 msgid "The company is not consistent with the integration company."
-msgstr ""
+msgstr "A empresa non coincide coa empresa da integración."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__to_service_point
+#, fuzzy
 msgid "The id of service point to which the shipment is going to be shipped."
-msgstr ""
+msgstr "O id do punto de servizo ao que se enviará o envío."
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_sync_order_wizard.py:0
+#, fuzzy
 msgid "There are no outgoing shipments set with Sendcloud shipping method."
-msgstr ""
+msgstr "Non hai envíos de saída configurados co método de envío de Sendcloud."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_custom_price_details_wizard__price_custom
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__price_custom
+#, fuzzy
 msgid ""
 "This price will override the standard price and will be applied to the "
 "shipping price."
-msgstr ""
+msgstr "Este prezo substituirá o prezo estándar e aplicarase ao prezo do envío."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_custom_price_details_wizard__product_id
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__product_id
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_shipping_method_country_custom__product_id
+#, fuzzy
 msgid "This product will be used on the sale order line"
-msgstr ""
+msgstr "Este produto utilizarase na liña do pedido de venda"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/models/delivery_carrier.py:0
+#, fuzzy
 msgid "This shipping method requires a Service Point."
-msgstr ""
+msgstr "Este método de envío require un punto de servizo."
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_cancel_shipment_confirm_wizard_form
+#, fuzzy
 msgid "This will delete all the parcels of this picking."
-msgstr ""
+msgstr "Isto eliminará todos os paquetes deste albará."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_action__timestamp
+#, fuzzy
 msgid "Timestamp"
-msgstr ""
+msgstr "Data e hora"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_shipping_method_country__country_id
+#, fuzzy
 msgid "To Country"
-msgstr ""
+msgstr "País de destino"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__to_post_number
+#, fuzzy
 msgid "To Post Number"
-msgstr ""
+msgstr "Número postal de destino"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__to_service_point
+#, fuzzy
 msgid "To Service Point"
-msgstr ""
+msgstr "Punto de servizo de destino"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__to_state
+#, fuzzy
 msgid "To State"
-msgstr ""
+msgstr "Estado de destino"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_onboarding_integration_configuration_form
+#, fuzzy
 msgid ""
 "To make the connection between Odoo and Sendcloud, Odoo needs authorization "
 "to access the data on your Sendcloud Account."
 msgstr ""
+"Para facer a conexión entre Odoo e Sendcloud, Odoo necesita autorización "
+"para acceder aos datos da súa conta de Sendcloud."
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_create_return_parcel_wizard_form
+#, fuzzy
 msgid "Tokens"
-msgstr ""
+msgstr "Tokens"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__total_insured_value
+#, fuzzy
 msgid "Total Insured Value"
-msgstr ""
+msgstr "Valor asegurado total"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__total_insured_value
+#, fuzzy
 msgid "Total Insured Value is in Euro currency."
-msgstr ""
+msgstr "O valor asegurado total está en euros."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_return__total_refund
+#, fuzzy
 msgid "Total Refund"
-msgstr ""
+msgstr "Reembolso total"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__tracking_number
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_return_form
+#, fuzzy
 msgid "Tracking Number"
-msgstr ""
+msgstr "Número de seguimento"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_return_form
+#, fuzzy
 msgid "Tracking URL"
-msgstr ""
+msgstr "URL de rastrexo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__tracking_url
+#, fuzzy
 msgid "Tracking Url"
-msgstr ""
+msgstr "URL de seguimento"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__type
+#, fuzzy
 msgid "Type"
-msgstr ""
+msgstr "Tipo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__activity_exception_decoration
+#, fuzzy
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Tipo de actividade de excepción no rexistro."
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields.selection,name:delivery_sendcloud_oca.selection__sendcloud_shipping_method_country__price_check__unavailable
+#, fuzzy
 msgid "Unavailable"
-msgstr ""
+msgstr "Non dispoñible"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_custom_price_details_wizard_form
+#, fuzzy
 msgid "Update"
-msgstr ""
+msgstr "Actualizar"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.sendcloud_onboarding_warehouse_configuration_form
+#, fuzzy
 msgid "Update Addresses"
-msgstr ""
+msgstr "Actualizar enderezos"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_item__value
+#, fuzzy
 msgid "Value"
-msgstr ""
+msgstr "Valor"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_sender_address__vat_number
+#, fuzzy
 msgid "Vat Number"
-msgstr ""
+msgstr "NIF"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_stock_warehouse
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_change_warehouse_address_wizard__warehouse_id
+#, fuzzy
 msgid "Warehouse"
-msgstr ""
+msgstr "Almacén"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model,name:delivery_sendcloud_oca.model_sendcloud_change_warehouse_address_wizard
+#, fuzzy
 msgid "Warehouse, Change Address Wizard"
-msgstr ""
+msgstr "Almacén, asistente de cambio de enderezo"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_warehouse_address_wizard__warehouse_ids
+#, fuzzy
 msgid "Warehouses"
-msgstr ""
+msgstr "Almacéns"
 
 #. module: delivery_sendcloud_oca
 #: model_terms:ir.ui.view,arch_db:delivery_sendcloud_oca.view_sendcloud_integration_form
+#, fuzzy
 msgid "Webhook"
-msgstr ""
+msgstr "Webhook"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration__webhook_active
+#, fuzzy
 msgid "Webhook Active"
-msgstr ""
+msgstr "Webhook activo"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_integration_wizard.py:0
+#, fuzzy
 msgid "Webhook URL: %(reason)s (error code %(status_code)s)"
-msgstr ""
+msgstr "URL do webhook: %(reason)s (código de erro %(status_code)s)"
 
 #. module: delivery_sendcloud_oca
 #. odoo-python
 #: code:addons/delivery_sendcloud_oca/wizards/sendcloud_integration_wizard.py:0
+#, fuzzy
 msgid "Webhook URL: %(url)s\n"
-msgstr ""
+msgstr "URL do webhook: %(url)s\n"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_integration__webhook_url
+#, fuzzy
 msgid "Webhook Url"
-msgstr ""
+msgstr "URL do webhook"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_brand__website
+#, fuzzy
 msgid "Website"
-msgstr ""
+msgstr "Sitio web"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__website_message_ids
+#, fuzzy
 msgid "Website Messages"
-msgstr ""
+msgstr "Mensaxes do sitio web"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__website_message_ids
+#, fuzzy
 msgid "Website communication history"
-msgstr ""
+msgstr "Historial de comunicación do sitio web"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel__weight
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_parcel_item__weight
+#, fuzzy
 msgid "Weight"
-msgstr ""
+msgstr "Peso"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_sendcloud_parcel__weight
+#, fuzzy
 msgid "Weight unit of measure is KG."
-msgstr ""
+msgstr "A unidade de medida do peso é kg."
 
 #. module: delivery_sendcloud_oca
 #: model:onboarding.onboarding.step,done_text:delivery_sendcloud_oca.onboarding_integration_step
+#, fuzzy
 msgid "Well done!"
-msgstr ""
+msgstr "Ben feito!"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_stock_picking__sendcloud_apply_shipping_rules
+#, fuzzy
 msgid ""
 "When set to True configured shipping rules will be applied before creating "
 "the label and announcing the Parcel"
 msgstr ""
+"Cando se establece en True, aplicaranse as regras de envío configuradas "
+"antes de crear a etiqueta e anunciar o paquete"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,help:delivery_sendcloud_oca.field_delivery_carrier__sendcloud_price
+#, fuzzy
 msgid ""
 "When this value is null, the price is calculated based on the pricelist by "
 "countries"
 msgstr ""
+"Cando este valor é nulo, o prezo calcúlase a partir da tarifa por países"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_change_warehouse_address_wizard__wizard_id
@@ -3028,22 +3585,26 @@ msgstr ""
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_reason__wizard_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_refund_option__wizard_id
 #: model:ir.model.fields,field_description:delivery_sendcloud_oca.field_sendcloud_create_return_parcel_wizard_return_location__wizard_id
+#, fuzzy
 msgid "Wizard"
-msgstr ""
+msgstr "Asistente"
 
 #. module: delivery_sendcloud_oca
 #: model:ir.ui.menu,name:delivery_sendcloud_oca.menu_sendcloud_sendcloud_config_wizards
+#, fuzzy
 msgid "Wizards"
-msgstr ""
+msgstr "Asistentes"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
 #: code:addons/delivery_sendcloud_oca/static/src/components/onboarding/onboarding.xml:0
+#, fuzzy
 msgid "o_onboarding_confetti"
-msgstr ""
+msgstr "o_onboarding_confetti"
 
 #. module: delivery_sendcloud_oca
 #. odoo-javascript
 #: code:addons/delivery_sendcloud_oca/static/src/components/onboarding/onboarding.xml:0
+#, fuzzy
 msgid "onboarding.onboarding.step"
-msgstr ""
+msgstr "onboarding.onboarding.step"
