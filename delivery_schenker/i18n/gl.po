@@ -6,13 +6,15 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_barcode_format__a4
@@ -26,553 +28,680 @@ msgstr ""
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_access_key
+#, fuzzy
 msgid "Access Key"
-msgstr ""
+msgstr "Clave de acceso"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_type__a2a
+#, fuzzy
 msgid "Aiport-to-airport"
-msgstr ""
+msgstr "Aeroporto a aeroporto"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_booking_type__air
+#, fuzzy
 msgid "Air"
-msgstr ""
+msgstr "Aire"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_service_air
+#, fuzzy
 msgid "Air service"
-msgstr ""
+msgstr "Servizo aéreo"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_service_air
+#, fuzzy
 msgid ""
 "Air shipping product options. Depending on your customer account, some "
 "services could not be available"
 msgstr ""
+"Opcións de produtos de envío aéreo. Dependendo da súa conta de cliente, "
+"algúns servizos poderían non estar dispoñibles."
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_type__a2d
+#, fuzzy
 msgid "Airport-to-door"
-msgstr ""
+msgstr "Aeroporto a domicilio"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_barcode_mail
+#, fuzzy
 msgid "Barcode Copy Email"
-msgstr ""
+msgstr "Enviar etiqueta por correo"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_barcode_format
+#, fuzzy
 msgid "Barcode Format"
-msgstr ""
+msgstr "Formato do código de barras"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_barcode_a4_separated
+#, fuzzy
 msgid "Barcode Separated"
-msgstr ""
+msgstr "Código de barras separado"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_barcode_a4_start_pos
+#, fuzzy
 msgid "Barcode Start Position"
-msgstr ""
+msgstr "Posición inicial do código de barras"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_booking_type
+#, fuzzy
 msgid "Booking Type"
-msgstr ""
+msgstr "Tipo de reserva"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_stock_package_type__package_carrier_type
+#, fuzzy
 msgid "Carrier"
-msgstr ""
+msgstr "Transportista"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_booking_type
+#, fuzzy
 msgid "Choose Schenker booking type. Only land is currently supported"
 msgstr ""
+"Escolla o tipo de reserva de Schenker. Actualmente só se admite o transporte "
+"terrestre."
 
 #. module: delivery_schenker
 #: model_terms:ir.ui.view,arch_db:delivery_schenker.view_delivery_carrier_form
+#, fuzzy
 msgid "Connection"
-msgstr ""
+msgstr "Conexión"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__71
+#, fuzzy
 msgid "DB SCHENKERdirect"
-msgstr ""
+msgstr "DB SCHENKERdirect"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_air__b
+#, fuzzy
 msgid "DB SCHENKERjetcargo business"
-msgstr ""
+msgstr "DB SCHENKERjetcargo business"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_air__e
+#, fuzzy
 msgid "DB SCHENKERjetcargo economy"
-msgstr ""
+msgstr "DB SCHENKERjetcargo economy"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_air__f
+#, fuzzy
 msgid "DB SCHENKERjetcargo first"
-msgstr ""
+msgstr "DB SCHENKERjetcargo first"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_air__s
+#, fuzzy
 msgid "DB SCHENKERjetcargo special"
-msgstr ""
+msgstr "DB SCHENKERjetcargo special"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_air__eagd
+#, fuzzy
 msgid "DB SCHENKERjetexpress gold"
-msgstr ""
+msgstr "DB SCHENKERjetexpress gold"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_air__easv
+#, fuzzy
 msgid "DB SCHENKERjetexpress silver"
-msgstr ""
+msgstr "DB SCHENKERjetexpress silver"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__ecpa
+#, fuzzy
 msgid "DB SCHENKERparcel"
-msgstr ""
+msgstr "DB SCHENKERparcel"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__ectn
+#, fuzzy
 msgid "DB SCHENKERspeed"
-msgstr ""
+msgstr "DB SCHENKERspeed"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__ect1
+#, fuzzy
 msgid "DB SCHENKERspeed 10"
-msgstr ""
+msgstr "DB SCHENKERspeed 10"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__ect2
+#, fuzzy
 msgid "DB SCHENKERspeed 12"
-msgstr ""
+msgstr "DB SCHENKERspeed 12"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__ect8
+#, fuzzy
 msgid "DB SCHENKERspeed 8"
-msgstr ""
+msgstr "DB SCHENKERspeed 8"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__40
+#, fuzzy
 msgid "DB SCHENKERsystem classic"
-msgstr ""
+msgstr "DB SCHENKERsystem classic"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__sysd
+#, fuzzy
 msgid "DB SCHENKERsystem domestic"
-msgstr ""
+msgstr "DB SCHENKERsystem domestic"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__schx
+#, fuzzy
 msgid "DB SCHENKERsystem fix"
-msgstr ""
+msgstr "DB SCHENKERsystem fix"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__42
+#, fuzzy
 msgid "DB SCHENKERsystem fixday"
-msgstr ""
+msgstr "DB SCHENKERsystem fixday"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__schs
+#, fuzzy
 msgid "DB SCHENKERsystem international"
-msgstr ""
+msgstr "DB SCHENKERsystem international"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__41
+#, fuzzy
 msgid "DB SCHENKERsystem speed"
-msgstr ""
+msgstr "DB SCHENKERsystem speed"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__scht
+#, fuzzy
 msgid "DB SCHENKERtop"
-msgstr ""
+msgstr "DB SCHENKERtop"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__sch2
+#, fuzzy
 msgid "DB SCHENKERtop 12"
-msgstr ""
+msgstr "DB SCHENKERtop 12"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__delivery_type__schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__stock_package_type__package_carrier_type__schenker
+#, fuzzy
 msgid "DB Schenker"
-msgstr ""
+msgstr "DB Schenker"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__43
+#, fuzzy
 msgid "DBSchenker System"
-msgstr ""
+msgstr "DBSchenker System"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__44
+#, fuzzy
 msgid "DBSchenker System Premium"
-msgstr ""
+msgstr "DBSchenker System Premium"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__con
+#, fuzzy
 msgid "DBSchenkerconcepts"
-msgstr ""
+msgstr "DBSchenkerconcepts"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__dir
+#, fuzzy
 msgid "DBSchenkerdirects"
-msgstr ""
+msgstr "DBSchenkerdirects"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__pal
+#, fuzzy
 msgid "DBSchenkerpallets"
-msgstr ""
+msgstr "DBSchenkerpallets"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__lpa
+#, fuzzy
 msgid "DBSchenkerparcel Logistics Parcel"
-msgstr ""
+msgstr "DBSchenkerparcel Logistics Parcel"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__pri
+#, fuzzy
 msgid "DBSchenkerprivpark"
-msgstr ""
+msgstr "DBSchenkerprivpark"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_incoterm_id
+#, fuzzy
 msgid "Default Incoterm"
-msgstr ""
+msgstr "Incoterm predeterminado"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_default_package_type_id
+#, fuzzy
 msgid "Default Package Type"
-msgstr ""
+msgstr "Tipo de paquete predeterminado"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_stock_package_type__schenker_stackable
+#, fuzzy
 msgid "Define if the package is stackable by default"
-msgstr ""
+msgstr "Define se o paquete é apilable de forma predeterminada"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_indoor_delivery
+#, fuzzy
 msgid "Defines if indoor delivery is required"
-msgstr ""
+msgstr "Define se é necesaria a entrega no interior"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_express
+#, fuzzy
 msgid "Defines if shipment is express"
-msgstr ""
+msgstr "Define se o envío é exprés"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_food_related
+#, fuzzy
 msgid "Defines if shipment is food related"
-msgstr ""
+msgstr "Define se o envío está relacionado cos alimentos"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_pharmaceuticals
+#, fuzzy
 msgid "Defines if shipment is pharmaceutical"
-msgstr ""
+msgstr "Define se o envío é farmacéutico"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_heated_transport
+#, fuzzy
 msgid "Defines if shipment is required heated transport"
-msgstr ""
+msgstr "Define se o envío require transporte con calefacción"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_home_delivery
+#, fuzzy
 msgid "Defines if shipment is required home delivery"
-msgstr ""
+msgstr "Define se o envío require entrega a domicilio"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_own_pickup
+#, fuzzy
 msgid "Defines if shipment is required own pickup"
-msgstr ""
+msgstr "Define se o envío require recollida propia"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_service_type
+#, fuzzy
 msgid ""
 "Defines service type: D2D, D2P, P2D, P2P, D2A, A2D, A2A. Depending on the "
 "Transport mode the service will be validated. For instance if the transport "
 "mode is AIR, the service type A2A (AirportToAirport)"
 msgstr ""
+"Define os tipos de servizo: D2D, D2P, P2D, P2P, D2A, A2D, A2A. Dependendo do "
+"tipo de servizo elixido, validarase. Por exemplo, se o transporte é aéreo, "
+"un tipo de servizo correcto sería A2A (AirportToAirport)"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_type__d2a
+#, fuzzy
 msgid "Door-to-airport"
-msgstr ""
+msgstr "De porta a aeroporto"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_type__d2d
+#, fuzzy
 msgid "Door-to-door"
-msgstr ""
+msgstr "De porta a porta"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_type__d2p
+#, fuzzy
 msgid "Door-to-port"
-msgstr ""
+msgstr "De porta a porto"
 
 #. module: delivery_schenker
 #. odoo-python
 #: code:addons/delivery_schenker/models/schenker_request.py:0
+#, fuzzy
 msgid ""
 "Error in the request to the Schenker API. This is the thrown message:\n"
 "\n"
 "[%(error_text)s]\n"
 "%(error_code)s - %(error_message)s"
 msgstr ""
+"Erro na solicitude á API de Schenker. Esta é a mensaxe devolta:\n"
+"\n"
+"[%(error_text)s]\n"
+"%(error_code)s - %(error_message)s"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_express
+#, fuzzy
 msgid "Express"
-msgstr ""
+msgstr "Exprés"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_food_related
+#, fuzzy
 msgid "Food Related"
-msgstr ""
+msgstr "Envío relacionado con alimentos"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_barcode_a4_separated
+#, fuzzy
 msgid "For A4 define if the labels shall be printed on separate pages"
 msgstr ""
+"Para as etiquetas A4, define se se deben imprimir en páxinas por separado"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_barcode_a4_start_pos
+#, fuzzy
 msgid "For A4 format you can define the starting position"
-msgstr ""
+msgstr "Para as etiquetas A4, define a primeira posición"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_group_id
+#, fuzzy
 msgid "Group"
-msgstr ""
+msgstr "Grupo"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_heated_transport
+#, fuzzy
 msgid "Heated Transport"
-msgstr ""
+msgstr "Transporte quentado"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_home_delivery
+#, fuzzy
 msgid "Home Delivery"
-msgstr ""
+msgstr "Envío a domicilio"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_default_package_type_id
+#, fuzzy
 msgid ""
 "If not delivery package or the package doesn't have defined the packaging it"
 " will default to this type"
 msgstr ""
+"Se non hai paquete de entrega ou o paquete non ten definida a embalaxe, "
+"usarase este tipo como predeterminado"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_indoor_delivery
+#, fuzzy
 msgid "Indoor Delivery"
-msgstr ""
+msgstr "Entrega no interior"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_incoterm_id
+#, fuzzy
 msgid "It will be overriden by the sale order one if it's specified."
 msgstr ""
+"Indica o incoterm; será sobrescrito polo incoterm do pedido de venda se este "
+"está establecido"
 
 #. module: delivery_schenker
 #: model_terms:ir.ui.view,arch_db:delivery_schenker.view_delivery_carrier_form
+#, fuzzy
 msgid "Label"
-msgstr ""
+msgstr "Etiqueta"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_booking_type__land
+#, fuzzy
 msgid "Land"
-msgstr ""
+msgstr "Terrestre"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_service_land
+#, fuzzy
 msgid "Land service"
-msgstr ""
+msgstr "Servizo terrestre"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_service_land
+#, fuzzy
 msgid ""
 "Land shipping product options. Depending on your customer account, some "
 "services could not be available"
 msgstr ""
+"Opcións de produtos de envío terrestre. Dependendo da súa conta de cliente, "
+"algúns servizos poderían non estar dispoñibles."
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_measure_unit__loading_meters
+#, fuzzy
 msgid "Loading meters"
-msgstr ""
+msgstr "Metros de carga"
 
 #. module: delivery_schenker
 #: model_terms:ir.ui.view,arch_db:delivery_schenker.view_delivery_carrier_form
+#, fuzzy
 msgid "Logistics"
-msgstr ""
+msgstr "Loxística"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_measure_unit
+#, fuzzy
 msgid "Measure Unit"
-msgstr ""
+msgstr "Unidade de medida"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_booking_type__ocean_fcl
+#, fuzzy
 msgid "Ocean FCL"
-msgstr ""
+msgstr "Marítimo FCL"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_booking_type__ocean_lcl
+#, fuzzy
 msgid "Ocean LCL"
-msgstr ""
+msgstr "Marítimo LCL"
 
 #. module: delivery_schenker
 #. odoo-python
 #: code:addons/delivery_schenker/models/delivery_carrier.py:0
+#, fuzzy
 msgid "Only land shipping is currently supported"
-msgstr ""
+msgstr "Actualmente só os envíos terrestres están admitidos"
 
 #. module: delivery_schenker
 #. odoo-python
 #: code:addons/delivery_schenker/models/delivery_carrier.py:0
+#, fuzzy
 msgid "Only volume is currently supported"
-msgstr ""
+msgstr "Actualmente só o volume está admitido"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_barcode_mail
+#, fuzzy
 msgid "Optional: send a barcode copy to this email address"
-msgstr ""
+msgstr "Opcional: enviar unha copia da etiqueta a este correo"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_own_pickup
+#, fuzzy
 msgid "Own Pickup"
-msgstr ""
+msgstr "Recollida propia"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_measure_unit__pallet_space
+#, fuzzy
 msgid "Pallet space"
-msgstr ""
+msgstr "Espazo de palés"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_pharmaceuticals
+#, fuzzy
 msgid "Pharmaceuticals"
-msgstr ""
+msgstr "Farmacéutico"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_measure_unit__pieces
+#, fuzzy
 msgid "Pieces"
-msgstr ""
+msgstr "Pezas"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_type__p2d
+#, fuzzy
 msgid "Port-to-door"
-msgstr ""
+msgstr "De porto a porta"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__delivery_type
+#, fuzzy
 msgid "Provider"
-msgstr ""
+msgstr "Provedor"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__ecsp
+#, fuzzy
 msgid "SCHENKERsystem-plus"
-msgstr ""
+msgstr "SCHENKERsystem-plus"
 
 #. module: delivery_schenker
 #. odoo-python
 #: code:addons/delivery_schenker/models/delivery_carrier.py:0
+#, fuzzy
 msgid ""
 "Schenker API doesn't provide methods to compute delivery rates, so you "
 "should relay on another price method instead or override this one in your "
 "custom code."
 msgstr ""
+"A API de Schenker non ofrece ningún método para calcular as tarifas de "
+"envío, polo que debería usar outro método de prezo ou sobrescribir este no "
+"seu código personalizado."
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_access_key
+#, fuzzy
 msgid "Schenker Access Key"
-msgstr ""
+msgstr "Clave de acceso Schenker"
 
 #. module: delivery_schenker
 #: model_terms:ir.ui.view,arch_db:delivery_schenker.view_delivery_carrier_form
+#, fuzzy
 msgid "Schenker Configuration"
-msgstr ""
+msgstr "Configuración Schenker"
 
 #. module: delivery_schenker
 #: model_terms:ir.ui.view,arch_db:delivery_schenker.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "Schenker Label"
-msgstr ""
+msgstr "Etiqueta Schenker"
 
 #. module: delivery_schenker
 #. odoo-python
 #: code:addons/delivery_schenker/models/delivery_carrier.py:0
+#, fuzzy
 msgid "Schenker Shipping barcode document"
-msgstr ""
+msgstr "Etiqueta de envío Schenker"
 
 #. module: delivery_schenker
 #. odoo-python
 #: code:addons/delivery_schenker/models/stock_picking.py:0
+#, fuzzy
 msgid "Schenker label for %s"
-msgstr ""
+msgstr "Etiqueta Schenker para o envío %s"
 
 #. module: delivery_schenker
 #: model_terms:ir.ui.view,arch_db:delivery_schenker.view_delivery_carrier_form
+#, fuzzy
 msgid "Service"
-msgstr ""
+msgstr "Servizo"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_service_type
+#, fuzzy
 msgid "Service Type"
-msgstr ""
+msgstr "Tipo de servizo"
 
 #. module: delivery_schenker
 #: model:ir.model,name:delivery_schenker.model_delivery_carrier
+#, fuzzy
 msgid "Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_stock_package_type__schenker_stackable
+#, fuzzy
 msgid "Stackable"
-msgstr ""
+msgstr "Apilable"
 
 #. module: delivery_schenker
 #: model:ir.model,name:delivery_schenker.model_stock_package_type
+#, fuzzy
 msgid "Stock package type"
-msgstr ""
+msgstr "Tipo de paquete de existencias"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,help:delivery_schenker.field_delivery_carrier__schenker_measure_unit
+#, fuzzy
 msgid "The proper request will be formed accordingly from the picking"
-msgstr ""
+msgstr "A solicitude axeitada crearase a partir do albará"
 
 #. module: delivery_schenker
 #: model:ir.model,name:delivery_schenker.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
 
 #. module: delivery_schenker
 #: model:ir.model.fields,field_description:delivery_schenker.field_delivery_carrier__schenker_user
+#, fuzzy
 msgid "User"
-msgstr ""
+msgstr "Usuario"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_measure_unit__volume
+#, fuzzy
 msgid "Volume"
-msgstr ""
+msgstr "Volume"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__auco
+#, fuzzy
 msgid "austrocargo"
-msgstr ""
+msgstr "austrocargo"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__auc0
+#, fuzzy
 msgid "austroexpress PUNKT 10"
-msgstr ""
+msgstr "austroexpress PUNKT 10"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__auc2
+#, fuzzy
 msgid "austroexpress PUNKT 12"
-msgstr ""
+msgstr "austroexpress PUNKT 12"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__aucc
+#, fuzzy
 msgid "austroexpress PUNKT 17"
-msgstr ""
+msgstr "austroexpress PUNKT 17"
 
 #. module: delivery_schenker
 #: model:ir.model.fields.selection,name:delivery_schenker.selection__delivery_carrier__schenker_service_land__auc8
+#, fuzzy
 msgid "austroexpress PUNKT 8"
-msgstr ""
+msgstr "austroexpress PUNKT 8"
