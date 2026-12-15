@@ -6,24 +6,31 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_state
 #. odoo-python
 #: code:addons/delivery_state/models/stock_picking.py:0
+#, fuzzy
 msgid ""
 "<b>Errors while fetching POD for carrier %s:</b><br/>Please review the "
 "details below and take the necessary actions to resolve these issues.:<br/>"
 msgstr ""
+"<b>Erros ao obter o xustificante de entrega do transportista %s:</b><br/>"
+"Revise os detalles a continuación e tome as medidas necesarias para resolver "
+"estes problemas.:<br/>"
 
 #. module: delivery_state
 #: model:mail.template,body_html:delivery_state.delivery_state_delivered_notification
+#, fuzzy
 msgid ""
 "<div style=\"margin: 0px; padding: 0px;\">\n"
 "                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
@@ -39,165 +46,216 @@ msgid ""
 "            </div>\n"
 "        "
 msgstr ""
+"<div style=\"margin: 0px; padding: 0px;\">\n"
+"                <p style=\"margin: 0px; padding: 0px; font-size: 13px;\">\n"
+"                    Ola <t t-out=\"object.partner_id.name\"/>,<br/><br/>\n"
+"                    O seu paquete foi entregado!<br/><br/>\n"
+"                    Información do pedido<br/>\n"
+"                    Pedido <t t-out=\"object.carrier_tracking_ref\"/><br/>\n"
+"                    <t t-if=\"user.signature\">\n"
+"                    <br/>\n"
+"                    <t t-out=\"user.signature\"/>\n"
+"                </t>\n"
+"                </p>\n"
+"            </div>\n"
+"        "
 
 #. module: delivery_state
 #: model:ir.model.fields.selection,name:delivery_state.selection__stock_picking__delivery_state__canceled_shipment
+#, fuzzy
 msgid "Canceled shipment"
-msgstr ""
+msgstr "Envío cancelado"
 
 #. module: delivery_state
 #: model:ir.model.fields,field_description:delivery_state.field_stock_picking__delivery_state
+#, fuzzy
 msgid "Carrier State"
-msgstr ""
+msgstr "Estado do transportista"
 
 #. module: delivery_state
 #: model:ir.model,name:delivery_state.model_res_company
+#, fuzzy
 msgid "Companies"
-msgstr ""
+msgstr "Empresas"
 
 #. module: delivery_state
 #: model:ir.model,name:delivery_state.model_res_config_settings
+#, fuzzy
 msgid "Config Settings"
-msgstr ""
+msgstr "Axustes de configuración"
 
 #. module: delivery_state
 #: model:ir.model.fields.selection,name:delivery_state.selection__stock_picking__delivery_state__customer_delivered
+#, fuzzy
 msgid "Customer delivered"
-msgstr ""
+msgstr "Entregado ao cliente"
 
 #. module: delivery_state
 #: model:ir.model.fields,field_description:delivery_state.field_stock_picking__date_delivered
+#, fuzzy
 msgid "Delivery Date"
-msgstr ""
+msgstr "Data de entrega"
 
 #. module: delivery_state
 #: model:mail.template,name:delivery_state.delivery_state_delivered_notification
+#, fuzzy
 msgid "Delivery: Picking delivered by Email"
-msgstr ""
+msgstr "Entrega: albará entregado por correo electrónico"
 
 #. module: delivery_state
 #: model_terms:ir.ui.view,arch_db:delivery_state.res_config_settings_view_form
+#, fuzzy
 msgid "Email Confirmation (customer delivered)"
-msgstr ""
+msgstr "Confirmación por correo electrónico (entregado ao cliente)"
 
 #. module: delivery_state
 #: model:ir.model.fields,field_description:delivery_state.field_res_company__delivery_state_delivered_email_validation
 #: model:ir.model.fields,field_description:delivery_state.field_res_config_settings__delivery_state_delivered_email_validation
+#, fuzzy
 msgid "Email Confirmation delivered picking"
-msgstr ""
+msgstr "Correo electrónico de confirmación de albará entregado"
 
 #. module: delivery_state
 #: model_terms:ir.ui.view,arch_db:delivery_state.res_config_settings_view_form
+#, fuzzy
 msgid "Email Template"
-msgstr ""
+msgstr "Modelo de correo electrónico"
 
 #. module: delivery_state
 #: model:ir.model.fields,field_description:delivery_state.field_res_company__delivery_state_delivered_mail_template_id
 #: model:ir.model.fields,field_description:delivery_state.field_res_config_settings__delivery_state_delivered_mail_template_id
+#, fuzzy
 msgid "Email Template delivered picking"
-msgstr ""
+msgstr "Modelo de correo electrónico de albará entregado"
 
 #. module: delivery_state
 #: model:ir.model.fields.selection,name:delivery_state.selection__stock_picking__delivery_state__in_transit
+#, fuzzy
 msgid "In transit"
-msgstr ""
+msgstr "En tránsito"
 
 #. module: delivery_state
 #: model:ir.model.fields.selection,name:delivery_state.selection__stock_picking__delivery_state__incident
+#, fuzzy
 msgid "Incident"
-msgstr ""
+msgstr "Incidencia"
 
 #. module: delivery_state
 #: model:ir.model.fields.selection,name:delivery_state.selection__stock_picking__delivery_state__no_update
+#, fuzzy
 msgid "No more updates from carrier"
-msgstr ""
+msgstr "Non hai máis actualizacións do transportista"
 
 #. module: delivery_state
 #: model:ir.model.fields,field_description:delivery_state.field_stock_picking__pod_error
+#, fuzzy
 msgid "Proof of Delivery Error"
-msgstr ""
+msgstr "Erro do xustificante de entrega"
 
 #. module: delivery_state
 #: model:ir.model.fields,field_description:delivery_state.field_stock_picking__pod_file
+#, fuzzy
 msgid "Proof of Delivery File"
-msgstr ""
+msgstr "Ficheiro do xustificante de entrega"
 
 #. module: delivery_state
 #: model:ir.model.fields,field_description:delivery_state.field_stock_picking__pod_filename
+#, fuzzy
 msgid "Proof of Delivery Filename"
-msgstr ""
+msgstr "Nome do ficheiro do xustificante de entrega"
 
 #. module: delivery_state
 #: model_terms:ir.ui.view,arch_db:delivery_state.res_config_settings_view_form
+#, fuzzy
 msgid ""
 "Send an automatic confirmation email when Delivery Orders are delivered"
 msgstr ""
+"Envíe un correo electrónico de confirmación automático cando se entreguen os "
+"albarás"
 
 #. module: delivery_state
 #: model:ir.model.fields,field_description:delivery_state.field_stock_picking__date_shipped
+#, fuzzy
 msgid "Shipment Date"
-msgstr ""
+msgstr "Data de envío"
 
 #. module: delivery_state
 #: model:ir.model,name:delivery_state.model_delivery_carrier
+#, fuzzy
 msgid "Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío"
 
 #. module: delivery_state
 #: model:ir.model.fields.selection,name:delivery_state.selection__stock_picking__delivery_state__shipping_recorded_in_carrier
+#, fuzzy
 msgid "Shipping recorded in carrier"
-msgstr ""
+msgstr "Envío rexistrado no transportista"
 
 #. module: delivery_state
 #: model:ir.model.fields,help:delivery_state.field_stock_picking__delivery_state
+#, fuzzy
 msgid ""
 "This field is set automatically unless the delivery carrier is marked as "
 "manual. If manually edited, the carrier dates will be updated"
 msgstr ""
+"Este campo establécese automaticamente a non ser que o transportista estea "
+"marcado como manual. Se se edita manualmente, actualizaranse as datas do "
+"transportista"
 
 #. module: delivery_state
 #: model:ir.model.fields,field_description:delivery_state.field_stock_picking__tracking_json
+#, fuzzy
 msgid "Tracking Json"
-msgstr ""
+msgstr "JSON de seguimento"
 
 #. module: delivery_state
 #: model:ir.model.fields,field_description:delivery_state.field_stock_picking__tracking_state
+#, fuzzy
 msgid "Tracking State"
-msgstr ""
+msgstr "Estado do seguimento"
 
 #. module: delivery_state
 #: model:ir.model.fields,field_description:delivery_state.field_stock_picking__tracking_state_history
+#, fuzzy
 msgid "Tracking State History"
-msgstr ""
+msgstr "Historial do estado de seguimento"
 
 #. module: delivery_state
 #: model:ir.model,name:delivery_state.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
 
 #. module: delivery_state
 #: model:ir.actions.server,name:delivery_state.ir_cron_delivery_state_ir_actions_server
+#, fuzzy
 msgid "Update deliveries states"
-msgstr ""
+msgstr "Actualizar os estados de entrega"
 
 #. module: delivery_state
 #: model_terms:ir.ui.view,arch_db:delivery_state.view_picking_withcarrier_out_form
+#, fuzzy
 msgid "Update tracking state"
-msgstr ""
+msgstr "Actualizar o estado de seguimento"
 
 #. module: delivery_state
 #: model_terms:ir.ui.view,arch_db:delivery_state.res_config_settings_view_form
+#, fuzzy
 msgid "Values set here are company-specific."
-msgstr ""
+msgstr "Os valores estabelecidos aquí son específicos da empresa."
 
 #. module: delivery_state
 #: model:ir.model.fields.selection,name:delivery_state.selection__stock_picking__delivery_state__warehouse_delivered
+#, fuzzy
 msgid "Warehouse delivered"
-msgstr ""
+msgstr "Entregado polo almacén"
 
 #. module: delivery_state
 #: model:mail.template,subject:delivery_state.delivery_state_delivered_notification
+#, fuzzy
 msgid ""
 "Your order {{ object.carrier_tracking_ref or object.name }} from {{ "
 "object.company_id.name }}"
 msgstr ""
+"O seu pedido {{ object.carrier_tracking_ref or object.name }} de {{ "
+"object.company_id.name }}"
