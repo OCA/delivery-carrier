@@ -6,85 +6,103 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: partner_delivery_info
 #: model:ir.model.fields,field_description:partner_delivery_info.field_res_partner_delivery_info__active
+#, fuzzy
 msgid "Active"
-msgstr ""
+msgstr "Activo"
 
 #. module: partner_delivery_info
 #: model_terms:ir.ui.view,arch_db:partner_delivery_info.res_partner_delivery_info_form_view
 #: model_terms:ir.ui.view,arch_db:partner_delivery_info.res_partner_delivery_info_search_view
+#, fuzzy
 msgid "Archived"
-msgstr ""
+msgstr "Arquivado"
 
 #. module: partner_delivery_info
 #: model:ir.model,name:partner_delivery_info.model_res_partner
+#, fuzzy
 msgid "Contact"
-msgstr ""
+msgstr "Contacto"
 
 #. module: partner_delivery_info
 #: model_terms:ir.actions.act_window,help:partner_delivery_info.action_res_partner_delivery_info
+#, fuzzy
 msgid ""
 "Create a delivery indication to the carriers, to be used by the customers."
 msgstr ""
+"Crear unha indicación de entrega aos transportistas, para que a empreguen os "
+"clientes."
 
 #. module: partner_delivery_info
 #: model:ir.model.fields,field_description:partner_delivery_info.field_res_partner_delivery_info__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: partner_delivery_info
 #: model:ir.model.fields,field_description:partner_delivery_info.field_res_partner_delivery_info__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: partner_delivery_info
 #: model:ir.actions.act_window,name:partner_delivery_info.action_res_partner_delivery_info
 #: model:ir.model,name:partner_delivery_info.model_res_partner_delivery_info
 #: model:ir.ui.menu,name:partner_delivery_info.menu_action_res_partner_delivery_info
+#, fuzzy
 msgid "Delivery Indications by Customer to Carrier"
-msgstr ""
+msgstr "Indicacións de entrega do cliente ao transportista"
 
 #. module: partner_delivery_info
 #: model:ir.model.fields,field_description:partner_delivery_info.field_res_partner_delivery_info__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: partner_delivery_info
 #: model:ir.model.fields,field_description:partner_delivery_info.field_res_partner_delivery_info__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: partner_delivery_info
 #: model:ir.model.fields,field_description:partner_delivery_info.field_res_partner__delivery_info_id
 #: model:ir.model.fields,field_description:partner_delivery_info.field_res_users__delivery_info_id
+#, fuzzy
 msgid "Info for Delivery Carrier"
-msgstr ""
+msgstr "Información para o transportista"
 
 #. module: partner_delivery_info
 #: model:ir.model.fields,field_description:partner_delivery_info.field_res_partner_delivery_info__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: partner_delivery_info
 #: model:ir.model.fields,field_description:partner_delivery_info.field_res_partner_delivery_info__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: partner_delivery_info
 #: model:ir.model.fields,field_description:partner_delivery_info.field_res_partner_delivery_info__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: partner_delivery_info
 #: model:ir.model.fields,field_description:partner_delivery_info.field_res_partner_delivery_info__text
+#, fuzzy
 msgid "Text"
-msgstr ""
+msgstr "Texto"
