@@ -6,32 +6,40 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_carrier_warehouse
 #: model:ir.model.fields,help:delivery_carrier_warehouse.field_stock_warehouse__delivery_carrier_id
+#, fuzzy
 msgid ""
 "Default delivery method used in sales orders. Will be applied only if the "
 "partner does not have a default delivery method."
 msgstr ""
+"Método de entrega predeterminado usado nos pedidos de venda. Aplicarase só "
+"se o socio non ten un método de entrega predeterminado."
 
 #. module: delivery_carrier_warehouse
 #: model:ir.model.fields,field_description:delivery_carrier_warehouse.field_stock_warehouse__delivery_carrier_id
+#, fuzzy
 msgid "Delivery Method"
-msgstr ""
+msgstr "Método de envío"
 
 #. module: delivery_carrier_warehouse
 #: model:ir.model,name:delivery_carrier_warehouse.model_sale_order
+#, fuzzy
 msgid "Sales Order"
-msgstr ""
+msgstr "Pedido de venda"
 
 #. module: delivery_carrier_warehouse
 #: model:ir.model,name:delivery_carrier_warehouse.model_stock_warehouse
+#, fuzzy
 msgid "Warehouse"
-msgstr ""
+msgstr "Almacén"
