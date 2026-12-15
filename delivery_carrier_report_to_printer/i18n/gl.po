@@ -6,25 +6,30 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_carrier_report_to_printer
 #: model:ir.actions.report,name:delivery_carrier_report_to_printer.report_carrier_label
+#, fuzzy
 msgid "Generic carrier label"
-msgstr ""
+msgstr "Etiqueta xenérica de transportista"
 
 #. module: delivery_carrier_report_to_printer
 #: model:ir.model.fields,field_description:delivery_carrier_report_to_printer.field_delivery_carrier__label_report_id
+#, fuzzy
 msgid "Label Report"
-msgstr ""
+msgstr "Informe sobre a etiqueta"
 
 #. module: delivery_carrier_report_to_printer
 #: model:ir.model,name:delivery_carrier_report_to_printer.model_delivery_carrier
+#, fuzzy
 msgid "Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío"
