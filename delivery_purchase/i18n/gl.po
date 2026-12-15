@@ -6,88 +6,106 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:47+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_purchase
 #: model:ir.model.fields,field_description:delivery_purchase.field_purchase_order__carrier_id
+#, fuzzy
 msgid "Delivery Method"
-msgstr ""
+msgstr "Método de envío"
 
 #. module: delivery_purchase
 #: model:ir.model.fields,field_description:delivery_purchase.field_purchase_order__delivery_price
+#, fuzzy
 msgid "Delivery Price"
-msgstr ""
+msgstr "Prezo de entrega"
 
 #. module: delivery_purchase
 #. odoo-python
 #: code:addons/delivery_purchase/models/delivery_carrier.py:0
+#, fuzzy
 msgid "Error: no matching grid."
-msgstr ""
+msgstr "Erro: non hai cuadrícula coincidente."
 
 #. module: delivery_purchase
 #. odoo-python
 #: code:addons/delivery_purchase/models/delivery_carrier.py:0
+#, fuzzy
 msgid "Error: this delivery method is not available for this address."
-msgstr ""
+msgstr "Erro: este método de entrega non está dispoñible para este enderezo."
 
 #. module: delivery_purchase
 #. odoo-python
 #: code:addons/delivery_purchase/models/purchase_order.py:0
+#, fuzzy
 msgid "Free Shipping"
-msgstr ""
+msgstr "Envío gratuíto"
 
 #. module: delivery_purchase
 #: model:ir.model.fields,field_description:delivery_purchase.field_purchase_order_line__is_delivery
+#, fuzzy
 msgid "Is a Delivery"
-msgstr ""
+msgstr "É unha entrega"
 
 #. module: delivery_purchase
 #: model:ir.model.fields,field_description:delivery_purchase.field_purchase_order_line__delivery_picking_orig_id
+#, fuzzy
 msgid "Origin picking (delivery)"
-msgstr ""
+msgstr "Albará de orixe (entrega)"
 
 #. module: delivery_purchase
 #: model:ir.model,name:delivery_purchase.model_purchase_order
+#, fuzzy
 msgid "Purchase Order"
-msgstr ""
+msgstr "Pedido de compra"
 
 #. module: delivery_purchase
 #: model:ir.model,name:delivery_purchase.model_purchase_order_line
+#, fuzzy
 msgid "Purchase Order Line"
-msgstr ""
+msgstr "Liña de pedido de compra"
 
 #. module: delivery_purchase
 #. odoo-python
 #: code:addons/delivery_purchase/models/stock_picking.py:0
+#, fuzzy
 msgid ""
 "Shipment sent to carrier %(carrier_name)s for shipping with tracking number "
 "%(tracking_ref)s<br/>Cost: %(carrier_price)s %(currency_name)s"
 msgstr ""
+"Envío remitido ao transportista %(carrier_name)s para o envío co número de "
+"seguimento %(tracking_ref)s<br/>Custo: %(carrier_price)s %(currency_name)s"
 
 #. module: delivery_purchase
 #: model:ir.model,name:delivery_purchase.model_delivery_carrier
+#, fuzzy
 msgid "Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío"
 
 #. module: delivery_purchase
 #. odoo-python
 #: code:addons/delivery_purchase/models/delivery_carrier.py:0
+#, fuzzy
 msgid "The shipping is free since the order amount exceeds %.2f."
-msgstr ""
+msgstr "O envío é gratuíto, xa que o importe do pedido é maior ca %.2f."
 
 #. module: delivery_purchase
 #. odoo-python
 #: code:addons/delivery_purchase/models/delivery_carrier.py:0
+#, fuzzy
 msgid "There is no matching delivery rule."
-msgstr ""
+msgstr "Non hai ningunha regra de envío que cumpra estas condicións."
 
 #. module: delivery_purchase
 #: model:ir.model,name:delivery_purchase.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
