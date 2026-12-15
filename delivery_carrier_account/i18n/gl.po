@@ -6,101 +6,121 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"Last-Translator: Automatically generated\n"
+"Last-Translator: Pablo Castelo <pablocv@gmx.es>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "Language: gl\n"
+"PO-Revision-Date: 2026-12-15 18:46+0000\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_carrier_account
 #: model:ir.model.fields,field_description:delivery_carrier_account.field_delivery_carrier__carrier_account_id
+#, fuzzy
 msgid "Account"
-msgstr ""
+msgstr "Conta"
 
 #. module: delivery_carrier_account
 #: model:ir.model.fields,field_description:delivery_carrier_account.field_carrier_account__account
+#, fuzzy
 msgid "Account Number"
-msgstr ""
+msgstr "Número de conta"
 
 #. module: delivery_carrier_account
 #: model:ir.model.fields,field_description:delivery_carrier_account.field_carrier_account__password
+#, fuzzy
 msgid "Account Password"
-msgstr ""
+msgstr "Contrasinal da conta"
 
 #. module: delivery_carrier_account
 #: model:ir.model,name:delivery_carrier_account.model_carrier_account
+#, fuzzy
 msgid "Base account datas"
-msgstr ""
+msgstr "Datos da conta base"
 
 #. module: delivery_carrier_account
 #: model:ir.actions.act_window,name:delivery_carrier_account.action_carrier_account
 #: model:ir.ui.menu,name:delivery_carrier_account.carrier_account_menu
+#, fuzzy
 msgid "Carrier Account"
-msgstr ""
+msgstr "Conta do transportista"
 
 #. module: delivery_carrier_account
 #: model:ir.model.fields,field_description:delivery_carrier_account.field_carrier_account__company_id
+#, fuzzy
 msgid "Company"
-msgstr ""
+msgstr "Empresa"
 
 #. module: delivery_carrier_account
 #: model:ir.model.fields,field_description:delivery_carrier_account.field_carrier_account__create_uid
+#, fuzzy
 msgid "Created by"
-msgstr ""
+msgstr "Creado por"
 
 #. module: delivery_carrier_account
 #: model:ir.model.fields,field_description:delivery_carrier_account.field_carrier_account__create_date
+#, fuzzy
 msgid "Created on"
-msgstr ""
+msgstr "Creado o"
 
 #. module: delivery_carrier_account
 #: model:ir.model.fields,field_description:delivery_carrier_account.field_carrier_account__delivery_type
+#, fuzzy
 msgid "Delivery Type"
-msgstr ""
+msgstr "Tipo de entrega"
 
 #. module: delivery_carrier_account
 #: model:ir.model.fields,field_description:delivery_carrier_account.field_carrier_account__display_name
+#, fuzzy
 msgid "Display Name"
-msgstr ""
+msgstr "Nome para mostrar"
 
 #. module: delivery_carrier_account
 #: model:ir.model.fields,field_description:delivery_carrier_account.field_carrier_account__id
+#, fuzzy
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: delivery_carrier_account
 #: model:ir.model.fields,field_description:delivery_carrier_account.field_carrier_account__write_uid
+#, fuzzy
 msgid "Last Updated by"
-msgstr ""
+msgstr "Última actualización por"
 
 #. module: delivery_carrier_account
 #: model:ir.model.fields,field_description:delivery_carrier_account.field_carrier_account__write_date
+#, fuzzy
 msgid "Last Updated on"
-msgstr ""
+msgstr "Última actualización o"
 
 #. module: delivery_carrier_account
 #: model:ir.model.fields,field_description:delivery_carrier_account.field_carrier_account__name
+#, fuzzy
 msgid "Name"
-msgstr ""
+msgstr "Nome"
 
 #. module: delivery_carrier_account
 #: model:ir.model.fields,field_description:delivery_carrier_account.field_carrier_account__sequence
+#, fuzzy
 msgid "Sequence"
-msgstr ""
+msgstr "Secuencia"
 
 #. module: delivery_carrier_account
 #: model:ir.model,name:delivery_carrier_account.model_delivery_carrier
+#, fuzzy
 msgid "Shipping Methods"
-msgstr ""
+msgstr "Métodos de envío"
 
 #. module: delivery_carrier_account
 #: model:ir.model.fields,help:delivery_carrier_account.field_carrier_account__delivery_type
+#, fuzzy
 msgid "This field may be used to link an account to a carrier"
-msgstr ""
+msgstr "Este campo pode utilizarse para vincular unha conta a un transportista"
 
 #. module: delivery_carrier_account
 #: model:ir.model,name:delivery_carrier_account.model_stock_picking
+#, fuzzy
 msgid "Transfer"
-msgstr ""
+msgstr "Traslado"
