@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo noupdate="1">
+    <record id="carrier_account_gls" model="carrier.account">
+        <field name="name">GLS</field>
+        <field name="delivery_type">gls</field>
+        <field name="account">CHANGE ME</field>
+        <field name="password">CHANGE ME</field>
+    </record>
+
+    <function
+        model="ir.default"
+        name="set"
+        eval="('delivery.carrier', 'carrier_account_id', ref('carrier_account_gls'))"
+    />
+</odoo>
