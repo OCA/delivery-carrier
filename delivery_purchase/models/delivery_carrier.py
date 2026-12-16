@@ -3,6 +3,7 @@
 
 from odoo import api, fields, models
 from odoo.exceptions import UserError, ValidationError
+from odoo.tools import str2bool
 
 
 class DeliveryCarrier(models.Model):
@@ -124,6 +125,11 @@ class DeliveryCarrier(models.Model):
         return res
 
     def purchase_base_on_rule_send_shipping(self, pickings):
+        use_picking = str2bool(
+            self.env["ir.config_parameter"]
+            .sudo()
+            .get_param("delivery_purchase.use_delivered_qty_to_set_cost", "False")
+        )
         res = []
         for p in pickings:
             partner = p.purchase_id.dest_address_id or p.partner_id
@@ -132,8 +138,10 @@ class DeliveryCarrier(models.Model):
                 raise ValidationError(self.env._("There is no matching delivery rule."))
             res = res + [
                 {
-                    "exact_price": p.carrier_id._purchase_get_price_available(
-                        p.purchase_id
+                    "exact_price": (
+                        p.carrier_id._picking_get_price_available(p)
+                        if use_picking
+                        else p.carrier_id._purchase_get_price_available(p.purchase_id)
                     )
                     if p.purchase_id
                     else 0.0,
@@ -142,16 +150,16 @@ class DeliveryCarrier(models.Model):
             ]
         return res
 
-    def _purchase_get_price_available(self, order):
-        self.ensure_one()
-        self = self.sudo()
-        order = order.sudo()
+    def _get_delivery_data(self, order, lines, qty_field, uom_field):
+        """Return the weight, volume, quantity, weight * volume and total amount
+        of the given purchase order lines or stock moves, using `qty_field` and
+        `uom_field` as the quantity and unit of measure of each line."""
         weight = volume = quantity = wv = 0
-        for line in order.order_line.filtered(
-            lambda o_line: o_line.state != "cancel" and bool(o_line.product_id)
+        for line in lines.filtered(
+            lambda line: line.state != "cancel" and bool(line.product_id)
         ):
-            qty = line.product_uom_id._compute_quantity(
-                line.product_uom_qty, line.product_id.uom_id
+            qty = line[uom_field]._compute_quantity(
+                line[qty_field], line.product_id.uom_id
             )
             weight += (line.product_id.weight or 0.0) * qty
             volume += (line.product_id.volume or 0.0) * qty
@@ -165,5 +173,23 @@ class DeliveryCarrier(models.Model):
             order.company_id.currency_id,
             order.company_id,
             order.date_order or fields.Date.today(),
+        )
+        return weight, volume, quantity, wv, total
+
+    def _purchase_get_price_available(self, order):
+        self.ensure_one()
+        self = self.sudo()
+        order = order.sudo()
+        weight, volume, quantity, wv, total = self._get_delivery_data(
+            order, order.order_line, "product_uom_qty", "product_uom_id"
+        )
+        return self._get_price_from_picking(total, weight, volume, quantity, wv=wv)
+
+    def _picking_get_price_available(self, picking):
+        self.ensure_one()
+        self = self.sudo()
+        picking = picking.sudo()
+        weight, volume, quantity, wv, total = self._get_delivery_data(
+            picking.purchase_id, picking.move_ids, "quantity", "product_uom"
         )
         return self._get_price_from_picking(total, weight, volume, quantity, wv=wv)
