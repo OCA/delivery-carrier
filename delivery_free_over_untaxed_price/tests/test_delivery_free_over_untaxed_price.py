@@ -22,7 +22,7 @@ class TestDeliveryFreeOverUntaxedPrice(DeliveryCommon):
         )
         cls.delivery_free_taxed = cls._prepare_carrier(
             product=delivery_product,
-            name="Delivery Free Untaxed",
+            name="Delivery Free Taxed",
             free_over=True,
             amount=100,
             use_amount_untaxed=False,
