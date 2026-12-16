@@ -10,7 +10,7 @@
                 <div class="d-flex">
                     <field
                         name="carrier_id"
-                        readonly="state != 'draft'"
+                        readonly="state in ('purchase', 'done', 'cancel')"
                         options="{'no_open': True}"
                     />
                     <span class="o_form_label mx-3" />

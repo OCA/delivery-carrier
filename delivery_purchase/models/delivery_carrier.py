@@ -3,7 +3,7 @@
 
 from odoo import api, fields, models
 from odoo.exceptions import UserError, ValidationError
-from odoo.tools.misc import str2bool
+from odoo.tools import str2bool
 
 
 class DeliveryCarrier(models.Model):
@@ -139,9 +139,9 @@ class DeliveryCarrier(models.Model):
             res = res + [
                 {
                     "exact_price": (
-                        p.carrier_id._purchase_get_price_available(p.purchase_id)
-                        if not use_picking
-                        else p.carrier_id._picking_get_price_available(p)
+                        p.carrier_id._picking_get_price_available(p)
+                        if use_picking
+                        else p.carrier_id._purchase_get_price_available(p.purchase_id)
                     )
                     if p.purchase_id
                     else 0.0,
@@ -150,16 +150,22 @@ class DeliveryCarrier(models.Model):
             ]
         return res
 
-    def _get_delivery_data(self, order, lines, qty_field):
-        weight = volume = quantity = 0
+    def _get_delivery_data(self, order, lines, qty_field, uom_field):
+        """Return the weight, volume, quantity, weight * volume and total amount
+        of the given purchase order lines or stock moves, using `qty_field` and
+        `uom_field` as the quantity and unit of measure of each line."""
+        weight = volume = quantity = wv = 0
         for line in lines.filtered(
-            lambda li: li.state != "cancel" and bool(li.product_id)
+            lambda line: line.state != "cancel" and bool(line.product_id)
         ):
-            qty = line.product_uom._compute_quantity(
+            qty = line[uom_field]._compute_quantity(
                 line[qty_field], line.product_id.uom_id
             )
             weight += (line.product_id.weight or 0.0) * qty
             volume += (line.product_id.volume or 0.0) * qty
+            wv += (
+                (line.product_id.weight or 0.0) * (line.product_id.volume or 0.0) * qty
+            )
             quantity += qty
         total = order.amount_total or 0.0
         total = order.currency_id._convert(
@@ -168,22 +174,22 @@ class DeliveryCarrier(models.Model):
             order.company_id,
             order.date_order or fields.Date.today(),
         )
-        return weight, volume, quantity, total
+        return weight, volume, quantity, wv, total
 
     def _purchase_get_price_available(self, order):
         self.ensure_one()
         self = self.sudo()
         order = order.sudo()
-        weight, volume, quantity, total = self._get_delivery_data(
-            order, order.order_line, "product_uom_qty"
+        weight, volume, quantity, wv, total = self._get_delivery_data(
+            order, order.order_line, "product_uom_qty", "product_uom_id"
         )
-        return self._get_price_from_picking(total, weight, volume, quantity)
+        return self._get_price_from_picking(total, weight, volume, quantity, wv=wv)
 
     def _picking_get_price_available(self, picking):
         self.ensure_one()
         self = self.sudo()
         picking = picking.sudo()
-        weight, volume, quantity, total = self._get_delivery_data(
-            picking.purchase_id, picking.move_ids, "quantity"
+        weight, volume, quantity, wv, total = self._get_delivery_data(
+            picking.purchase_id, picking.move_ids, "quantity", "product_uom"
         )
-        return self._get_price_from_picking(total, weight, volume, quantity)
+        return self._get_price_from_picking(total, weight, volume, quantity, wv=wv)
