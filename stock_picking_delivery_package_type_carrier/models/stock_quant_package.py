@@ -20,9 +20,13 @@ class StockQuantPackage(models.Model):
             allowed_package_carriers = package_type.allowed_package_carrier_ids
             if not allowed_package_carriers:
                 continue
-            package_carriers = package.result_move_line_ids.filtered(
+            pickings = package.result_move_line_ids.filtered(
                 lambda ml: ml.state in ("partially_available", "assigned")
-            ).picking_id.carrier_id
+            ).picking_id
+            # same carrier as the put in pack wizard: the one of the delivery first
+            package_carriers = pickings.mapped(
+                lambda picking: picking.ship_carrier_id or picking.carrier_id
+            )
             if not package_carriers:
                 continue
             not_allowed_carriers = package_carriers - allowed_package_carriers
