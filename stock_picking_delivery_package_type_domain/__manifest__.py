@@ -12,6 +12,7 @@
     "website": "https://github.com/OCA/delivery-carrier",
     "depends": [
         "stock_delivery",
+        "stock_picking_delivery_link",
     ],
     "data": [
         "views/stock_picking_type.xml",

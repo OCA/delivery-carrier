@@ -79,6 +79,30 @@ class CommonChooseDeliveryPackage:
         )
         return self.sale
 
+    def _create_internal_picking(self, delivery_picking):
+        warehouse = delivery_picking.picking_type_id.warehouse_id
+        return self.env["stock.picking"].create(
+            {
+                "picking_type_id": warehouse.pack_type_id.id,
+                "location_id": warehouse.lot_stock_id.id,
+                "location_dest_id": warehouse.wh_output_stock_loc_id.id,
+                "move_ids": [
+                    Command.create(
+                        {
+                            "name": self.product.name,
+                            "product_id": self.product.id,
+                            "product_uom_qty": 5.0,
+                            "location_id": warehouse.lot_stock_id.id,
+                            "location_dest_id": warehouse.wh_output_stock_loc_id.id,
+                            "move_dest_ids": [
+                                Command.set(delivery_picking.move_ids.ids)
+                            ],
+                        }
+                    )
+                ],
+            }
+        )
+
     def tearDown(self):
         self.loader.restore_registry()
         super().tearDown()

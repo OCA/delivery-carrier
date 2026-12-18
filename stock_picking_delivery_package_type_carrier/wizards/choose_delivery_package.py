@@ -11,7 +11,7 @@ class ChooseDeliveryPackage(models.TransientModel):
     def _compute_package_type_domain(self):
         res = super()._compute_package_type_domain()
         for wizard in self:
-            package_carrier = wizard.picking_id.carrier_id
+            package_carrier = wizard._get_package_type_carrier()
             if package_carrier and wizard.package_type_domain:
                 # if package has specific carrier defined, use that for the domain
                 package_carrier_domain = OR(

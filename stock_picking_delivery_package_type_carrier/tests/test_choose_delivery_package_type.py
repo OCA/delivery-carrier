@@ -76,6 +76,23 @@ class TestChooseDeliveryPackageType(CommonChooseDeliveryPackage, BaseCommon):
         self.assertIn(matching_type, package_types)
         self.assertNotIn(excluded_type, package_types)
 
+    def test_domain_uses_carrier_of_the_delivery(self):
+        delivery_picking = self._confirm_ship()
+        picking = self._create_internal_picking(delivery_picking)
+        picking.picking_type_id.filter_package_type_on_put_in_pack = True
+        self.assertFalse(picking.carrier_id)
+        wizard = self._make_wizard(picking)
+        self.assertEqual(
+            wizard.package_type_domain,
+            [
+                "&",
+                ("package_carrier_type", "=", "test"),
+                "|",
+                ("allowed_package_carrier_ids", "=", False),
+                ("allowed_package_carrier_ids", "in", self.delivery.ids),
+            ],
+        )
+
     def test_domain_with_carrier_but_filter_disabled(self):
         picking = self._confirm_ship()
         picking.picking_type_id.filter_package_type_on_put_in_pack = False
