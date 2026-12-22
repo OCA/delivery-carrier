@@ -8,3 +8,5 @@
 - Timothée Ringeard \<<timothee.ringeard@camptocamp.com>\>
 - Pimolnat Suntian \<<pimolnats@ecosoft.co.th>\>
 - Raphaël Reverdy \<<raphael.reverdy@akretion.com>\>
+- Sudhir Arya \<<sudhir@erpharbor.com>\>
+	

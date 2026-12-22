@@ -4,6 +4,8 @@ from odoo.addons.delivery.tests.common import DeliveryCommon
 
 
 class TestPickingOption(DeliveryCommon):
+    _test_user_groups = ("stock.group_stock_manager",)
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
@@ -46,3 +48,23 @@ class TestPickingOption(DeliveryCommon):
         self.assertIn(self.option1, picking.option_ids)
         self.assertNotIn(self.option2, picking.option_ids)
         self.assertIn(self.option3, picking.option_ids)
+
+    def test_picking_onchange_option_ids(self):
+        picking_no_carrier = self.env["stock.picking"].new(
+            {
+                "picking_type_id": self.env.ref("stock.picking_type_out").id,
+            }
+        )
+        picking_no_carrier.onchange_option_ids()
+        self.assertFalse(picking_no_carrier.option_ids)
+
+        self.option1.mandatory = True
+        picking = self.env["stock.picking"].create(
+            {
+                "carrier_id": self.carrier.id,
+                "picking_type_id": self.env.ref("stock.picking_type_out").id,
+            }
+        )
+        picking.option_ids -= self.option1
+        picking.onchange_option_ids()
+        self.assertIn(self.option1, picking.option_ids)
