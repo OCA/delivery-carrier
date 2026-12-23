@@ -10,6 +10,7 @@ from odoo.addons.base.tests.common import BaseCommon
 
 @tagged("post_install", "-at_install")
 class TestPartnerDeliveryZone(BaseCommon):
+    _test_user_groups = None
     at_install = False
     post_install = True
 
@@ -98,6 +99,21 @@ class TestPartnerDeliveryZone(BaseCommon):
         ctx = self._get_ctx_from_view(res)
         self.assertTrue("default_delivery_zone_id" in ctx)
 
+    def test_get_view_without_contacts(self):
+        """Views without the contacts field are returned unchanged."""
+        res = self.partner.get_view(view_type="list")
+        self.assertNotIn("default_delivery_zone_id", res["arch"])
+        view = self.View.create(
+            {
+                "name": "test",
+                "type": "form",
+                "model": "res.partner",
+                "arch": "<form><field name='name'/></form>",
+            }
+        )
+        res = self.partner.get_view(view_id=view.id, view_type="form")
+        self.assertNotIn("default_delivery_zone_id", res["arch"])
+
     def test_order_assign_commercial_partner_delivery_zone(self):
         # For contact type partners the delivery zone get from commercial
         # partner
@@ -151,6 +167,28 @@ class TestPartnerDeliveryZone(BaseCommon):
         self.assertEqual(self.order.delivery_zone_id, self.delivery_zone_b)
         self.order.delivery_zone_id = self.delivery_zone_a
         self.assertEqual(self.order.picking_ids.delivery_zone_id, self.delivery_zone_a)
+
+    def test_chained_move_delivery_zone(self):
+        """The zone of a preceding move comes from the order of the last one."""
+        self.order.action_confirm()
+        self.order.delivery_zone_id = self.delivery_zone_b
+        delivery_move = self.order.picking_ids.move_ids
+        previous_move = self.env["stock.move"].create(
+            {
+                "product_id": self.product.id,
+                "product_uom_qty": 10.0,
+                "uom_id": self.product.uom_id.id,
+                "location_id": self.warehouse.lot_stock_id.id,
+                "location_dest_id": delivery_move.location_id.id,
+                "picking_type_id": self.warehouse.int_type_id.id,
+                "move_dest_ids": [Command.link(delivery_move.id)],
+            }
+        )
+        self.assertEqual(previous_move.get_original_move(), delivery_move)
+        self.assertEqual(
+            previous_move._get_new_picking_values()["delivery_zone_id"],
+            self.delivery_zone_b.id,
+        )
 
     def test_wharehouse_three_steps(self):
         self.warehouse.delivery_steps = "pick_pack_ship"
