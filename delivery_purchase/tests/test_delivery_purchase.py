@@ -1,6 +1,7 @@
 # License AGPL-3 - See http://www.gnu.org/licenses/agpl-3.0.html
 
 from odoo import Command
+from odoo.exceptions import ValidationError
 from odoo.tests import Form
 from odoo.tools import mute_logger
 
@@ -8,6 +9,12 @@ from odoo.addons.base.tests.common import BaseCommon
 
 
 class TestDeliveryPurchaseBase(BaseCommon):
+    _test_user_groups = (
+        "stock.group_stock_manager",
+        "base.group_system",
+        "purchase.group_purchase_user",
+    )
+
     @classmethod
     def setUpClass(cls):
         super().setUpClass()
@@ -203,7 +210,7 @@ class TestDeliveryPurchase(TestDeliveryPurchaseBase):
         self.assertEqual(self.purchase.delivery_price, 10)
 
     def test_picking_no_create_delivery_line_on_po(self):
-        self.env["ir.config_parameter"].set_param(
+        self.env["ir.config_parameter"].set_bool(
             "delivery_purchase.no_create_delivery_line_on_po", "True"
         )
         self.purchase.carrier_id = False
@@ -215,7 +222,7 @@ class TestDeliveryPurchase(TestDeliveryPurchaseBase):
         self.assertFalse(self.purchase.order_line.filtered(lambda x: x.is_delivery))
 
     def test_picking_with_backorders(self):
-        self.env["ir.config_parameter"].set_param(
+        self.env["ir.config_parameter"].set_bool(
             "delivery_purchase.use_delivered_qty_to_set_cost", "True"
         )
         self.product.weight = 1
@@ -267,3 +274,69 @@ class TestDeliveryPurchase(TestDeliveryPurchaseBase):
         ).save()
         backorder_wizard.process()
         self.assertEqual(picking.carrier_price, 30)
+
+    def test_free_over_carrier(self):
+        self.carrier_fixed.write({"free_over": True, "amount": 1})
+        rate = self.carrier_fixed.purchase_rate_shipment(self.purchase)
+        self.assertTrue(rate["success"])
+        self.assertEqual(rate["price"], 0.0)
+        self.assertIn("shipping is free", rate["warning_message"])
+        line = self.purchase._create_delivery_line(self.carrier_fixed, 0.0)
+        self.assertIn("Free Shipping", line.name)
+        self.purchase.button_confirm()
+        picking = self.purchase.picking_ids
+        self._action_picking_validate(picking)
+        self.assertEqual(picking.carrier_price, 0.0)
+
+    def test_carrier_address_not_matching(self):
+        self.assertEqual(
+            self.carrier_fixed._get_delivery_partner_from_purchase(self.purchase),
+            self.partner,
+        )
+        country_es = self.env.ref("base.es")
+        country_us = self.env.ref("base.us")
+        self.partner.country_id = country_us
+        self.carrier_fixed.country_ids = [Command.set(country_es.ids)]
+        self.carrier_rules.country_ids = [Command.set(country_es.ids)]
+        res_fixed = self.carrier_fixed.purchase_rate_shipment(self.purchase)
+        self.assertFalse(res_fixed["success"])
+        res_rule = self.carrier_rules.purchase_rate_shipment(self.purchase)
+        self.assertFalse(res_rule["success"])
+        self.purchase.carrier_id = self.carrier_rules
+        self.purchase.button_confirm()
+        with self.assertRaisesRegex(ValidationError, "no matching delivery rule"):
+            self._action_picking_validate(self.purchase.picking_ids)
+
+    def test_carrier_different_currency(self):
+        other_currency = self.env["res.currency"].search(
+            [("id", "!=", self.env.company.currency_id.id)], limit=1
+        )
+        if not other_currency:
+            self.skipTest("No second currency available")
+        self.purchase.currency_id = other_currency
+        res_fixed = self.carrier_fixed.purchase_rate_shipment(self.purchase)
+        self.assertTrue(res_fixed["success"])
+        res_rule = self.carrier_rules.purchase_rate_shipment(self.purchase)
+        self.assertTrue(res_rule["success"])
+
+    def test_carrier_rule_no_match_user_error(self):
+        carrier_no_match = self.env["delivery.carrier"].create(
+            {
+                "name": "Carrier High Weight",
+                "product_id": self.delivery_product.id,
+                "delivery_type": "base_on_rule",
+                "price_rule_ids": [
+                    Command.create(
+                        {
+                            "variable": "weight",
+                            "operator": ">",
+                            "max_value": 100,
+                            "list_base_price": "50",
+                        }
+                    )
+                ],
+            }
+        )
+        res = carrier_no_match.purchase_rate_shipment(self.purchase)
+        self.assertFalse(res["success"])
+        self.assertTrue(res["error_message"])

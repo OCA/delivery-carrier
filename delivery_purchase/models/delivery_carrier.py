@@ -3,7 +3,6 @@
 
 from odoo import api, fields, models
 from odoo.exceptions import UserError, ValidationError
-from odoo.tools import str2bool
 
 
 class DeliveryCarrier(models.Model):
@@ -98,7 +97,7 @@ class DeliveryCarrier(models.Model):
             return {
                 "success": False,
                 "price": 0.0,
-                "error_message": e.name,
+                "error_message": e.args[0],
                 "warning_message": False,
             }
         if order.company_id.currency_id.id != order.currency_id.id:
@@ -125,10 +124,10 @@ class DeliveryCarrier(models.Model):
         return res
 
     def purchase_base_on_rule_send_shipping(self, pickings):
-        use_picking = str2bool(
+        use_picking = (
             self.env["ir.config_parameter"]
             .sudo()
-            .get_param("delivery_purchase.use_delivered_qty_to_set_cost", "False")
+            .get_bool("delivery_purchase.use_delivered_qty_to_set_cost", default=False)
         )
         res = []
         for p in pickings:
@@ -178,18 +177,18 @@ class DeliveryCarrier(models.Model):
 
     def _purchase_get_price_available(self, order):
         self.ensure_one()
-        self = self.sudo()
+        self_sudo = self.sudo()
         order = order.sudo()
-        weight, volume, quantity, wv, total = self._get_delivery_data(
-            order, order.order_line, "product_uom_qty", "product_uom_id"
+        weight, volume, quantity, wv, total = self_sudo._get_delivery_data(
+            order, order.order_line, "product_uom_qty", "uom_id"
         )
-        return self._get_price_from_picking(total, weight, volume, quantity, wv=wv)
+        return self_sudo._get_price_from_picking(total, weight, volume, quantity, wv=wv)
 
     def _picking_get_price_available(self, picking):
         self.ensure_one()
-        self = self.sudo()
+        self_sudo = self.sudo()
         picking = picking.sudo()
-        weight, volume, quantity, wv, total = self._get_delivery_data(
-            picking.purchase_id, picking.move_ids, "quantity", "product_uom"
+        weight, volume, quantity, wv, total = self_sudo._get_delivery_data(
+            picking.purchase_id, picking.move_ids, "quantity", "uom_id"
         )
-        return self._get_price_from_picking(total, weight, volume, quantity, wv=wv)
+        return self_sudo._get_price_from_picking(total, weight, volume, quantity, wv=wv)

@@ -3,7 +3,8 @@
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 from odoo import models
 from odoo.tools import config
-from odoo.tools.misc import str2bool
+
+# from odoo.tools.misc import str2bool
 
 
 class StockPicking(models.Model):
@@ -50,10 +51,10 @@ class StockPicking(models.Model):
         test_condition = not config["test_enable"] or (
             config["test_enable"] and self.env.context.get("test_delivery_purchase")
         )
-        avoid_create_line = str2bool(
+        avoid_create_line = (
             self.env["ir.config_parameter"]
             .sudo()
-            .get_param("delivery_purchase.no_create_delivery_line_on_po", "False")
+            .get_bool("delivery_purchase.no_create_delivery_line_on_po", default=False)
         )
         if (
             not avoid_create_line

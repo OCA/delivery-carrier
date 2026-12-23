@@ -34,12 +34,19 @@ class PurchaseOrder(models.Model):
                     "price"
                 ]
 
-    @api.model
-    def _prepare_picking(self):
-        res = super()._prepare_picking()
-        if self.carrier_id:
-            res["carrier_id"] = self.carrier_id.id
-            res["carrier_price"] = self.delivery_price
+    def _create_picking(self):
+        res = super()._create_picking()
+        for order in self.filtered("carrier_id"):
+            pickings = order.picking_ids.filtered(
+                lambda p: p.state not in ("done", "cancel") and not p.carrier_id
+            )
+            if pickings:
+                pickings.write(
+                    {
+                        "carrier_id": order.carrier_id.id,
+                        "carrier_price": order.delivery_price,
+                    }
+                )
         return res
 
     def _create_delivery_line(self, carrier, price_unit):
