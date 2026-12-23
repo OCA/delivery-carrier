@@ -2,7 +2,11 @@
 # Copyright 2019-2020 Tecnativa - Pedro M. Baeza
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 
+from odoo import Command
+from odoo.exceptions import ValidationError
 from odoo.tests import Form, common
+
+from ..hooks import uninstall_hook
 
 
 class TestDeliveryMultiDestination(common.TransactionCase):
@@ -173,6 +177,64 @@ class TestDeliveryMultiDestination(common.TransactionCase):
         picking.move_ids.quantity = 1
         picking._action_done()
         self.assertAlmostEqual(picking.carrier_price, 50)
+
+    def _set_rule_based_children(self):
+        children = self.carrier_multi.with_context(
+            show_children_carriers=True
+        ).child_ids
+        for child, price in zip(children, (20, 30), strict=True):
+            child.write(
+                {
+                    "delivery_type": "base_on_rule",
+                    "price_rule_ids": [
+                        Command.create(
+                            {
+                                "variable": "quantity",
+                                "operator": ">=",
+                                "max_value": 0,
+                                "list_base_price": price,
+                            }
+                        )
+                    ],
+                }
+            )
+
+    def _create_picking(self, partner, carrier=None):
+        self.sale_order.carrier_id = carrier or self.carrier_multi
+        self.sale_order.partner_shipping_id = partner.id
+        self.sale_order.action_confirm()
+        return self.sale_order.picking_ids
+
+    def test_send_shipping_single_destination(self):
+        picking = self._create_picking(self.partner_2, self.carrier_single)
+        picking.move_ids.quantity = 1
+        picking._action_done()
+        self.assertAlmostEqual(picking.carrier_price, 100)
+
+    def test_send_shipping_rule_based_children(self):
+        """The price comes from the child matching the address."""
+        self._set_rule_based_children()
+        # The first child does not match, so the second one has to be used
+        picking = self._create_picking(self.partner_3)
+        picking.move_ids.quantity = 1
+        picking._action_done()
+        self.assertAlmostEqual(picking.carrier_price, 30)
+        self.assertEqual(picking.carrier_id, self.carrier_multi)
+
+    def test_send_shipping_no_matching_child(self):
+        picking = self._create_picking(self.partner_1)
+        with self.assertRaisesRegex(ValidationError, "no matching delivery rule"):
+            self.carrier_multi.send_shipping(picking)
+        self._set_rule_based_children()
+        with self.assertRaisesRegex(ValidationError, "no matching delivery rule"):
+            self.carrier_multi.send_shipping(picking)
+        self.assertEqual(picking.carrier_id, self.carrier_multi)
+
+    def test_uninstall_hook(self):
+        action = self.env.ref("delivery.action_delivery_carrier_form")
+        self.assertIn("parent_id", action.domain)
+        uninstall_hook(self.env)
+        self.assertNotIn("parent_id", action.domain)
 
     def test_delivery_carrier_multi_form(self):
         carrier_form = Form(self.env["delivery.carrier"])
