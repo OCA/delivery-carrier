@@ -104,7 +104,7 @@ class DeliveryCarrier(models.Model):
                                 DeliveryCarrier, subcarrier
                             ).send_shipping(p)
                             break
-                        except Exception:  # pylint: disable=except-pass
+                        except Exception:  # pylint: disable=except-pass  # noqa: BLE001, S110
                             pass
                         finally:
                             p.carrier_id = carrier

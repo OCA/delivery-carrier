@@ -165,6 +165,8 @@ class TestDeliveryMultiDestination(common.TransactionCase):
 
     def test_picking_validation(self):
         """Test a complete sales flow with picking."""
+        if "picking_ids" not in self.sale_order._fields:
+            self.skipTest("sale_stock is not installed")
         self.sale_order.carrier_id = self.carrier_multi.id
         self.sale_order.partner_shipping_id = self.partner_2.id
         self.sale_order.action_confirm()
