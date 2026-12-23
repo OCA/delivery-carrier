@@ -526,6 +526,16 @@ msgid "This feature is under development"
 msgstr "Questa funzionalità è in sviluppo"
 
 #. module: delivery_postlogistics
+#: model_terms:ir.ui.view,arch_db:delivery_postlogistics.delivery_carrier_postlogistics_inherit_view
+msgid "Tracking"
+msgstr ""
+
+#. module: delivery_postlogistics
+#: model:ir.model.fields,field_description:delivery_postlogistics.field_delivery_carrier__postlogistics_tracking_url
+msgid "Tracking URL"
+msgstr ""
+
+#. module: delivery_postlogistics
 #: model:ir.model.fields,field_description:delivery_postlogistics.field_delivery_carrier__postlogistics_tracking_format
 msgid "Tracking number format"
 msgstr "Formato numero tracciamento"
@@ -534,6 +544,14 @@ msgstr "Formato numero tracciamento"
 #: model:ir.model,name:delivery_postlogistics.model_stock_picking
 msgid "Transfer"
 msgstr "Trasferimento"
+
+#. module: delivery_postlogistics
+#: model:ir.model.fields,help:delivery_postlogistics.field_delivery_carrier__postlogistics_tracking_url
+msgid ""
+"URL template used to build the parcel tracking link shared with customers. "
+"Use {tracking_number} as placeholder, it is replaced by the tracking "
+"reference of the shipment."
+msgstr ""
 
 #. module: delivery_postlogistics
 #: model:ir.model.fields.selection,name:delivery_postlogistics.selection__delivery_carrier__postlogistics_tracking_format__postlogistics
