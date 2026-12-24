@@ -3,7 +3,7 @@
 {
     "name": "Partner Delivery Zone",
     "summary": "Enables partner delivery zones for physical products",
-    "version": "19.0.1.0.0",
+    "version": "20.0.1.0.0",
     "development_status": "Beta",
     "category": "Delivery",
     "website": "https://github.com/OCA/delivery-carrier",
@@ -13,7 +13,7 @@
     "installable": True,
     "depends": ["sale_stock", "contacts"],
     "data": [
-        "security/ir.model.access.csv",
+        "security/ir.access.csv",
         "views/partner_delivery_zone_view.xml",
         "views/res_partner_view.xml",
         "views/sale_order_view.xml",

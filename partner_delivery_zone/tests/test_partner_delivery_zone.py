@@ -10,6 +10,10 @@ from odoo.addons.base.tests.common import BaseCommon
 
 @tagged("post_install", "-at_install")
 class TestPartnerDeliveryZone(BaseCommon):
+    _test_user_groups = (
+        "stock.group_stock_manager",
+        "base.group_system",
+    )
     at_install = False
     post_install = True
 
