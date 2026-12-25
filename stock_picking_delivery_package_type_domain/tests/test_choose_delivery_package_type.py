@@ -48,6 +48,33 @@ class TestChooseDeliveryPackageType(CommonChooseDeliveryPackage, BaseCommon):
         wizard = self._make_wizard(picking)
         self.assertFalse(wizard.package_type_domain)
 
+    def test_delivery_carrier_option_enabled(self):
+        delivery_picking = self._confirm_ship()
+        picking = self._create_internal_picking(delivery_picking)
+        picking.picking_type_id.filter_package_type_on_put_in_pack = True
+        self.assertFalse(picking.carrier_id)
+        wizard = self._make_wizard(picking)
+        self.assertEqual(
+            wizard.package_type_domain, [("package_carrier_type", "=", "test")]
+        )
+
+    def test_delivery_carrier_before_own_carrier(self):
+        delivery_picking = self._confirm_ship()
+        picking = self._create_internal_picking(delivery_picking)
+        picking.picking_type_id.filter_package_type_on_put_in_pack = True
+        picking.carrier_id = self.delivery_obj.create(
+            {
+                "name": "Fixed",
+                "delivery_type": "fixed",
+                "product_id": self.product_delivery.id,
+            }
+        )
+        self.assertEqual(picking.ship_carrier_id, self.delivery)
+        wizard = self._make_wizard(picking)
+        self.assertEqual(
+            wizard.package_type_domain, [("package_carrier_type", "=", "test")]
+        )
+
     def test_no_carrier_option_enabled(self):
         """No carrier + option enabled => domain on False."""
         picking = self._confirm_ship()

@@ -61,6 +61,33 @@ class TestStockQuantPackageConstraint(CommonChooseDeliveryPackage, BaseCommon):
         with self.assertRaises(ValidationError):
             self.package.write({"package_type_id": package_type.id})
 
+    def test_constraint_uses_carrier_of_the_delivery(self):
+        picking = self._create_internal_picking(self.picking)
+        picking.carrier_id = self.env["delivery.carrier"].create(
+            {
+                "name": "Own Carrier",
+                "delivery_type": "fixed",
+                "product_id": self.product_delivery.id,
+            }
+        )
+        picking.action_confirm()
+        picking.action_assign()
+        self.assertEqual(picking.ship_carrier_id, self.picking.carrier_id)
+        package = self.env["stock.quant.package"].create({})
+        picking.move_line_ids.result_package_id = package
+        package_type = self.env["stock.package.type"].create(
+            {
+                "name": "Delivery Carrier Only",
+                "package_carrier_type": self.picking.carrier_id.delivery_type,
+                "allowed_package_carrier_ids": [
+                    Command.set([self.picking.carrier_id.id])
+                ],
+            }
+        )
+
+        package.write({"package_type_id": package_type.id})
+        self.assertEqual(package.package_type_id, package_type)
+
     def test_constraint_rejects_package_type_when_not_valid_for_all_carriers(self):
         carrier_a = self.picking.carrier_id
 
