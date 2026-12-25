@@ -1026,6 +1026,46 @@ class TestDeliveryUps(TestDeliveryUpsBase):
         shipping_data = ups_request._partner_to_shipping_data(self.partner)
         self.assertEqual(shipping_data["TaxIdentificationNumber"], "IT12345678901")
 
+    def test_tracking_state_from_activity_type(self):
+        ups_request = UpsRequest(self.carrier)
+        self.picking.carrier_tracking_ref = "1Z12345E0291980793"
+        expected = {
+            "P": "in_transit",
+            "O": "in_transit",
+            "D": "customer_delivered",
+            "X": "incident",
+            "RS": "incident",
+        }
+        for status_type, delivery_state in expected.items():
+            with self.subTest(status_type=status_type):
+                response = {
+                    "trackResponse": {
+                        "shipment": [
+                            {
+                                "package": [
+                                    {
+                                        "activity": [
+                                            {
+                                                "date": "20261214",
+                                                "time": "143657",
+                                                "status": {
+                                                    "type": status_type,
+                                                    "description": "Status",
+                                                },
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                }
+                with mock.patch.object(
+                    ups_request, "_process_reply", return_value=response
+                ):
+                    result = ups_request.tracking_state_update(self.picking)
+                self.assertEqual(result["delivery_state"], delivery_state)
+
 
 class TestResidentialAddress(TestDeliveryUpsBase):
     @classmethod
