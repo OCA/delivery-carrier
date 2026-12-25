@@ -25,6 +25,14 @@ class StockPicking(models.Model):
                 )
                 picking.vehicle_id = vehicles[:1] or picking.carrier_id.vehicle_id
 
+    @api.depends("vehicle_id", "vehicle_id.driver_id")
+    def _compute_driver_id(self):
+        result = super()._compute_driver_id()
+        for picking in self:
+            if picking.state not in {"done", "cancel"} and picking.vehicle_id.driver_id:
+                picking.driver_id = picking.vehicle_id.driver_id
+        return result
+
     def _get_possible_pickings_domain(self):
         domain = super()._get_possible_pickings_domain()
         if self.picking_type_id.batch_group_by_vehicle:
