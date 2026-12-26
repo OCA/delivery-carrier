@@ -165,39 +165,3 @@ msgstr ""
 #: model:ir.model.fields,field_description:partner_delivery_schedule.field_delivery_schedule__wednesday
 msgid "Wednesday"
 msgstr ""
-
-#. module: partner_delivery_schedule
-#. odoo-python
-#: code:addons/partner_delivery_schedule/models/partner_delivery_schedule.py:0
-msgid "friday"
-msgstr ""
-
-#. module: partner_delivery_schedule
-#. odoo-python
-#: code:addons/partner_delivery_schedule/models/partner_delivery_schedule.py:0
-msgid "saturday"
-msgstr ""
-
-#. module: partner_delivery_schedule
-#. odoo-python
-#: code:addons/partner_delivery_schedule/models/partner_delivery_schedule.py:0
-msgid "sunday"
-msgstr ""
-
-#. module: partner_delivery_schedule
-#. odoo-python
-#: code:addons/partner_delivery_schedule/models/partner_delivery_schedule.py:0
-msgid "thursday"
-msgstr ""
-
-#. module: partner_delivery_schedule
-#. odoo-python
-#: code:addons/partner_delivery_schedule/models/partner_delivery_schedule.py:0
-msgid "tuesday"
-msgstr ""
-
-#. module: partner_delivery_schedule
-#. odoo-python
-#: code:addons/partner_delivery_schedule/models/partner_delivery_schedule.py:0
-msgid "wednesday"
-msgstr ""
