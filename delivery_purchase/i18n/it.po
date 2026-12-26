@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"PO-Revision-Date: 2026-07-07 10:46+0000\n"
+"PO-Revision-Date: 2026-12-26 17:21+0000\n"
 "Last-Translator: mymage <stefano.consolaro@mymage.it>\n"
 "Language-Team: none\n"
 "Language: it\n"
@@ -14,23 +14,25 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.15.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #. module: delivery_purchase
 #: model:ir.model.fields,field_description:delivery_purchase.field_res_config_settings__no_create_delivery_line_on_po
 msgid "Avoid Creation Of Delivery Line On Purchase Order"
-msgstr ""
+msgstr "Evita creazione riga di consegna su ordine di acquisto"
 
 #. module: delivery_purchase
 #: model_terms:ir.ui.view,arch_db:delivery_purchase.res_config_settings_view_form
 msgid ""
 "Avoid delivery line creation on purchase order when validating the picking."
 msgstr ""
+"Evita la creazione della riga di consegna sull'ordine di acquisto alla "
+"validazione del prelievo."
 
 #. module: delivery_purchase
 #: model:ir.model,name:delivery_purchase.model_res_config_settings
 msgid "Config Settings"
-msgstr ""
+msgstr "Impostazioni di configurazione"
 
 #. module: delivery_purchase
 #: model:ir.model.fields,field_description:delivery_purchase.field_purchase_order__carrier_id
@@ -102,7 +104,7 @@ msgstr "Riga ordine di acquisto"
 #. module: delivery_purchase
 #: model:ir.model.fields,field_description:delivery_purchase.field_res_config_settings__recompute_delivery_price_on_picking
 msgid "Recompute Delivery Price When Validate Picking"
-msgstr ""
+msgstr "Ricalcola prezzo consegna alla validazione del prelievo"
 
 #. module: delivery_purchase
 #: model_terms:ir.ui.view,arch_db:delivery_purchase.res_config_settings_view_form
@@ -110,6 +112,8 @@ msgid ""
 "Recompute shipping costs when validating the picking with the quantity "
 "received."
 msgstr ""
+"Ricalcola i costi di spedizione alla validazione del prelievo con la "
+"quantità ricevuta."
 
 #. module: delivery_purchase
 #. odoo-python
@@ -124,7 +128,7 @@ msgstr ""
 #. module: delivery_purchase
 #: model_terms:ir.ui.view,arch_db:delivery_purchase.res_config_settings_view_form
 msgid "Shipping"
-msgstr ""
+msgstr "Spedizione"
 
 #. module: delivery_purchase
 #: model:ir.model,name:delivery_purchase.model_delivery_carrier
