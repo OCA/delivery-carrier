@@ -629,6 +629,51 @@ class TestDeliveryUps(TestDeliveryUpsBase):
         self.carrier.ups_tracking_state_update(self.picking)
         # Should do nothing when no tracking reference
 
+    def test_ups_tracking_state_update_activity_type(self):
+        """Only the activity type D means that UPS has delivered the package:
+        with P (Pickup Scan) UPS has just collected it"""
+        ups_request = UpsRequest(self.carrier)
+        self.picking.carrier_tracking_ref = "123456"
+        for activity_type, description, delivery_state in (
+            ("M", "Shipper created a label", "in_transit"),
+            ("P", "Pickup Scan", "in_transit"),
+            ("I", "Out For Delivery Today", "in_transit"),
+            ("D", "DELIVERED", "customer_delivered"),
+        ):
+            response = {
+                "trackResponse": {
+                    "shipment": [
+                        {
+                            "package": [
+                                {
+                                    "currentStatus": {
+                                        "code": "160",
+                                        "description": description,
+                                    },
+                                    "activity": [
+                                        {
+                                            "date": "20260902",
+                                            "time": "132559",
+                                            "status": {
+                                                "type": activity_type,
+                                                "description": description,
+                                            },
+                                        }
+                                    ],
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+            with (
+                self.subTest(activity_type=activity_type),
+                mock.patch.object(ups_request, "_process_reply", return_value=response),
+                mock.patch.object(ups_request, "_raise_for_status"),
+            ):
+                result = ups_request.tracking_state_update(self.picking)
+                self.assertEqual(result["delivery_state"], delivery_state)
+
     def test_ups_get_new_token_no_credentials(self):
         """Test _get_new_token raises UserError when no client credentials"""
         # Set no client credentials on carrier

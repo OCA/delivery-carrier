@@ -470,7 +470,7 @@ class UpsRequest:
             "I": "in_transit",
             "D": "customer_delivered",
             "E": "incident",
-            "P": "customer_delivered",
+            "P": "in_transit",
             "M": "in_transit",
         }
         params = {"returnSignature": "true", "returnPOD": "true"}
