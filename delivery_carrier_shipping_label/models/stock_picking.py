@@ -24,13 +24,9 @@ class StockPicking(models.Model):
         """Attach a label returned by send_to_shipper to a picking"""
         self.ensure_one()
         data = self.get_shipping_label_values(label)
-        context_attachment = self.env.context.copy()
-        # remove default_type setted for stock_picking
-        # as it would try to define default value of attachement
-        if "default_type" in context_attachment:
-            del context_attachment["default_type"]
+        # override a default_type set for stock.picking, as ir.attachment has a type too
         return (
-            self.env["shipping.label"].with_context(**context_attachment).create(data)
+            self.env["shipping.label"].with_context(default_type="binary").create(data)
         )
 
     def _check_existing_shipping_label(self):

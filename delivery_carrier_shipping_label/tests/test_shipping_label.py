@@ -34,3 +34,26 @@ class TestShippingLabel(DeliveryCommon):
         self.assertEqual(label.name, "hello_world.pdf")
         with self.assertRaises(UserError):
             picking._check_existing_shipping_label()
+
+    def test_attach_shipping_label_drops_default_type(self):
+        wh = self.env["stock.warehouse"].search(
+            [("company_id", "=", self.env.company.id)], limit=1
+        )
+        picking = self.env["stock.picking"].create(
+            {
+                "picking_type_id": wh.out_type_id.id,
+                "location_id": wh.lot_stock_id.id,
+                "location_dest_id": self.ref("stock.stock_location_customers"),
+            }
+        )
+        # "out" is not a valid type of ir.attachment
+        label = picking.with_context(default_type="out").attach_shipping_label(
+            {
+                "name": "label.pdf",
+                "file": base64.b64encode(b"label"),
+                "file_type": "pdf",
+            }
+        )
+        self.assertEqual(label.type, "binary")
+        self.assertEqual(label.res_model, "stock.picking")
+        self.assertEqual(label.res_id, picking.id)
