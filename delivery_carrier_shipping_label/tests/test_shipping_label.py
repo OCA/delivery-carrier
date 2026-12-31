@@ -1,6 +1,7 @@
 # Copyright 2020 Hunki Enterprises BV
 # License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl).
 import base64
+from unittest.mock import patch
 
 from odoo.exceptions import UserError
 
@@ -57,3 +58,42 @@ class TestShippingLabel(DeliveryCommon):
         self.assertEqual(label.type, "binary")
         self.assertEqual(label.res_model, "stock.picking")
         self.assertEqual(label.res_id, picking.id)
+
+    def test_send_shipping_attaches_labels(self):
+        wh = self.env["stock.warehouse"].search(
+            [("company_id", "=", self.env.company.id)], limit=1
+        )
+        picking = self.env["stock.picking"].create(
+            {
+                "picking_type_id": wh.out_type_id.id,
+                "location_id": wh.lot_stock_id.id,
+                "location_dest_id": self.ref("stock.stock_location_customers"),
+            }
+        )
+        package = self.env["stock.package"].create({"name": "package"})
+        carrier_result = [
+            {
+                "exact_price": 5.0,
+                "tracking_number": False,
+                "labels": [
+                    {
+                        "name": "label.zpl",
+                        "file": base64.b64encode(b"label"),
+                        "file_type": "zpl",
+                        "package_id": package.id,
+                    }
+                ],
+            }
+        ]
+        with patch.object(
+            type(self.carrier), "fixed_send_shipping", return_value=carrier_result
+        ):
+            self.carrier.send_shipping(picking)
+        label = self.env["shipping.label"].search(
+            [("res_model", "=", "stock.picking"), ("res_id", "=", picking.id)]
+        )
+        self.assertEqual(len(label), 1)
+        self.assertEqual(label.name, "label.zpl")
+        self.assertEqual(label.raw, b"label")
+        self.assertEqual(label.file_type, "zpl")
+        self.assertEqual(label.package_id, package)
