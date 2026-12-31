@@ -5,7 +5,7 @@ a dedicated key labels. These labels will then be attached to the picking and is
     "labels": [{
         "name": "mylabel",
         "file": base64_label,
-        "file_type": "zpl", # optional
+        "file_type": "zpl",
         "package_id": package_id, # optional
     }
     ]
